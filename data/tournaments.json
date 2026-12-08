@@ -1,0 +1,127 @@
+{
+  "voetbal": [
+    {
+      "id": 7,
+      "name": "UEFA Champions League",
+      "category": "International Clubs",
+      "sport": "voetbal",
+      "target": "UEFA Champions League",
+      "fd": null
+    },
+    {
+      "id": 17,
+      "name": "Premier League",
+      "category": "England",
+      "sport": "voetbal",
+      "target": "Premier League",
+      "fd": "E0"
+    },
+    {
+      "id": 18,
+      "name": "Championship",
+      "category": "England",
+      "sport": "voetbal",
+      "target": "Championship",
+      "fd": "E1"
+    },
+    {
+      "id": 24,
+      "name": "League One",
+      "category": "England",
+      "sport": "voetbal",
+      "target": "League One",
+      "fd": "E2"
+    },
+    {
+      "id": 8,
+      "name": "LaLiga",
+      "category": "Spain",
+      "sport": "voetbal",
+      "target": "LaLiga",
+      "fd": "SP1"
+    },
+    {
+      "id": 23,
+      "name": "Serie A",
+      "category": "Italy",
+      "sport": "voetbal",
+      "target": "Serie A",
+      "fd": "I1"
+    },
+    {
+      "id": 35,
+      "name": "Bundesliga",
+      "category": "Germany",
+      "sport": "voetbal",
+      "target": "Bundesliga",
+      "fd": "D1"
+    },
+    {
+      "id": 44,
+      "name": "2. Bundesliga",
+      "category": "Germany",
+      "sport": "voetbal",
+      "target": "2. Bundesliga",
+      "fd": "D2"
+    },
+    {
+      "id": 34,
+      "name": "Ligue 1",
+      "category": "France",
+      "sport": "voetbal",
+      "target": "Ligue 1",
+      "fd": "F1"
+    },
+    {
+      "id": 37,
+      "name": "Eredivisie",
+      "category": "Netherlands",
+      "sport": "voetbal",
+      "target": "Eredivisie",
+      "fd": "N1"
+    },
+    {
+      "id": 131,
+      "name": "Eerste Divisie",
+      "category": "Netherlands",
+      "sport": "voetbal",
+      "target": "Eerste Divisie",
+      "fd": null
+    },
+    {
+      "id": 238,
+      "name": "Liga Portugal",
+      "category": "Portugal",
+      "sport": "voetbal",
+      "target": "Liga Portugal",
+      "fd": "P1"
+    },
+    {
+      "id": 38,
+      "name": "Pro League",
+      "category": "Belgium",
+      "sport": "voetbal",
+      "target": "Pro League",
+      "fd": "B1"
+    },
+    {
+      "id": 36,
+      "name": "Premiership",
+      "category": "Scotland",
+      "sport": "voetbal",
+      "target": "Premiership",
+      "fd": "SC0"
+    },
+    {
+      "id": 52,
+      "name": "Super Lig",
+      "category": "Turkiye",
+      "sport": "voetbal",
+      "target": "Super Lig",
+      "fd": "T1"
+    }
+  ],
+  "darts": [],
+  "niet_gevonden": [],
+  "darts_sport_id": 19
+}
