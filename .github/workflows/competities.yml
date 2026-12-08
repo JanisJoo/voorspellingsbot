@@ -1,0 +1,29 @@
+name: Competities opzoeken
+
+on:
+  schedule:
+    # Eerste dag van de maand: nieuwe toernooien (zoals darts) oppikken.
+    - cron: "7 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    env:
+      ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/discover.py
+      - run: |
+          git config user.name "odds-bot"
+          git config user.email "odds-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Competities bijgewerkt" || echo "niets nieuw"
+          git push

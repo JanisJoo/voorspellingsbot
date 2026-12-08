@@ -1,0 +1,61 @@
+name: Odds dagelijks
+
+on:
+  schedule:
+    # 15:41 UTC = 16:41 in de winter (Nederlandse tijd), ruim voor de bot-run van 18:13.
+    - cron: "41 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: odds
+  cancel-in-progress: false
+
+jobs:
+  odds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Competities opzoeken (alleen de eerste keer)
+        run: |
+          if [ ! -f data/tournaments.json ]; then python scripts/discover.py; fi
+
+      - name: Uitslagen en slotkoersen van football-data.co.uk
+        run: python scripts/fetch_football_data.py
+        continue-on-error: true
+
+      - name: Odds-momentopname (Pinnacle elke dag, NL-sites op di en vr)
+        run: python scripts/fetch_odds.py
+
+      - name: Strategieen A, B, F en I uitrekenen, voorspellingen voor alle wedstrijden
+        run: python scripts/compute.py
+
+      - name: Bot tegen markt (Brier-score van afgelopen wedstrijden)
+        run: python scripts/score_predictions.py
+        continue-on-error: true
+
+      - name: Slotkoersen van afgelopen wedstrijden
+        run: python scripts/closing.py
+        continue-on-error: true
+
+      - name: Timing (wanneer staan de NL-odds het hoogst)
+        run: python scripts/timing.py
+        continue-on-error: true
+
+      - name: Opslaan in de repo
+        run: |
+          git config user.name "odds-bot"
+          git config user.email "odds-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Odds $(date -u +%Y-%m-%dT%H%MZ)" || echo "niets nieuw"
+          git push

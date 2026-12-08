@@ -1,0 +1,46 @@
+name: Backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      seizoenen:
+        description: "Seizoenen (football-data-codes), gescheiden door spaties"
+        default: "2223 2324 2425 2526"
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Oude seizoenen downloaden
+        run: |
+          python - <<'EOF'
+          import sys, time
+          sys.path.insert(0, "scripts")
+          import config
+          from fetch_football_data import download, FD_DIR, BASE
+          FD_DIR.mkdir(parents=True, exist_ok=True)
+          for s in "${{ github.event.inputs.seizoenen }}".split():
+              for d in config.FD_DIVISIONS:
+                  dest = FD_DIR / f"{s}_{d}.csv"
+                  if not dest.exists():
+                      print(s, d, download(f"{BASE}/mmz4281/{s}/{d}.csv", dest))
+                      time.sleep(0.5)
+          EOF
+      - name: Backtest draaien
+        run: python scripts/backtest.py ${{ github.event.inputs.seizoenen }}
+      - name: Resultaat opslaan
+        run: |
+          git config user.name "odds-bot"
+          git config user.email "odds-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Backtest ${{ github.event.inputs.seizoenen }}" || echo "niets nieuw"
+          git push
