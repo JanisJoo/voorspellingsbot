@@ -14,6 +14,7 @@ import json
 import math
 import re
 import unicodedata
+from datetime import datetime
 from difflib import SequenceMatcher
 
 import config
@@ -123,36 +124,84 @@ def best_nl(fx, market, sel):
 
 # ---------- model B: Poisson op doelpunten ----------
 
+TRAINED = config.DATA / "training" / "aanbevolen.json"
+ADVICE = json.loads(TRAINED.read_text()) if TRAINED.exists() else {}
+_m = ADVICE.get("model", {})
+HALF_LIFE = _m.get("halfwaardetijd_dagen") or 100_000
+SHRINK = _m.get("krimp", 6)
+ALPHA = _m.get("aandeel_doelpunten", 1.0)
+
+
+EV_B = ADVICE.get("B", {}).get("ev_min", config.EV_B)
+B_MAX_GAP = ADVICE.get("B", {}).get("max_afwijking", config.B_MAX_GAP)
+
+
+def b_weight(div):
+    """Gewicht van het model in strategie B. Uit de training als die er is (0 = B uit)."""
+    if "B" in ADVICE:
+        return ADVICE["B"]["gewicht_per_divisie"].get(div, 0.0)
+    return config.B_MODEL_WEIGHT
+
+
 def load_division(div):
     rows = []
-    for season, w in ((config.FD_SEASON, 1.0), (config.FD_PREV_SEASON, 0.5)):
+    for season in (config.FD_SEASON, config.FD_PREV_SEASON):
         p = FD_DIR / f"{season}_{div}.csv"
         if not p.exists():
             continue
         with open(p, newline="", encoding="latin-1") as fh:
             for r in csv.DictReader(fh):
+                r = {k.lstrip("\ufeff"): v for k, v in r.items() if k}
                 try:
-                    rows.append((r["HomeTeam"], r["AwayTeam"], int(r["FTHG"]), int(r["FTAG"]), w))
+                    d = None
+                    for fmt in ("%d/%m/%Y", "%d/%m/%y"):
+                        try:
+                            d = datetime.strptime(r["Date"], fmt)
+                            break
+                        except ValueError:
+                            pass
+                    if d is None:
+                        continue
+                    hst = int(r["HST"]) if r.get("HST") not in (None, "") else None
+                    ast_ = int(r["AST"]) if r.get("AST") not in (None, "") else None
+                    rows.append((r["HomeTeam"], r["AwayTeam"], int(r["FTHG"]), int(r["FTAG"]), d, hst, ast_))
                 except (KeyError, ValueError, TypeError):
                     continue
     return rows
 
 
 class Model:
-    def __init__(self, rows, shrink=6.0):
+    """Poisson op 'doelpunten': een mix van echte doelpunten en schoten op doel x omzetting,
+    met oude wedstrijden die langzaam minder meetellen (instellingen uit de training)."""
+
+    def __init__(self, rows, shrink=None):
+        shrink = SHRINK if shrink is None else shrink
         self.ok = len(rows) >= 40
         if not self.ok:
             return
-        wsum = sum(r[4] for r in rows)
-        self.avg_h = sum(r[2] * r[4] for r in rows) / wsum
-        self.avg_a = sum(r[3] * r[4] for r in rows) / wsum
+        last = max(r[4] for r in rows)
+        w = [0.5 ** ((last - r[4]).days / HALF_LIFE) for r in rows]
+        sot = [(i, r) for i, r in enumerate(rows) if r[5] is not None and r[6] is not None]
+        conv = None
+        if ALPHA < 1.0 and len(sot) >= 40:
+            conv = (sum(w[i] * (r[2] + r[3]) for i, r in sot) /
+                    max(sum(w[i] * (r[5] + r[6]) for i, r in sot), 1e-9))
+        games = []
+        for i, (h, a, hg, ag, d, hst, ast_) in enumerate(rows):
+            if conv is not None and hst is not None and ast_ is not None:
+                hg = ALPHA * hg + (1 - ALPHA) * conv * hst
+                ag = ALPHA * ag + (1 - ALPHA) * conv * ast_
+            games.append((h, a, hg, ag, w[i]))
+        wsum = sum(g[4] for g in games)
+        self.avg_h = sum(g[2] * g[4] for g in games) / wsum
+        self.avg_a = sum(g[3] * g[4] for g in games) / wsum
         stats = {}
-        for h, a, hg, ag, w in rows:
+        for h, a, hg, ag, wt in games:
             for team, scored, conceded, exp_s, exp_c in (
                     (h, hg, ag, self.avg_h, self.avg_a), (a, ag, hg, self.avg_a, self.avg_h)):
-                s = stats.setdefault(team, [0.0, 0.0, 0.0, 0.0, 0.0])
-                s[0] += w * scored; s[1] += w * exp_s
-                s[2] += w * conceded; s[3] += w * exp_c; s[4] += w
+                st = stats.setdefault(team, [0.0, 0.0, 0.0, 0.0, 0.0])
+                st[0] += wt * scored; st[1] += wt * exp_s
+                st[2] += wt * conceded; st[3] += wt * exp_c; st[4] += wt
         self.att, self.dfn = {}, {}
         for t, (sc, es, co, ec, n) in stats.items():
             self.att[t] = (sc + shrink) / (es + shrink)
@@ -165,11 +214,11 @@ class Model:
             return self.names[n]
         best, score = None, 0.0
         for k, t in self.names.items():
-            s = SequenceMatcher(None, n, k).ratio()
+            sc = SequenceMatcher(None, n, k).ratio()
             if n and (n in k or k in n):
-                s = max(s, 0.9)
-            if s > score:
-                best, score = t, s
+                sc = max(sc, 0.9)
+            if sc > score:
+                best, score = t, sc
         return best if score >= 0.8 else None
 
     def probs(self, home, away):
@@ -265,11 +314,12 @@ def main():
                 if mp and market in mp:
                     m = mp[market][sel]
                     row["model_kans"] = round(m, 4)
-                    if abs(m - fp) <= config.B_MAX_GAP:
-                        mix = config.B_MODEL_WEIGHT * m + (1 - config.B_MODEL_WEIGHT) * fp
+                    wb = b_weight(div)
+                    if wb > 0 and abs(m - fp) <= B_MAX_GAP:
+                        mix = wb * m + (1 - wb) * fp
                         row["mix_kans_B"] = round(mix, 4)
                         row["ev_B"] = round(mix * odds - 1, 4)
-                        if mix * odds - 1 >= config.EV_B and not check:
+                        if mix * odds - 1 >= EV_B and not check:
                             strat.append("B")
                             if strat == ["B"]:
                                 row["ondergrens"] = ondergrens(mix)
@@ -291,7 +341,7 @@ def main():
                           "bot_2": round(mp["1X2"]["2"], 4),
                           "markt_1": round(fair1x2["1"], 4), "markt_X": round(fair1x2["X"], 4),
                           "markt_2": round(fair1x2["2"], 4), "bron_markt": fair_src,
-                          "bron_bot": "Poisson (doelpunten dit + vorig seizoen)"})
+                          "bron_bot": f"Poisson ({ALPHA:.0%} doelpunten, {1 - ALPHA:.0%} schoten op doel; getraind)"})
         # Strategie I: dubbele kans en draw no bet tegen de eerlijke kans uit de 1X2.
         dfair = derived_fair(fair1x2)
         for market in ("DC", "DNB"):

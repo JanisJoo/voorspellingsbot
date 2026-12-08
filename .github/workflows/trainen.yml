@@ -1,0 +1,64 @@
+name: Trainen
+
+on:
+  workflow_dispatch:
+    inputs:
+      seizoenen:
+        description: "Seizoenen om te downloaden (football-data-codes)"
+        default: "1920 2021 2122 2223 2324 2425 2526"
+      train:
+        description: "Trainen op deze seizoenen"
+        default: "1920 2021 2122 2223"
+      test:
+        description: "Daarna testen op deze seizoenen"
+        default: "2324 2425 2526"
+  schedule:
+    # Elk jaar op 1 augustus, als het vorige seizoen compleet is.
+    - cron: "17 5 1 8 *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: odds
+  cancel-in-progress: false
+
+jobs:
+  trainen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SEIZOENEN: ${{ github.event.inputs.seizoenen || '1920 2021 2122 2223 2324 2425 2526' }}
+      TRAIN: ${{ github.event.inputs.train || '1920 2021 2122 2223' }}
+      TEST: ${{ github.event.inputs.test || '2324 2425 2526' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Oude seizoenen downloaden
+        run: |
+          python - <<'PY'
+          import os, sys, time
+          sys.path.insert(0, "scripts")
+          import config
+          from fetch_football_data import download, FD_DIR, BASE
+          FD_DIR.mkdir(parents=True, exist_ok=True)
+          for s in os.environ["SEIZOENEN"].split():
+              for d in config.FD_DIVISIONS:
+                  dest = FD_DIR / f"{s}_{d}.csv"
+                  if not dest.exists():
+                      print(s, d, download(f"{BASE}/mmz4281/{s}/{d}.csv", dest))
+                      time.sleep(0.5)
+          PY
+      - name: Trainen en testen
+        run: python scripts/train.py --train $TRAIN --test $TEST
+      - name: Resultaat opslaan
+        run: |
+          git config user.name "odds-bot"
+          git config user.email "odds-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Training: train $TRAIN, test $TEST" || echo "niets nieuw"
+          git pull --rebase
+          git push
