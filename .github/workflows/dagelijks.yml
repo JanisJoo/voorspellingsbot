@@ -26,9 +26,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
 
-      - name: Competities opzoeken (alleen de eerste keer)
+      - name: Competities opzoeken (alleen de eerste keer; darts opnieuw zolang die lijst leeg is)
         run: |
-          if [ ! -f data/tournaments.json ]; then python scripts/discover.py; fi
+          if [ ! -f data/tournaments.json ]; then python scripts/discover.py; else python scripts/discover.py --darts; fi
 
       - name: Uitslagen en slotkoersen van football-data.co.uk
         run: python scripts/fetch_football_data.py

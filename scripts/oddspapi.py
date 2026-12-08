@@ -53,5 +53,7 @@ def get(path, params=None, costs_quota=True, min_gap=1.1):
     if costs_quota:
         q["used"] += 1
         _save_quota(q)
-    r.raise_for_status()
+    if r.status_code >= 400:
+        # Geen URL in de foutmelding: daar staat de API-key in, en fouten komen in openbare bestanden.
+        raise RuntimeError(f"OddsPapi {path}: HTTP {r.status_code}")
     return r.json()

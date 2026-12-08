@@ -25,9 +25,38 @@ def best_match(target_cat, target_name, tournaments):
     return best if score >= 0.8 else None
 
 
+def find_darts(darts_id):
+    all_darts = oddspapi.get("/tournaments", {"sportId": darts_id})
+    hints = [x.lower() for x in config.DARTS_NAME_HINTS]
+    live = [t for t in all_darts if (t.get("upcomingFixtures") or 0) > 0]
+    if not live and not any("upcomingFixtures" in t for t in all_darts):
+        live = [t for t in all_darts if any(h in norm(t.get("tournamentName")) for h in hints)]
+    live.sort(key=lambda t: (not any(h in norm(t.get("tournamentName")) for h in hints),
+                             -(t.get("upcomingFixtures") or 0)))
+    return [{"id": t["tournamentId"], "name": t["tournamentName"], "category": t.get("categoryName"),
+             "sport": "darts"} for t in live[: config.MAX_DARTS_TOURNAMENTS]]
+
+
+def refresh_darts():
+    """Goedkope update (1 request): alleen de darts opnieuw zoeken, als die lijst leeg is."""
+    path = config.DATA / "tournaments.json"
+    t = json.loads(path.read_text())
+    if t.get("darts") or t.get("darts_sport_id") is None:
+        print("darts: niets te doen")
+        return
+    t["darts"] = find_darts(t["darts_sport_id"])
+    path.write_text(json.dumps(t, indent=2, ensure_ascii=False))
+    print("darts:", [d["name"] for d in t["darts"]] or "nog geen toernooi met komende partijen")
+
+
 def main():
     account = oddspapi.get("/account")
-    (config.DATA / "account.json").write_text(json.dumps(account, indent=2))
+    # Alleen een samenvatting bewaren: het volledige antwoord bevat de API-key en het e-mailadres,
+    # en de repo is openbaar.
+    subs = account.get("subscriptions") or []
+    summary = {"abonnement_actief": any(s.get("is_active") for s in subs),
+               "aantal_bookmakers": max((len(s.get("bookmakers") or {}) for s in subs), default=0)}
+    (config.DATA / "account.json").write_text(json.dumps(summary, indent=2))
 
     sports = oddspapi.get("/sports")
     darts_id = next((s["sportId"] for s in sports if "dart" in norm(s.get("slug") or s.get("sportName"))), None)
@@ -43,16 +72,7 @@ def main():
         else:
             unmatched.append(f"{cat} / {name}")
 
-    darts = []
-    if darts_id is not None:
-        all_darts = oddspapi.get("/tournaments", {"sportId": darts_id})
-        live = [t for t in all_darts if (t.get("upcomingFixtures") or 0) > 0]
-        live.sort(key=lambda t: (not any(h.lower() in norm(t.get("tournamentName")) for h in
-                                         [x.lower() for x in config.DARTS_NAME_HINTS]),
-                                 -(t.get("upcomingFixtures") or 0)))
-        for t in live[: config.MAX_DARTS_TOURNAMENTS]:
-            darts.append({"id": t["tournamentId"], "name": t["tournamentName"],
-                          "category": t.get("categoryName"), "sport": "darts"})
+    darts = find_darts(darts_id) if darts_id is not None else []
 
     out = {"voetbal": chosen, "darts": darts, "niet_gevonden": unmatched, "darts_sport_id": darts_id}
     (config.DATA / "tournaments.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
@@ -99,4 +119,5 @@ def find_markets(markets):
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    refresh_darts() if "--darts" in sys.argv else main()
