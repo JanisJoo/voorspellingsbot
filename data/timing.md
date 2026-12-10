@@ -5,3 +5,6 @@ Alleen momenten met minstens 30 punten tellen mee.
 
 | Competitie | Beste moment | Gem. CLV | Beste dag | Gem. CLV |
 |---|---|---|---|---|
+| Alle competities | 6 tot 24 uur vooraf | -0.7% | di | -0.7% |
+| Championship | te weinig data |  | te weinig data |  |
+| UEFA Champions League | te weinig data |  | te weinig data |  |
