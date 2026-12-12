@@ -121,7 +121,20 @@
       "fd": "T1"
     }
   ],
-  "darts": [],
+  "darts": [
+    {
+      "id": 616,
+      "name": "PDC World Championship",
+      "category": "International",
+      "sport": "darts"
+    },
+    {
+      "id": 33994,
+      "name": "Modus Super Series",
+      "category": "International",
+      "sport": "darts"
+    }
+  ],
   "niet_gevonden": [],
   "darts_sport_id": 19
 }

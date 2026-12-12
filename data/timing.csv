@@ -1,10 +1,50 @@
 competitie,soort,waarde,punten,gem_clv,aandeel_positief
+2. Bundesliga,moment,2 tot 4 dagen vooraf,6,-0.073,0.167
+2. Bundesliga,moment,6 tot 24 uur vooraf,6,-0.062,0.167
+2. Bundesliga,weekdag,di,6,-0.073,0.167
+2. Bundesliga,weekdag,vr,6,-0.062,0.167
 Alle competities,moment,1 tot 2 dagen vooraf,3,-0.108,0.333
-Alle competities,moment,6 tot 24 uur vooraf,39,-0.0073,0.513
-Alle competities,weekdag,di,42,-0.0145,0.5
-Championship,moment,6 tot 24 uur vooraf,12,-0.0135,0.5
-Championship,weekdag,di,12,-0.0135,0.5
+Alle competities,moment,2 tot 4 dagen vooraf,60,-0.0408,0.3
+Alle competities,moment,6 tot 24 uur vooraf,99,-0.0293,0.354
+Alle competities,weekdag,di,102,-0.0299,0.382
+Alle competities,weekdag,vr,60,-0.0436,0.25
+Bundesliga,moment,2 tot 4 dagen vooraf,3,-0.0222,0.333
+Bundesliga,moment,6 tot 24 uur vooraf,3,-0.0291,0.333
+Bundesliga,weekdag,di,3,-0.0222,0.333
+Bundesliga,weekdag,vr,3,-0.0291,0.333
+Championship,moment,2 tot 4 dagen vooraf,3,-0.0076,0.667
+Championship,moment,6 tot 24 uur vooraf,15,-0.0148,0.467
+Championship,weekdag,di,15,-0.0124,0.533
+Championship,weekdag,vr,3,-0.0199,0.333
+Eerste Divisie,moment,2 tot 4 dagen vooraf,30,-0.0399,0.267
+Eerste Divisie,moment,6 tot 24 uur vooraf,30,-0.0499,0.3
+Eerste Divisie,weekdag,di,30,-0.0399,0.267
+Eerste Divisie,weekdag,vr,30,-0.0499,0.3
+LaLiga,moment,2 tot 4 dagen vooraf,3,-0.0486,0.333
+LaLiga,moment,6 tot 24 uur vooraf,3,-0.0237,0.0
+LaLiga,weekdag,di,3,-0.0486,0.333
+LaLiga,weekdag,vr,3,-0.0237,0.0
 League One,moment,1 tot 2 dagen vooraf,3,-0.108,0.333
 League One,weekdag,di,3,-0.108,0.333
+Liga Portugal,moment,2 tot 4 dagen vooraf,3,-0.0356,0.667
+Liga Portugal,moment,6 tot 24 uur vooraf,3,-0.0511,0.333
+Liga Portugal,weekdag,di,3,-0.0356,0.667
+Liga Portugal,weekdag,vr,3,-0.0511,0.333
+Ligue 1,moment,2 tot 4 dagen vooraf,3,-0.0249,0.333
+Ligue 1,moment,6 tot 24 uur vooraf,3,-0.0158,0.333
+Ligue 1,weekdag,di,3,-0.0249,0.333
+Ligue 1,weekdag,vr,3,-0.0158,0.333
+Pro League,moment,2 tot 4 dagen vooraf,3,-0.0733,0.0
+Pro League,moment,6 tot 24 uur vooraf,3,-0.047,0.0
+Pro League,weekdag,di,3,-0.0733,0.0
+Pro League,weekdag,vr,3,-0.047,0.0
+Serie A,moment,2 tot 4 dagen vooraf,3,-0.015,0.667
+Serie A,moment,6 tot 24 uur vooraf,3,-0.0197,0.333
+Serie A,weekdag,di,3,-0.015,0.667
+Serie A,weekdag,vr,3,-0.0197,0.333
+Super Lig,moment,2 tot 4 dagen vooraf,3,-0.0434,0.0
+Super Lig,moment,6 tot 24 uur vooraf,3,-0.0434,0.0
+Super Lig,weekdag,di,3,-0.0434,0.0
+Super Lig,weekdag,vr,3,-0.0434,0.0
 UEFA Champions League,moment,6 tot 24 uur vooraf,27,-0.0045,0.519
 UEFA Champions League,weekdag,di,27,-0.0045,0.519
