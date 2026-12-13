@@ -1,5 +1,5 @@
 {
- "taken": "2026-12-12T0751Z",
+ "taken": "2026-12-13T0605Z",
  "books": [
   "pinnacle+30"
  ],
@@ -7,1904 +7,6 @@
   "pinnacle+30 [616, 33994]: OddsPapi /odds-by-tournaments: HTTP 404"
  ],
  "fixtures": [
-  {
-   "fixtureId": "id1000005272723392",
-   "start": "2026-12-12T10:30:00.000Z",
-   "tournamentId": 52,
-   "tournament": "Super Lig",
-   "sport": "voetbal",
-   "home": "Erzurumspor FK",
-   "away": "Kasimpasa Istanbul",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.775,
-      "2": 2.1
-     },
-     "DC": {
-      "1X": 1.423,
-      "12": 1.377,
-      "X2": 1.555
-     },
-     "1X2": {
-      "1": 2.56,
-      "X": 3.25,
-      "2": 3.02
-     },
-     "OU2.5": {
-      "over": 2.04,
-      "under": 1.854
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000004472514032",
-   "start": "2026-12-12T12:00:00.000Z",
-   "tournamentId": 44,
-   "tournament": "2. Bundesliga",
-   "sport": "voetbal",
-   "home": "Hertha BSC",
-   "away": "SV Darmstadt 98",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.133,
-      "2": 6.79
-     },
-     "1X2": {
-      "1": 1.359,
-      "X": 5.77,
-      "2": 8.34
-     },
-     "OU2.5": {
-      "under": 3.01,
-      "over": 1.414
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000004472514038",
-   "start": "2026-12-12T12:00:00.000Z",
-   "tournamentId": 44,
-   "tournament": "2. Bundesliga",
-   "sport": "voetbal",
-   "home": "Holstein Kiel",
-   "away": "Hannover 96",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.769,
-      "2": 2.13
-     },
-     "1X2": {
-      "1": 2.44,
-      "X": 3.63,
-      "2": 2.94
-     },
-     "OU2.5": {
-      "under": 2.19,
-      "over": 1.729
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000004472514044",
-   "start": "2026-12-12T12:00:00.000Z",
-   "tournamentId": 44,
-   "tournament": "2. Bundesliga",
-   "sport": "voetbal",
-   "home": "Eintracht Braunschweig",
-   "away": "Karlsruher SC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.523,
-      "2": 2.64
-     },
-     "1X2": {
-      "1": 2.05,
-      "X": 3.88,
-      "2": 3.56
-     },
-     "OU2.5": {
-      "over": 1.645,
-      "under": 2.37
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340164",
-   "start": "2026-12-12T12:30:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Preston North End",
-   "away": "Middlesbrough FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 5.49,
-      "2": 1.171
-     },
-     "DC": {
-      "1X": 2.84,
-      "12": 1.217,
-      "X2": 1.128
-     },
-     "1X2": {
-      "1": 6.89,
-      "X": 4.71,
-      "2": 1.476
-     },
-     "OU2.5": {
-      "over": 1.313,
-      "under": 3.19
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340166",
-   "start": "2026-12-12T12:30:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Queens Park Rangers",
-   "away": "Watford FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.208,
-      "2": 4.78
-     },
-     "DC": {
-      "1X": 1.151,
-      "12": 1.236,
-      "X2": 2.6
-     },
-     "1X2": {
-      "1": 1.543,
-      "X": 4.46,
-      "2": 6.17
-     },
-     "OU2.5": {
-      "over": 1.709,
-      "under": 2.23
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340170",
-   "start": "2026-12-12T12:30:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Stoke City",
-   "away": "West Bromwich Albion",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.09,
-      "2": 1.787
-     },
-     "DC": {
-      "1X": 1.526,
-      "12": 1.411,
-      "X2": 1.409
-     },
-     "1X2": {
-      "1": 3.08,
-      "X": 3.08,
-      "2": 2.63
-     },
-     "OU2.5": {
-      "under": 1.625,
-      "over": 2.39
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341456",
-   "start": "2026-12-12T12:30:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Burton Albion",
-   "away": "Reading FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 3.51,
-      "2": 1.318
-     },
-     "DC": {
-      "1X": 2.23,
-      "12": 1.238,
-      "X2": 1.224
-     },
-     "1X2": {
-      "1": 4.53,
-      "X": 4.34,
-      "2": 1.699
-     },
-     "OU2.5": {
-      "over": 1.684,
-      "under": 2.25
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341476",
-   "start": "2026-12-12T12:30:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Stevenage FC",
-   "away": "Stockport County FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 3.46,
-      "2": 1.325
-     },
-     "DC": {
-      "1X": 2.14,
-      "12": 1.27,
-      "X2": 1.221
-     },
-     "1X2": {
-      "1": 4.57,
-      "X": 4.02,
-      "2": 1.751
-     },
-     "OU2.5": {
-      "over": 1.746,
-      "under": 2.15
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000000872478776",
-   "start": "2026-12-12T13:00:00.000Z",
-   "tournamentId": 8,
-   "tournament": "LaLiga",
-   "sport": "voetbal",
-   "home": "Levante UD",
-   "away": "Deportivo Alaves",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.03,
-      "2": 1.833
-     },
-     "DC": {
-      "1X": 1.558,
-      "12": 1.333,
-      "X2": 1.469
-     },
-     "1X2": {
-      "1": 2.83,
-      "X": 3.52,
-      "2": 2.55
-     },
-     "OU2.5": {
-      "over": 1.8,
-      "under": 2.09
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000005272723380",
-   "start": "2026-12-12T13:00:00.000Z",
-   "tournamentId": 52,
-   "tournament": "Super Lig",
-   "sport": "voetbal",
-   "home": "Alanyaspor",
-   "away": "Samsunspor",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.925,
-      "2": 1.925
-     },
-     "DC": {
-      "1X": 1.512,
-      "12": 1.33,
-      "X2": 1.518
-     },
-     "1X2": {
-      "1": 2.66,
-      "X": 3.55,
-      "2": 2.68
-     },
-     "OU2.5": {
-      "under": 2.02,
-      "over": 1.877
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002371945468",
-   "start": "2026-12-12T14:00:00.000Z",
-   "tournamentId": 23,
-   "tournament": "Serie A",
-   "sport": "voetbal",
-   "home": "Cagliari Calcio",
-   "away": "Venezia FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.13,
-      "2": 1.757
-     },
-     "DC": {
-      "1X": 1.555,
-      "12": 1.39,
-      "X2": 1.408
-     },
-     "1X2": {
-      "1": 3.07,
-      "X": 3.18,
-      "2": 2.57
-     },
-     "OU2.5": {
-      "under": 1.746,
-      "over": 2.17
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003572513364",
-   "start": "2026-12-12T14:30:00.000Z",
-   "tournamentId": 35,
-   "tournament": "Bundesliga",
-   "sport": "voetbal",
-   "home": "Borussia Dortmund",
-   "away": "FC Augsburg",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.297,
-      "2": 3.74
-     },
-     "DC": {
-      "1X": 1.217,
-      "12": 1.219,
-      "X2": 2.37
-     },
-     "1X2": {
-      "1": 1.636,
-      "X": 4.71,
-      "2": 4.76
-     },
-     "OU2.5": {
-      "under": 2.71,
-      "over": 1.454
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003572513366",
-   "start": "2026-12-12T14:30:00.000Z",
-   "tournamentId": 35,
-   "tournament": "Bundesliga",
-   "sport": "voetbal",
-   "home": "VfB Stuttgart",
-   "away": "Union Berlin",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.184,
-      "2": 5.22
-     },
-     "DC": {
-      "1X": 1.143,
-      "12": 1.185,
-      "X2": 2.94
-     },
-     "1X2": {
-      "1": 1.444,
-      "X": 5.32,
-      "2": 6.48
-     },
-     "OU2.5": {
-      "over": 1.364,
-      "under": 3.17
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003572513376",
-   "start": "2026-12-12T14:30:00.000Z",
-   "tournamentId": 35,
-   "tournament": "Bundesliga",
-   "sport": "voetbal",
-   "home": "1. FC Cologne",
-   "away": "RB Leipzig",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 3.01,
-      "2": 1.416
-     },
-     "DC": {
-      "1X": 2.03,
-      "12": 1.255,
-      "X2": 1.284
-     },
-     "1X2": {
-      "1": 3.92,
-      "X": 4.23,
-      "2": 1.847
-     },
-     "OU2.5": {
-      "under": 3.17,
-      "over": 1.364
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003572513380",
-   "start": "2026-12-12T14:30:00.000Z",
-   "tournamentId": 35,
-   "tournament": "Bundesliga",
-   "sport": "voetbal",
-   "home": "SC Paderborn 07",
-   "away": "SV 07 Elversberg",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.793,
-      "2": 2.08
-     },
-     "DC": {
-      "1X": 1.473,
-      "12": 1.298,
-      "X2": 1.609
-     },
-     "1X2": {
-      "1": 2.42,
-      "X": 3.8,
-      "2": 2.83
-     },
-     "OU2.5": {
-      "over": 1.311,
-      "under": 3.29
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001772221484",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 17,
-   "tournament": "Premier League",
-   "sport": "voetbal",
-   "home": "Fulham FC",
-   "away": "Brentford FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.36,
-      "2": 1.628
-     },
-     "DC": {
-      "1X": 1.684,
-      "12": 1.337,
-      "X2": 1.37
-     },
-     "1X2": {
-      "1": 3.28,
-      "X": 3.49,
-      "2": 2.27
-     },
-     "OU2.5": {
-      "over": 1.847,
-      "under": 2.03
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001772221488",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 17,
-   "tournament": "Premier League",
-   "sport": "voetbal",
-   "home": "Ipswich Town",
-   "away": "Newcastle United",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.65,
-      "2": 1.512
-     },
-     "DC": {
-      "1X": 1.793,
-      "12": 1.325,
-      "X2": 1.318
-     },
-     "1X2": {
-      "1": 3.65,
-      "X": 3.58,
-      "2": 2.09
-     },
-     "OU2.5": {
-      "under": 2.3,
-      "over": 1.671
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001772221490",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 17,
-   "tournament": "Premier League",
-   "sport": "voetbal",
-   "home": "Liverpool FC",
-   "away": "Leeds United",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.478,
-      "2": 2.76
-     },
-     "DC": {
-      "1X": 1.303,
-      "12": 1.315,
-      "X2": 1.847
-     },
-     "1X2": {
-      "1": 2.03,
-      "X": 3.65,
-      "2": 3.78
-     },
-     "OU2.5": {
-      "under": 2.22,
-      "over": 1.709
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340152",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Blackburn Rovers",
-   "away": "Derby County",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.636,
-      "2": 2.34
-     },
-     "DC": {
-      "1X": 1.371,
-      "12": 1.343,
-      "X2": 1.671
-     },
-     "1X2": {
-      "1": 2.31,
-      "X": 3.45,
-      "2": 3.26
-     },
-     "OU2.5": {
-      "under": 1.934,
-      "over": 1.952
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340156",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Cardiff City",
-   "away": "Southampton FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.31,
-      "2": 1.649
-     },
-     "DC": {
-      "1X": 1.724,
-      "12": 1.282,
-      "X2": 1.408
-     },
-     "1X2": {
-      "1": 3.07,
-      "X": 3.98,
-      "2": 2.2
-     },
-     "OU2.5": {
-      "under": 3.09,
-      "over": 1.395
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340158",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Charlton Athletic",
-   "away": "Swansea City",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.27,
-      "2": 1.671
-     },
-     "DC": {
-      "1X": 1.657,
-      "12": 1.33,
-      "X2": 1.396
-     },
-     "1X2": {
-      "1": 3.14,
-      "X": 3.54,
-      "2": 2.32
-     },
-     "OU2.5": {
-      "under": 2.45,
-      "over": 1.523
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340162",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Portsmouth FC",
-   "away": "Birmingham City",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.0,
-      "2": 1.854
-     },
-     "DC": {
-      "1X": 1.52,
-      "12": 1.369,
-      "X2": 1.46
-     },
-     "1X2": {
-      "1": 2.86,
-      "X": 3.29,
-      "2": 2.65
-     },
-     "OU2.5": {
-      "over": 2.16,
-      "under": 1.757
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340168",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Sheffield United",
-   "away": "Burnley FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.357,
-      "2": 3.32
-     },
-     "DC": {
-      "1X": 1.239,
-      "12": 1.284,
-      "X2": 2.08
-     },
-     "1X2": {
-      "1": 1.819,
-      "X": 3.9,
-      "2": 4.41
-     },
-     "OU2.5": {
-      "over": 1.781,
-      "under": 2.12
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340172",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "West Ham United",
-   "away": "Bristol City",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.176,
-      "2": 5.38
-     },
-     "DC": {
-      "1X": 1.132,
-      "12": 1.217,
-      "X2": 2.82
-     },
-     "1X2": {
-      "1": 1.478,
-      "X": 4.73,
-      "2": 6.82
-     },
-     "OU2.5": {
-      "under": 2.94,
-      "over": 1.362
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001872340174",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 18,
-   "tournament": "Championship",
-   "sport": "voetbal",
-   "home": "Wolverhampton Wanderers",
-   "away": "Millwall FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.176,
-      "2": 5.38
-     },
-     "DC": {
-      "1X": 1.132,
-      "12": 1.213,
-      "X2": 2.84
-     },
-     "1X2": {
-      "1": 1.471,
-      "X": 4.8,
-      "2": 6.8
-     },
-     "OU2.5": {
-      "under": 2.32,
-      "over": 1.653
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341454",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Bradford City FC",
-   "away": "AFC Wimbledon",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.157,
-      "2": 5.69
-     },
-     "DC": {
-      "1X": 1.119,
-      "12": 1.209,
-      "X2": 2.9
-     },
-     "1X2": {
-      "1": 1.446,
-      "X": 4.76,
-      "2": 7.17
-     },
-     "OU2.5": {
-      "under": 2.19,
-      "over": 1.719
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341458",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Doncaster Rovers",
-   "away": "Bromley FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.282,
-      "2": 3.81
-     },
-     "DC": {
-      "1X": 1.198,
-      "12": 1.248,
-      "X2": 2.29
-     },
-     "1X2": {
-      "1": 1.666,
-      "X": 4.22,
-      "2": 4.94
-     },
-     "OU2.5": {
-      "over": 1.662,
-      "under": 2.29
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341460",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Huddersfield Town",
-   "away": "Leyton Orient London",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.176,
-      "2": 5.25
-     },
-     "DC": {
-      "1X": 1.129,
-      "12": 1.224,
-      "X2": 2.75
-     },
-     "1X2": {
-      "1": 1.487,
-      "X": 4.53,
-      "2": 6.73
-     },
-     "OU2.5": {
-      "over": 1.746,
-      "under": 2.15
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341464",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Luton Town",
-   "away": "Wigan Athletic",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.203,
-      "2": 4.76
-     },
-     "DC": {
-      "1X": 1.144,
-      "12": 1.208,
-      "X2": 2.73
-     },
-     "1X2": {
-      "1": 1.49,
-      "X": 4.78,
-      "2": 6.21
-     },
-     "OU2.5": {
-      "under": 2.41,
-      "over": 1.598
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341466",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Mansfield Town",
-   "away": "Wycombe Wanderers",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.769,
-      "2": 2.09
-     },
-     "DC": {
-      "1X": 1.456,
-      "12": 1.299,
-      "X2": 1.606
-     },
-     "1X2": {
-      "1": 2.41,
-      "X": 3.72,
-      "2": 2.84
-     },
-     "OU2.5": {
-      "under": 2.15,
-      "over": 1.74
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341468",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Milton Keynes Dons",
-   "away": "Cambridge United",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.448,
-      "2": 2.83
-     },
-     "DC": {
-      "1X": 1.289,
-      "12": 1.288,
-      "X2": 1.909
-     },
-     "1X2": {
-      "1": 1.943,
-      "X": 3.84,
-      "2": 3.79
-     },
-     "OU2.5": {
-      "under": 2.05,
-      "over": 1.813
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341470",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Notts County",
-   "away": "Plymouth Argyle",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.813,
-      "2": 2.03
-     },
-     "DC": {
-      "1X": 1.476,
-      "12": 1.303,
-      "X2": 1.574
-     },
-     "1X2": {
-      "1": 2.48,
-      "X": 3.69,
-      "2": 2.77
-     },
-     "OU2.5": {
-      "over": 1.847,
-      "under": 2.04
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341472",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Oxford United",
-   "away": "Blackpool FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.23,
-      "2": 4.37
-     },
-     "DC": {
-      "1X": 1.165,
-      "12": 1.239,
-      "X2": 2.47
-     },
-     "1X2": {
-      "1": 1.581,
-      "X": 4.33,
-      "2": 5.63
-     },
-     "OU2.5": {
-      "under": 2.41,
-      "over": 1.595
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002472341474",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 24,
-   "tournament": "League One",
-   "sport": "voetbal",
-   "home": "Peterborough United",
-   "away": "Barnsley FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.537,
-      "2": 2.54
-     },
-     "DC": {
-      "1X": 1.35,
-      "12": 1.26,
-      "X2": 1.84
-     },
-     "1X2": {
-      "1": 2.03,
-      "X": 4.08,
-      "2": 3.34
-     },
-     "OU2.5": {
-      "over": 1.483,
-      "under": 2.7
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003672201768",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 36,
-   "tournament": "Premiership",
-   "sport": "voetbal",
-   "home": "Dundee United",
-   "away": "St Mirren FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.284,
-      "2": 3.86
-     },
-     "DC": {
-      "1X": 1.205,
-      "12": 1.231,
-      "X2": 2.37
-     },
-     "1X2": {
-      "1": 1.632,
-      "X": 4.55,
-      "2": 4.97
-     },
-     "OU2.5": {
-      "over": 1.467,
-      "under": 2.79
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003672201770",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 36,
-   "tournament": "Premiership",
-   "sport": "voetbal",
-   "home": "Falkirk FC",
-   "away": "Aberdeen FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.763,
-      "2": 2.12
-     },
-     "DC": {
-      "1X": 1.431,
-      "12": 1.343,
-      "X2": 1.591
-     },
-     "1X2": {
-      "1": 2.47,
-      "X": 3.45,
-      "2": 2.98
-     },
-     "OU2.5": {
-      "over": 1.925,
-      "under": 1.961
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003672201774",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 36,
-   "tournament": "Premiership",
-   "sport": "voetbal",
-   "home": "Kilmarnock FC",
-   "away": "Dundee FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.425,
-      "2": 2.97
-     },
-     "DC": {
-      "1X": 1.277,
-      "12": 1.293,
-      "X2": 1.952
-     },
-     "1X2": {
-      "1": 1.917,
-      "X": 3.87,
-      "2": 3.97
-     },
-     "OU2.5": {
-      "under": 2.38,
-      "over": 1.625
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003872366492",
-   "start": "2026-12-12T15:00:00.000Z",
-   "tournamentId": 38,
-   "tournament": "Pro League",
-   "sport": "voetbal",
-   "home": "KV Kortrijk",
-   "away": "Lommel SK",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.552,
-      "2": 2.53
-     },
-     "DC": {
-      "1X": 1.349,
-      "12": 1.297,
-      "X2": 1.793
-     },
-     "1X2": {
-      "1": 2.1,
-      "X": 3.8,
-      "2": 3.41
-     },
-     "OU2.5": {
-      "under": 2.28,
-      "over": 1.68
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000000872478784",
-   "start": "2026-12-12T15:15:00.000Z",
-   "tournamentId": 8,
-   "tournament": "LaLiga",
-   "sport": "voetbal",
-   "home": "Villarreal CF",
-   "away": "Rayo Vallecano",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.324,
-      "2": 3.53
-     },
-     "DC": {
-      "1X": 1.228,
-      "12": 1.247,
-      "X2": 2.23
-     },
-     "1X2": {
-      "1": 1.709,
-      "X": 4.33,
-      "2": 4.61
-     },
-     "OU2.5": {
-      "over": 1.469,
-      "under": 2.77
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003772041310",
-   "start": "2026-12-12T15:30:00.000Z",
-   "tournamentId": 37,
-   "tournament": "Eredivisie",
-   "sport": "voetbal",
-   "home": "FC Utrecht",
-   "away": "Fortuna Sittard",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.297,
-      "2": 3.74
-     },
-     "DC": {
-      "1X": 1.207,
-      "12": 1.257,
-      "X2": 2.27
-     },
-     "1X2": {
-      "1": 1.694,
-      "X": 4.18,
-      "2": 4.89
-     },
-     "OU2.5": {
-      "over": 1.636,
-      "under": 2.35
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000023872531058",
-   "start": "2026-12-12T15:30:00.000Z",
-   "tournamentId": 238,
-   "tournament": "Liga Portugal",
-   "sport": "voetbal",
-   "home": "Estoril Praia",
-   "away": "Santa Clara Azores",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.04,
-      "2": 1.819
-     },
-     "DC": {
-      "1X": 1.534,
-      "12": 1.373,
-      "X2": 1.444
-     },
-     "1X2": {
-      "1": 2.91,
-      "X": 3.31,
-      "2": 2.6
-     },
-     "OU2.5": {
-      "over": 2.05,
-      "under": 1.847
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000005272723378",
-   "start": "2026-12-12T16:00:00.000Z",
-   "tournamentId": 52,
-   "tournament": "Super Lig",
-   "sport": "voetbal",
-   "home": "Eyupspor",
-   "away": "Galatasaray Istanbul",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 17.68,
-      "2": 1.032
-     },
-     "DC": {
-      "1X": 7.14,
-      "12": 1.07,
-      "X2": 1.03
-     },
-     "1X2": {
-      "1": 20.48,
-      "X": 10.77,
-      "2": 1.118
-     },
-     "OU2.5": {
-      "under": 3.17,
-      "over": 1.366
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003472036360",
-   "start": "2026-12-12T16:15:00.000Z",
-   "tournamentId": 34,
-   "tournament": "Ligue 1",
-   "sport": "voetbal",
-   "home": "Paris Saint-Germain",
-   "away": "Paris FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.216,
-      "2": 4.65
-     },
-     "DC": {
-      "1X": 1.163,
-      "12": 1.206,
-      "X2": 2.69
-     },
-     "1X2": {
-      "1": 1.52,
-      "X": 4.9,
-      "2": 5.79
-     },
-     "OU2.5": {
-      "under": 2.92,
-      "over": 1.418
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002371945480",
-   "start": "2026-12-12T17:00:00.000Z",
-   "tournamentId": 23,
-   "tournament": "Serie A",
-   "sport": "voetbal",
-   "home": "US Lecce",
-   "away": "Sassuolo Calcio",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.05,
-      "2": 1.813
-     },
-     "DC": {
-      "1X": 1.546,
-      "12": 1.359,
-      "X2": 1.448
-     },
-     "1X2": {
-      "1": 2.91,
-      "X": 3.35,
-      "2": 2.58
-     },
-     "OU2.5": {
-      "over": 1.862,
-      "under": 2.04
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003872366494",
-   "start": "2026-12-12T17:15:00.000Z",
-   "tournamentId": 38,
-   "tournament": "Pro League",
-   "sport": "voetbal",
-   "home": "RAAL La Louviere",
-   "away": "Royal Antwerp FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.653,
-      "2": 2.3
-     },
-     "DC": {
-      "1X": 1.384,
-      "12": 1.336,
-      "X2": 1.662
-     },
-     "1X2": {
-      "1": 2.31,
-      "X": 3.5,
-      "2": 3.2
-     },
-     "OU2.5": {
-      "under": 1.854,
-      "over": 2.04
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000000872478778",
-   "start": "2026-12-12T17:30:00.000Z",
-   "tournamentId": 8,
-   "tournament": "LaLiga",
-   "sport": "voetbal",
-   "home": "Malaga CF",
-   "away": "FC Barcelona",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 11.96,
-      "2": 1.056
-     },
-     "DC": {
-      "1X": 5.68,
-      "12": 1.085,
-      "X2": 1.049
-     },
-     "1X2": {
-      "1": 13.99,
-      "X": 9.23,
-      "2": 1.164
-     },
-     "OU2.5": {
-      "over": 1.409,
-      "under": 2.8
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000001772221492",
-   "start": "2026-12-12T17:30:00.000Z",
-   "tournamentId": 17,
-   "tournament": "Premier League",
-   "sport": "voetbal",
-   "home": "Manchester City",
-   "away": "Chelsea FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.282,
-      "2": 3.88
-     },
-     "DC": {
-      "1X": 1.204,
-      "12": 1.234,
-      "X2": 2.37
-     },
-     "1X2": {
-      "1": 1.636,
-      "X": 4.5,
-      "2": 4.96
-     },
-     "OU2.5": {
-      "under": 2.76,
-      "over": 1.458
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003572513372",
-   "start": "2026-12-12T17:30:00.000Z",
-   "tournamentId": 35,
-   "tournament": "Bundesliga",
-   "sport": "voetbal",
-   "home": "Borussia Monchengladbach",
-   "away": "Eintracht Frankfurt",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.28,
-      "2": 1.666
-     },
-     "DC": {
-      "1X": 1.714,
-      "12": 1.276,
-      "X2": 1.42
-     },
-     "1X2": {
-      "1": 3.03,
-      "X": 4.0,
-      "2": 2.22
-     },
-     "OU2.5": {
-      "under": 2.97,
-      "over": 1.406
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003772041316",
-   "start": "2026-12-12T17:45:00.000Z",
-   "tournamentId": 37,
-   "tournament": "Eredivisie",
-   "sport": "voetbal",
-   "home": "SC Heerenveen",
-   "away": "Go Ahead Eagles",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.296,
-      "2": 3.74
-     },
-     "DC": {
-      "1X": 1.215,
-      "12": 1.226,
-      "X2": 2.35
-     },
-     "1X2": {
-      "1": 1.645,
-      "X": 4.6,
-      "2": 4.78
-     },
-     "OU2.5": {
-      "under": 3.06,
-      "over": 1.4
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000023872531062",
-   "start": "2026-12-12T18:00:00.000Z",
-   "tournamentId": 238,
-   "tournament": "Liga Portugal",
-   "sport": "voetbal",
-   "home": "Maritimo Madeira",
-   "away": "Rio Ave FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.483,
-      "2": 2.75
-     },
-     "DC": {
-      "1X": 1.289,
-      "12": 1.353,
-      "X2": 1.8
-     },
-     "1X2": {
-      "1": 2.1,
-      "X": 3.37,
-      "2": 3.87
-     },
-     "OU2.5": {
-      "under": 1.709,
-      "over": 2.23
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000004472514036",
-   "start": "2026-12-12T19:30:00.000Z",
-   "tournamentId": 44,
-   "tournament": "2. Bundesliga",
-   "sport": "voetbal",
-   "home": "Dynamo Dresden",
-   "away": "Energie Cottbus",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.383,
-      "2": 3.22
-     },
-     "1X2": {
-      "1": 1.787,
-      "X": 4.4,
-      "2": 4.16
-     },
-     "OU2.5": {
-      "under": 2.86,
-      "over": 1.45
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000002371945470",
-   "start": "2026-12-12T19:45:00.000Z",
-   "tournamentId": 23,
-   "tournament": "Serie A",
-   "sport": "voetbal",
-   "home": "Como 1907",
-   "away": "Bologna FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.233,
-      "2": 4.41
-     },
-     "DC": {
-      "1X": 1.164,
-      "12": 1.272,
-      "X2": 2.4
-     },
-     "1X2": {
-      "1": 1.625,
-      "X": 4.04,
-      "2": 5.81
-     },
-     "OU2.5": {
-      "under": 2.9,
-      "over": 1.387
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003472036346",
-   "start": "2026-12-12T19:45:00.000Z",
-   "tournamentId": 34,
-   "tournament": "Ligue 1",
-   "sport": "voetbal",
-   "home": "Angers SCO",
-   "away": "Strasbourg Alsace",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 2.89,
-      "2": 1.444
-     },
-     "DC": {
-      "1X": 1.909,
-      "12": 1.304,
-      "X2": 1.284
-     },
-     "1X2": {
-      "1": 3.92,
-      "X": 3.74,
-      "2": 1.961
-     },
-     "OU2.5": {
-      "over": 1.714,
-      "under": 2.22
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003472036350",
-   "start": "2026-12-12T19:45:00.000Z",
-   "tournamentId": 34,
-   "tournament": "Ligue 1",
-   "sport": "voetbal",
-   "home": "Stade Brest 29",
-   "away": "ESTAC Troyes",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.32,
-      "2": 3.56
-     },
-     "DC": {
-      "1X": 1.217,
-      "12": 1.279,
-      "X2": 2.16
-     },
-     "1X2": {
-      "1": 1.757,
-      "X": 3.97,
-      "2": 4.73
-     },
-     "OU2.5": {
-      "under": 3.53,
-      "over": 1.277
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003472036352",
-   "start": "2026-12-12T19:45:00.000Z",
-   "tournamentId": 34,
-   "tournament": "Ligue 1",
-   "sport": "voetbal",
-   "home": "Le Havre AC",
-   "away": "Le Mans FC",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.892,
-      "2": 1.961
-     },
-     "DC": {
-      "1X": 1.48,
-      "12": 1.362,
-      "X2": 1.51
-     },
-     "1X2": {
-      "1": 2.68,
-      "X": 3.33,
-      "2": 2.8
-     },
-     "OU2.5": {
-      "over": 2.0,
-      "under": 1.892
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003472036358",
-   "start": "2026-12-12T19:45:00.000Z",
-   "tournamentId": 34,
-   "tournament": "Ligue 1",
-   "sport": "voetbal",
-   "home": "OGC Nice",
-   "away": "Racing Club De Lens",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.751,
-      "2": 2.14
-     },
-     "DC": {
-      "1X": 1.444,
-      "12": 1.315,
-      "X2": 1.617
-     },
-     "1X2": {
-      "1": 2.4,
-      "X": 3.66,
-      "2": 2.94
-     },
-     "OU2.5": {
-      "under": 2.33,
-      "over": 1.649
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003872366496",
-   "start": "2026-12-12T19:45:00.000Z",
-   "tournamentId": 38,
-   "tournament": "Pro League",
-   "sport": "voetbal",
-   "home": "SV Zulte Waregem",
-   "away": "Standard Liege",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.8,
-      "2": 2.05
-     },
-     "DC": {
-      "1X": 1.436,
-      "12": 1.358,
-      "X2": 1.543
-     },
-     "1X2": {
-      "1": 2.57,
-      "X": 3.32,
-      "2": 2.94
-     },
-     "OU2.5": {
-      "over": 1.952,
-      "under": 1.934
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003872366502",
-   "start": "2026-12-12T19:45:00.000Z",
-   "tournamentId": 38,
-   "tournament": "Pro League",
-   "sport": "voetbal",
-   "home": "SK Beveren",
-   "away": "Cercle Brugge",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.847,
-      "2": 2.01
-     },
-     "DC": {
-      "1X": 1.467,
-      "12": 1.359,
-      "X2": 1.54
-     },
-     "1X2": {
-      "1": 2.62,
-      "X": 3.35,
-      "2": 2.86
-     },
-     "OU2.5": {
-      "over": 1.719,
-      "under": 2.21
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000000872478768",
-   "start": "2026-12-12T20:00:00.000Z",
-   "tournamentId": 8,
-   "tournament": "LaLiga",
-   "sport": "voetbal",
-   "home": "Real Betis Seville",
-   "away": "Racing Santander",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.227,
-      "2": 4.49
-     },
-     "DC": {
-      "1X": 1.174,
-      "12": 1.191,
-      "X2": 2.7
-     },
-     "1X2": {
-      "1": 1.51,
-      "X": 5.18,
-      "2": 5.56
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000003772041312",
-   "start": "2026-12-12T20:00:00.000Z",
-   "tournamentId": 37,
-   "tournament": "Eredivisie",
-   "sport": "voetbal",
-   "home": "PEC Zwolle",
-   "away": "Excelsior Rotterdam",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 1.775,
-      "2": 2.09
-     },
-     "DC": {
-      "1X": 1.44,
-      "12": 1.328,
-      "X2": 1.578
-     },
-     "1X2": {
-      "1": 2.47,
-      "X": 3.5,
-      "2": 2.9
-     },
-     "OU2.5": {
-      "under": 2.06,
-      "over": 1.806
-     }
-    }
-   }
-  },
-  {
-   "fixtureId": "id1000023872531060",
-   "start": "2026-12-12T20:30:00.000Z",
-   "tournamentId": 238,
-   "tournament": "Liga Portugal",
-   "sport": "voetbal",
-   "home": "Gil Vicente Barcelos",
-   "away": "Sporting CP",
-   "odds": {
-    "pinnacle+30": {
-     "DNB": {
-      "1": 3.19,
-      "2": 1.37
-     },
-     "DC": {
-      "1X": 2.03,
-      "12": 1.284,
-      "X2": 1.245
-     },
-     "1X2": {
-      "1": 4.29,
-      "X": 3.83,
-      "2": 1.833
-     },
-     "OU2.5": {
-      "under": 1.877,
-      "over": 2.0
-     }
-    }
-   }
-  },
   {
    "fixtureId": "id1000005272723390",
    "start": "2026-12-13T10:30:00.000Z",
@@ -1916,22 +18,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.309,
-      "2": 3.52
+      "1": 1.312,
+      "2": 3.62
      },
      "DC": {
-      "1X": 1.209,
-      "12": 1.269,
-      "X2": 2.15
+      "1X": 1.205,
+      "12": 1.311,
+      "X2": 2.11
      },
      "1X2": {
-      "1": 1.729,
-      "X": 3.9,
-      "2": 4.62
+      "1": 1.787,
+      "X": 3.69,
+      "2": 4.93
      },
      "OU2.5": {
-      "over": 1.869,
-      "under": 1.99
+      "over": 2.08,
+      "under": 1.806
      }
     }
    }
@@ -1947,22 +49,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.03,
-      "2": 14.91
+      "1": 1.043,
+      "2": 13.13
      },
      "DC": {
-      "1X": 1.027,
-      "12": 1.049,
-      "X2": 7.39
+      "1X": 1.039,
+      "12": 1.063,
+      "X2": 6.45
      },
      "1X2": {
-      "1": 1.097,
-      "X": 11.18,
-      "2": 16.03
+      "1": 1.129,
+      "X": 10.52,
+      "2": 14.68
      },
      "OU2.5": {
-      "over": 1.154,
-      "under": 5.03
+      "over": 1.183,
+      "under": 4.72
      }
     }
    }
@@ -1978,22 +80,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.55,
-      "2": 1.546
+      "1": 2.63,
+      "2": 1.518
      },
      "DC": {
-      "1X": 1.775,
-      "12": 1.317,
-      "X2": 1.336
+      "1X": 1.8,
+      "12": 1.32,
+      "X2": 1.32
      },
      "1X2": {
-      "1": 3.5,
-      "X": 3.64,
-      "2": 2.13
+      "1": 3.62,
+      "X": 3.62,
+      "2": 2.09
      },
      "OU2.5": {
-      "under": 2.42,
-      "over": 1.606
+      "over": 1.609,
+      "under": 2.42
      }
     }
    }
@@ -2008,14 +110,18 @@
    "away": "1. FC Heidenheim",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.632,
+      "2": 2.37
+     },
      "1X2": {
-      "1": 2.17,
-      "X": 3.79,
-      "2": 3.15
+      "1": 2.2,
+      "X": 3.87,
+      "2": 3.2
      },
      "OU2.5": {
-      "over": 1.529,
-      "under": 2.57
+      "over": 1.537,
+      "under": 2.61
      }
     }
    }
@@ -2031,17 +137,17 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.8,
-      "2": 1.456
+      "1": 2.71,
+      "2": 1.505
      },
      "1X2": {
-      "1": 3.64,
+      "1": 3.57,
       "X": 4.11,
-      "2": 1.9
+      "2": 1.99
      },
      "OU2.5": {
-      "over": 1.51,
-      "under": 2.63
+      "under": 2.66,
+      "over": 1.52
      }
     }
    }
@@ -2057,17 +163,17 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.71,
-      "2": 1.483
+      "1": 2.72,
+      "2": 1.5
      },
      "1X2": {
-      "1": 3.68,
-      "X": 3.61,
-      "2": 2.02
+      "1": 3.77,
+      "X": 3.59,
+      "2": 2.08
      },
      "OU2.5": {
-      "over": 1.819,
-      "under": 2.04
+      "under": 1.99,
+      "over": 1.917
      }
     }
    }
@@ -2083,22 +189,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.342,
-      "2": 3.3
+      "1": 1.44,
+      "2": 2.91
      },
      "DC": {
-      "1X": 1.224,
-      "12": 1.291,
-      "X2": 2.04
+      "1X": 1.278,
+      "12": 1.317,
+      "X2": 1.9
      },
      "1X2": {
-      "1": 1.806,
-      "X": 3.7,
-      "2": 4.41
+      "1": 1.98,
+      "X": 3.64,
+      "2": 3.98
      },
      "OU2.5": {
-      "over": 1.735,
-      "under": 2.15
+      "over": 1.793,
+      "under": 2.1
      }
     }
    }
@@ -2114,22 +220,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.11,
-      "2": 7.57
+      "1": 1.136,
+      "2": 6.49
      },
      "DC": {
-      "1X": 1.088,
-      "12": 1.171,
-      "X2": 3.55
+      "1X": 1.099,
+      "12": 1.198,
+      "X2": 3.21
      },
      "1X2": {
-      "1": 1.331,
-      "X": 5.66,
-      "2": 9.36
+      "1": 1.395,
+      "X": 5.13,
+      "2": 8.09
      },
      "OU2.5": {
-      "over": 1.689,
-      "under": 2.25
+      "over": 1.8,
+      "under": 2.08
      }
     }
    }
@@ -2145,22 +251,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.641,
-      "2": 2.28
+      "1": 1.625,
+      "2": 2.36
      },
      "DC": {
-      "1X": 1.4,
-      "12": 1.271,
-      "X2": 1.704
+      "1X": 1.393,
+      "12": 1.284,
+      "X2": 1.74
      },
      "1X2": {
       "1": 2.18,
-      "X": 3.88,
-      "2": 3.02
+      "X": 3.92,
+      "2": 3.16
      },
      "OU2.5": {
-      "under": 2.79,
-      "over": 1.446
+      "over": 1.458,
+      "under": 2.82
      }
     }
    }
@@ -2176,22 +282,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.393,
-      "2": 3.03
+      "1": 1.403,
+      "2": 3.07
      },
      "DC": {
-      "1X": 1.25,
-      "12": 1.308,
+      "1X": 1.257,
+      "12": 1.326,
       "X2": 1.925
      },
      "1X2": {
-      "1": 1.909,
-      "X": 3.55,
-      "2": 4.1
+      "1": 1.943,
+      "X": 3.56,
+      "2": 4.22
      },
      "OU2.5": {
-      "over": 1.97,
-      "under": 1.884
+      "over": 2.01,
+      "under": 1.877
      }
     }
    }
@@ -2207,22 +313,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.58,
-      "2": 1.515
+      "1": 2.44,
+      "2": 1.588
      },
      "DC": {
-      "1X": 1.862,
-      "12": 1.246,
-      "X2": 1.341
+      "1X": 1.781,
+      "12": 1.277,
+      "X2": 1.377
      },
      "1X2": {
-      "1": 3.34,
-      "X": 4.13,
-      "2": 1.97
+      "1": 3.24,
+      "X": 3.99,
+      "2": 2.12
      },
      "OU2.5": {
-      "under": 2.79,
-      "over": 1.446
+      "under": 2.8,
+      "over": 1.462
      }
     }
    }
@@ -2238,22 +344,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.98,
-      "2": 1.847
+      "1": 2.3,
+      "2": 1.657
      },
      "DC": {
-      "1X": 1.543,
+      "1X": 1.694,
       "12": 1.303,
-      "X2": 1.485
+      "X2": 1.401
      },
      "1X2": {
-      "1": 2.69,
-      "X": 3.59,
-      "2": 2.52
+      "1": 3.11,
+      "X": 3.76,
+      "2": 2.25
      },
      "OU2.5": {
-      "under": 2.23,
-      "over": 1.68
+      "over": 1.68,
+      "under": 2.28
      }
     }
    }
@@ -2269,22 +375,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.257,
-      "2": 4.13
+      "1": 1.265,
+      "2": 4.03
      },
      "DC": {
-      "1X": 1.167,
+      "1X": 1.175,
       "12": 1.272,
-      "X2": 2.38
+      "X2": 2.35
      },
      "1X2": {
-      "1": 1.645,
-      "X": 4.15,
-      "2": 5.41
+      "1": 1.662,
+      "X": 4.08,
+      "2": 5.33
      },
      "OU2.5": {
-      "over": 1.8,
-      "under": 2.08
+      "over": 1.833,
+      "under": 2.04
      }
     }
    }
@@ -2300,17 +406,17 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.297,
-      "2": 3.74
+      "1": 1.327,
+      "2": 3.51
      },
      "1X2": {
-      "1": 1.704,
-      "X": 4.12,
-      "2": 4.91
+      "1": 1.769,
+      "X": 3.94,
+      "2": 4.66
      },
      "OU2.5": {
-      "under": 2.21,
-      "over": 1.714
+      "under": 2.12,
+      "over": 1.775
      }
     }
    }
@@ -2326,22 +432,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.68,
-      "2": 1.5
+      "1": 2.7,
+      "2": 1.495
      },
      "DC": {
-      "1X": 1.746,
-      "12": 1.384,
-      "X2": 1.289
+      "1X": 1.757,
+      "12": 1.395,
+      "X2": 1.275
      },
      "1X2": {
-      "1": 3.86,
+      "1": 3.9,
       "X": 3.19,
-      "2": 2.18
+      "2": 2.17
      },
      "OU2.5": {
-      "over": 2.46,
-      "under": 1.588
+      "under": 1.574,
+      "over": 2.49
      }
     }
    }
@@ -2357,22 +463,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.45,
-      "2": 1.561
+      "1": 2.47,
+      "2": 1.578
      },
      "DC": {
-      "1X": 1.769,
-      "12": 1.275,
-      "X2": 1.355
+      "1X": 1.751,
+      "12": 1.311,
+      "X2": 1.357
      },
      "1X2": {
-      "1": 3.25,
-      "X": 3.84,
-      "2": 2.08
+      "1": 3.37,
+      "X": 3.68,
+      "2": 2.16
      },
      "OU2.5": {
-      "under": 2.1,
-      "over": 1.763
+      "over": 1.952,
+      "under": 1.934
      }
     }
    }
@@ -2388,22 +494,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.082,
-      "2": 9.08
+      "1": 1.095,
+      "2": 8.17
      },
      "DC": {
-      "1X": 1.07,
-      "12": 1.123,
-      "X2": 4.3
+      "1X": 1.079,
+      "12": 1.135,
+      "X2": 3.99
      },
      "1X2": {
-      "1": 1.24,
-      "X": 7.04,
-      "2": 10.8
+      "1": 1.273,
+      "X": 6.52,
+      "2": 9.74
      },
      "OU2.5": {
-      "under": 1.74,
-      "over": 2.09
+      "over": 1.421,
+      "under": 2.86
      }
     }
    }
@@ -2420,21 +526,21 @@
     "pinnacle+30": {
      "DNB": {
       "1": 2.12,
-      "2": 1.763
+      "2": 1.769
      },
      "DC": {
-      "1X": 1.558,
-      "12": 1.383,
+      "1X": 1.555,
+      "12": 1.386,
       "X2": 1.413
      },
      "1X2": {
-      "1": 3.07,
-      "X": 3.21,
-      "2": 2.55
+      "1": 3.06,
+      "X": 3.19,
+      "2": 2.56
      },
      "OU2.5": {
-      "over": 1.308,
-      "under": 3.31
+      "over": 1.332,
+      "under": 3.17
      }
     }
    }
@@ -2450,22 +556,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.769,
-      "2": 2.11
+      "1": 1.826,
+      "2": 2.04
      },
      "DC": {
       "1X": 1.45,
-      "12": 1.316,
-      "X2": 1.606
+      "12": 1.357,
+      "X2": 1.549
      },
      "1X2": {
-      "1": 2.43,
-      "X": 3.64,
-      "2": 2.9
+      "1": 2.59,
+      "X": 3.38,
+      "2": 2.88
      },
      "OU2.5": {
-      "over": 1.751,
-      "under": 2.16
+      "under": 1.892,
+      "over": 1.99
      }
     }
    }
@@ -2481,22 +587,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.228,
-      "2": 4.3
+      "1": 1.194,
+      "2": 5.02
      },
      "DC": {
-      "1X": 1.166,
-      "12": 1.22,
-      "X2": 2.5
+      "1X": 1.146,
+      "12": 1.207,
+      "X2": 2.78
      },
      "1X2": {
-      "1": 1.549,
-      "X": 4.47,
-      "2": 5.42
+      "1": 1.487,
+      "X": 4.89,
+      "2": 6.31
      },
      "OU2.5": {
-      "under": 2.54,
-      "over": 1.534
+      "under": 2.61,
+      "over": 1.529
      }
     }
    }
@@ -2512,22 +618,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.072,
-      "2": 9.19
+      "1": 1.076,
+      "2": 9.56
      },
      "DC": {
-      "1X": 1.063,
-      "12": 1.091,
-      "X2": 4.81
+      "1X": 1.065,
+      "12": 1.093,
+      "X2": 5.02
      },
      "1X2": {
-      "1": 1.193,
-      "X": 8.03,
-      "2": 10.4
+      "1": 1.198,
+      "X": 8.59,
+      "2": 11.26
      },
      "OU2.5": {
-      "over": 1.187,
-      "under": 4.71
+      "under": 4.9,
+      "over": 1.189
      }
     }
    }
@@ -2543,22 +649,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.46,
-      "2": 1.581
+      "1": 2.45,
+      "2": 1.588
      },
      "DC": {
       "1X": 1.724,
-      "12": 1.334,
-      "X2": 1.349
+      "12": 1.341,
+      "X2": 1.342
      },
      "1X2": {
-      "1": 3.41,
-      "X": 3.51,
-      "2": 2.21
+      "1": 3.4,
+      "X": 3.5,
+      "2": 2.22
      },
      "OU2.5": {
-      "under": 1.909,
-      "over": 1.98
+      "over": 1.943,
+      "under": 1.943
      }
     }
    }
@@ -2574,22 +680,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.591,
-      "2": 2.38
+      "1": 1.571,
+      "2": 2.48
      },
      "DC": {
       "1X": 1.324,
-      "12": 1.395,
-      "X2": 1.625
+      "12": 1.389,
+      "X2": 1.68
      },
      "1X2": {
-      "1": 2.33,
-      "X": 3.05,
-      "2": 3.45
+      "1": 2.28,
+      "X": 3.19,
+      "2": 3.59
      },
      "OU2.5": {
       "over": 2.27,
-      "under": 1.662
+      "under": 1.684
      }
     }
    }
@@ -2605,22 +711,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.33,
-      "2": 1.617
+      "1": 2.23,
+      "2": 1.694
      },
      "DC": {
-      "1X": 1.602,
-      "12": 1.403,
-      "X2": 1.331
+      "1X": 1.578,
+      "12": 1.411,
+      "X2": 1.37
      },
      "1X2": {
-      "1": 3.4,
-      "X": 3.01,
-      "2": 2.38
+      "1": 3.28,
+      "X": 3.07,
+      "2": 2.5
      },
      "OU2.5": {
-      "over": 2.37,
-      "under": 1.613
+      "over": 2.39,
+      "under": 1.625
      }
     }
    }
@@ -2636,22 +742,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.302,
-      "2": 3.58
+      "1": 1.277,
+      "2": 3.92
      },
      "DC": {
-      "1X": 1.214,
-      "12": 1.23,
-      "X2": 2.26
+      "1X": 1.199,
+      "12": 1.238,
+      "X2": 2.37
      },
      "1X2": {
-      "1": 1.662,
-      "X": 4.32,
-      "2": 4.55
+      "1": 1.641,
+      "X": 4.43,
+      "2": 5.04
      },
      "OU2.5": {
-      "over": 1.432,
-      "under": 2.84
+      "over": 1.487,
+      "under": 2.71
      }
     }
    }
@@ -2667,22 +773,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.371,
-      "2": 3.14
+      "1": 1.355,
+      "2": 3.32
      },
      "DC": {
-      "1X": 1.257,
-      "12": 1.235,
-      "X2": 2.1
+      "1X": 1.251,
+      "12": 1.24,
+      "X2": 2.17
      },
      "1X2": {
-      "1": 1.763,
-      "X": 4.27,
-      "2": 4.01
+      "1": 1.751,
+      "X": 4.4,
+      "2": 4.27
      },
      "OU2.5": {
-      "over": 1.431,
-      "under": 2.85
+      "under": 2.76,
+      "over": 1.473
      }
     }
    }
@@ -2702,18 +808,18 @@
       "2": 2.16
      },
      "DC": {
-      "1X": 1.446,
-      "12": 1.299,
-      "X2": 1.641
+      "1X": 1.448,
+      "12": 1.292,
+      "X2": 1.649
      },
      "1X2": {
-      "1": 2.36,
-      "X": 3.79,
-      "2": 2.92
+      "1": 2.35,
+      "X": 3.82,
+      "2": 2.91
      },
      "OU2.5": {
-      "under": 2.35,
-      "over": 1.636
+      "under": 2.44,
+      "over": 1.598
      }
     }
    }
@@ -2729,22 +835,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.9,
-      "2": 1.442
+      "1": 3.11,
+      "2": 1.393
      },
      "DC": {
-      "1X": 1.884,
-      "12": 1.311,
-      "X2": 1.288
+      "1X": 1.99,
+      "12": 1.288,
+      "X2": 1.267
      },
      "1X2": {
-      "1": 4.03,
-      "X": 3.49,
-      "2": 2.01
+      "1": 4.26,
+      "X": 3.65,
+      "2": 1.909
      },
      "OU2.5": {
-      "over": 1.657,
-      "under": 2.32
+      "over": 1.68,
+      "under": 2.27
      }
     }
    }
@@ -2760,22 +866,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 3.0,
-      "2": 1.418
+      "1": 2.68,
+      "2": 1.502
      },
      "DC": {
-      "1X": 2.05,
-      "12": 1.241,
-      "X2": 1.291
+      "1X": 1.9,
+      "12": 1.261,
+      "X2": 1.335
      },
      "1X2": {
-      "1": 3.85,
-      "X": 4.39,
-      "2": 1.833
+      "1": 3.52,
+      "X": 4.2,
+      "2": 1.961
      },
      "OU2.5": {
-      "under": 2.52,
-      "over": 1.505
+      "under": 2.65,
+      "over": 1.471
      }
     }
    }
@@ -2791,22 +897,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 4.38,
-      "2": 1.235
+      "1": 3.94,
+      "2": 1.274
      },
      "DC": {
-      "1X": 2.45,
-      "12": 1.253,
-      "X2": 1.167
+      "1X": 2.28,
+      "12": 1.272,
+      "X2": 1.19
      },
      "1X2": {
-      "1": 5.71,
-      "X": 4.24,
-      "2": 1.602
+      "1": 5.21,
+      "X": 4.04,
+      "2": 1.684
      },
      "OU2.5": {
-      "over": 1.781,
-      "under": 2.11
+      "over": 1.833,
+      "under": 2.04
      }
     }
    }
@@ -2822,22 +928,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.215,
-      "2": 4.67
+      "1": 1.212,
+      "2": 4.72
      },
      "DC": {
-      "1X": 1.155,
-      "12": 1.243,
-      "X2": 2.55
+      "1X": 1.151,
+      "12": 1.247,
+      "X2": 2.56
      },
      "1X2": {
-      "1": 1.564,
-      "X": 4.36,
-      "2": 6.02
+      "1": 1.561,
+      "X": 4.34,
+      "2": 6.11
      },
      "OU2.5": {
-      "over": 1.813,
-      "under": 2.06
+      "over": 1.826,
+      "under": 2.05
      }
     }
    }
@@ -2853,22 +959,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 5.64,
-      "2": 1.154
+      "1": 5.86,
+      "2": 1.156
      },
      "DC": {
-      "1X": 2.95,
-      "12": 1.194,
-      "X2": 1.117
+      "1X": 3.02,
+      "12": 1.199,
+      "X2": 1.12
      },
      "1X2": {
-      "1": 6.95,
-      "X": 4.86,
-      "2": 1.42
+      "1": 7.32,
+      "X": 5.04,
+      "2": 1.427
      },
      "OU2.5": {
-      "under": 2.33,
-      "over": 1.621
+      "under": 2.35,
+      "over": 1.636
      }
     }
    }
@@ -2884,22 +990,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.436,
-      "2": 2.84
+      "1": 1.448,
+      "2": 2.87
      },
      "DC": {
-      "1X": 1.272,
-      "12": 1.313,
-      "X2": 1.862
+      "1X": 1.279,
+      "12": 1.328,
+      "X2": 1.869
      },
      "1X2": {
-      "1": 1.97,
-      "X": 3.53,
-      "2": 3.87
+      "1": 2.01,
+      "X": 3.56,
+      "2": 3.97
      },
      "OU2.5": {
-      "under": 1.869,
-      "over": 1.99
+      "over": 2.02,
+      "under": 1.869
      }
     }
    }
@@ -2915,22 +1021,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.617,
-      "2": 2.33
+      "1": 1.709,
+      "2": 2.18
      },
      "DC": {
-      "1X": 1.369,
-      "12": 1.314,
-      "X2": 1.68
+      "1X": 1.414,
+      "12": 1.321,
+      "X2": 1.625
      },
      "1X2": {
-      "1": 2.23,
-      "X": 3.54,
-      "2": 3.17
+      "1": 2.37,
+      "X": 3.55,
+      "2": 3.01
      },
      "OU2.5": {
-      "over": 1.724,
-      "under": 2.16
+      "over": 1.735,
+      "under": 2.17
      }
     }
    }
@@ -2946,22 +1052,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.9,
-      "2": 1.442
+      "1": 2.91,
+      "2": 1.44
      },
      "DC": {
       "1X": 2.0,
-      "12": 1.253,
-      "X2": 1.301
+      "12": 1.251,
+      "X2": 1.3
      },
      "1X2": {
       "1": 3.77,
-      "X": 4.27,
-      "2": 1.877
+      "X": 4.24,
+      "2": 1.884
      },
      "OU2.5": {
-      "over": 1.381,
-      "under": 3.08
+      "under": 3.08,
+      "over": 1.383
      }
     }
    }
@@ -2977,22 +1083,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.33,
-      "2": 1.641
+      "1": 2.38,
+      "2": 1.613
      },
      "DC": {
-      "1X": 1.729,
-      "12": 1.284,
-      "X2": 1.403
+      "1X": 1.757,
+      "12": 1.283,
+      "X2": 1.384
      },
      "1X2": {
-      "1": 3.12,
+      "1": 3.18,
       "X": 3.92,
-      "2": 2.2
+      "2": 2.16
      },
      "OU2.5": {
-      "over": 1.537,
-      "under": 2.6
+      "over": 1.507,
+      "under": 2.68
      }
     }
    }
@@ -3008,22 +1114,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.138,
-      "2": 5.93
+      "1": 1.129,
+      "2": 6.36
      },
      "DC": {
-      "1X": 1.113,
-      "12": 1.142,
-      "X2": 3.32
+      "1X": 1.108,
+      "12": 1.141,
+      "X2": 3.45
      },
      "1X2": {
-      "1": 1.333,
-      "X": 5.97,
-      "2": 6.99
+      "1": 1.326,
+      "X": 6.16,
+      "2": 7.58
      },
      "OU2.5": {
-      "over": 1.271,
-      "under": 3.69
+      "under": 3.83,
+      "over": 1.263
      }
     }
    }
@@ -3039,22 +1145,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.675,
-      "2": 2.27
+      "1": 1.657,
+      "2": 2.3
      },
      "DC": {
-      "1X": 1.39,
-      "12": 1.343,
-      "X2": 1.645
+      "1X": 1.383,
+      "12": 1.337,
+      "X2": 1.666
      },
      "1X2": {
-      "1": 2.35,
-      "X": 3.45,
-      "2": 3.17
+      "1": 2.31,
+      "X": 3.49,
+      "2": 3.21
      },
      "OU2.5": {
-      "under": 3.03,
-      "over": 1.35
+      "over": 1.8,
+      "under": 2.11
      }
     }
    }
@@ -3070,22 +1176,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.578,
-      "2": 2.47
+      "1": 1.584,
+      "2": 2.45
      },
      "DC": {
-      "1X": 1.348,
-      "12": 1.333,
-      "X2": 1.729
+      "1X": 1.349,
+      "12": 1.337,
+      "X2": 1.719
      },
      "1X2": {
-      "1": 2.2,
-      "X": 3.52,
-      "2": 3.42
+      "1": 2.22,
+      "X": 3.49,
+      "2": 3.41
      },
      "OU2.5": {
-      "over": 1.763,
-      "under": 2.15
+      "under": 2.11,
+      "over": 1.787
      }
     }
    }
@@ -3101,18 +1207,18 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.035,
-      "2": 16.59
+      "1": 1.032,
+      "2": 17.71
      },
      "DC": {
-      "1X": 1.032,
-      "12": 1.068,
-      "X2": 7.11
+      "1X": 1.03,
+      "12": 1.066,
+      "X2": 7.33
      },
      "1X2": {
-      "1": 1.122,
-      "X": 10.77,
-      "2": 19.14
+      "1": 1.118,
+      "X": 10.99,
+      "2": 19.86
      }
     }
    }
@@ -3128,22 +1234,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.034,
-      "2": 14.36
+      "1": 1.035,
+      "2": 15.68
      },
      "DC": {
-      "1X": 1.03,
+      "1X": 1.031,
       "12": 1.078,
-      "X2": 6.1
+      "X2": 6.45
      },
      "1X2": {
-      "1": 1.135,
-      "X": 8.82,
-      "2": 16.66
+      "1": 1.132,
+      "X": 9.49,
+      "2": 18.4
      },
      "OU2.5": {
-      "over": 1.471,
-      "under": 2.62
+      "over": 1.476,
+      "under": 2.67
      }
     }
    }
@@ -3159,13 +1265,13 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 4.68,
-      "2": 1.196
+      "1": 4.72,
+      "2": 1.199
      },
      "DC": {
-      "1X": 2.68,
-      "12": 1.196,
-      "X2": 1.147
+      "1X": 2.69,
+      "12": 1.199,
+      "X2": 1.15
      },
      "1X2": {
       "1": 5.83,
@@ -3173,8 +1279,8 @@
       "2": 1.485
      },
      "OU2.5": {
-      "over": 1.497,
-      "under": 2.59
+      "over": 1.502,
+      "under": 2.6
      }
     }
    }
@@ -3190,22 +1296,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.406,
-      "2": 3.06
+      "1": 1.366,
+      "2": 3.26
      },
      "DC": {
-      "1X": 1.27,
-      "12": 1.288,
-      "X2": 1.98
+      "1X": 1.245,
+      "12": 1.283,
+      "X2": 2.07
      },
      "1X2": {
-      "1": 1.884,
-      "X": 3.89,
-      "2": 4.09
+      "1": 1.826,
+      "X": 3.93,
+      "2": 4.35
      },
      "OU2.5": {
-      "over": 1.42,
-      "under": 2.74
+      "over": 1.746,
+      "under": 2.16
      }
     }
    }
@@ -3235,8 +1341,8 @@
       "2": 3.29
      },
      "OU2.5": {
-      "over": 1.393,
-      "under": 2.85
+      "under": 2.85,
+      "over": 1.393
      }
     }
    }
@@ -3251,14 +1357,23 @@
    "away": "FC Eindhoven",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.403,
+      "2": 2.83
+     },
+     "DC": {
+      "1X": 1.271,
+      "12": 1.215,
+      "X2": 1.99
+     },
      "1X2": {
-      "1": 1.806,
-      "X": 4.2,
-      "2": 3.67
+      "1": 1.8,
+      "X": 4.25,
+      "2": 3.66
      },
      "OU2.5": {
-      "over": 1.343,
-      "under": 3.08
+      "over": 1.321,
+      "under": 3.21
      }
     }
    }
@@ -3274,22 +1389,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.147,
-      "2": 6.13
+      "1": 1.139,
+      "2": 6.38
      },
      "DC": {
-      "1X": 1.114,
-      "12": 1.193,
-      "X2": 3.11
+      "1X": 1.108,
+      "12": 1.191,
+      "X2": 3.17
      },
      "1X2": {
-      "1": 1.411,
-      "X": 5.09,
-      "2": 7.66
+      "1": 1.396,
+      "X": 5.18,
+      "2": 7.94
      },
      "OU2.5": {
-      "under": 2.2,
-      "over": 1.719
+      "over": 1.584,
+      "under": 2.33
      }
     }
    }
@@ -3305,8 +1420,8 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 1.813,
-      "2": 2.05
+      "1": 1.826,
+      "2": 2.04
      },
      "DC": {
       "1X": 1.45,
@@ -3314,13 +1429,13 @@
       "X2": 1.546
      },
      "1X2": {
-      "1": 2.64,
+      "1": 2.65,
       "X": 3.18,
-      "2": 2.97
+      "2": 2.95
      },
      "OU2.5": {
-      "under": 1.719,
-      "over": 2.21
+      "over": 2.21,
+      "under": 1.719
      }
     }
    }
@@ -3336,22 +1451,22 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 3.36,
-      "2": 1.349
+      "1": 3.34,
+      "2": 1.352
      },
      "DC": {
-      "1X": 2.05,
-      "12": 1.304,
-      "X2": 1.23
+      "1X": 2.03,
+      "12": 1.315,
+      "X2": 1.227
      },
      "1X2": {
       "1": 4.55,
-      "X": 3.75,
-      "2": 1.833
+      "X": 3.68,
+      "2": 1.847
      },
      "OU2.5": {
-      "over": 1.961,
-      "under": 1.925
+      "under": 1.862,
+      "over": 2.03
      }
     }
    }
@@ -3376,13 +1491,96 @@
       "X2": 2.81
      },
      "1X2": {
-      "1": 1.446,
-      "X": 4.77,
-      "2": 6.53
+      "1": 1.45,
+      "X": 4.75,
+      "2": 6.49
      },
      "OU2.5": {
       "under": 2.38,
       "over": 1.588
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002474821030",
+   "start": "2026-12-15T19:45:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Doncaster Rovers",
+   "away": "Oxford United",
+   "odds": {
+    "pinnacle+30": {
+     "DNB": {
+      "1": 2.14,
+      "2": 1.694
+     },
+     "1X2": {
+      "1": 2.89,
+      "X": 3.69,
+      "2": 2.3
+     },
+     "OU2.5": {
+      "over": 1.666,
+      "under": 2.21
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002476166926",
+   "start": "2026-12-15T19:45:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Barnsley FC",
+   "away": "Milton Keynes Dons",
+   "odds": {
+    "pinnacle+30": {
+     "DNB": {
+      "1": 2.07,
+      "2": 1.746
+     },
+     "1X2": {
+      "1": 2.77,
+      "X": 3.77,
+      "2": 2.35
+     },
+     "OU2.5": {
+      "over": 1.45,
+      "under": 2.71
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002476234264",
+   "start": "2026-12-15T19:45:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Peterborough United",
+   "away": "Notts County",
+   "odds": {
+    "pinnacle+30": {
+     "DNB": {
+      "1": 1.606,
+      "2": 2.3
+     },
+     "DC": {
+      "1X": 1.384,
+      "12": 1.252,
+      "X2": 1.719
+     },
+     "1X2": {
+      "1": 2.13,
+      "X": 3.95,
+      "2": 3.03
+     },
+     "OU2.5": {
+      "over": 1.862,
+      "under": 1.961
      }
     }
    }
@@ -3398,22 +1596,44 @@
    "odds": {
     "pinnacle+30": {
      "DNB": {
-      "1": 2.07,
-      "2": 1.757
+      "1": 2.04,
+      "2": 1.775
      },
      "DC": {
-      "1X": 1.595,
-      "12": 1.283,
-      "X2": 1.45
+      "1X": 1.584,
+      "12": 1.28,
+      "X2": 1.46
      },
      "1X2": {
-      "1": 2.79,
-      "X": 3.73,
-      "2": 2.38
+      "1": 2.75,
+      "X": 3.75,
+      "2": 2.4
      },
      "OU2.5": {
-      "over": 1.373,
-      "under": 3.06
+      "over": 1.371,
+      "under": 3.07
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000004472514066",
+   "start": "2026-12-18T17:30:00.000Z",
+   "tournamentId": 44,
+   "tournament": "2. Bundesliga",
+   "sport": "voetbal",
+   "home": "Energie Cottbus",
+   "away": "Holstein Kiel",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 3.72,
+      "X": 3.94,
+      "2": 1.917
+     },
+     "OU2.5": {
+      "over": 1.497,
+      "under": 2.63
      }
     }
    }
@@ -3466,8 +1686,8 @@
       "2": 2.56
      },
      "OU2.5": {
-      "over": 1.465,
-      "under": 2.6
+      "under": 2.6,
+      "over": 1.465
      }
     }
    }
@@ -3520,8 +1740,8 @@
       "2": 6.38
      },
      "OU2.5": {
-      "over": 1.495,
-      "under": 2.53
+      "under": 2.53,
+      "over": 1.495
      }
     }
    }
@@ -3547,8 +1767,8 @@
       "2": 5.37
      },
      "OU2.5": {
-      "under": 3.47,
-      "over": 1.281
+      "over": 1.281,
+      "under": 3.47
      }
     }
    }
@@ -3573,9 +1793,36 @@
       "X2": 3.73
      },
      "1X2": {
-      "1": 1.28,
-      "X": 6.58,
-      "2": 7.83
+      "1": 1.279,
+      "X": 6.6,
+      "2": 7.87
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002472341486",
+   "start": "2026-12-18T19:45:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Cambridge United",
+   "away": "Stevenage FC",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.308,
+      "12": 1.303,
+      "X2": 1.751
+     },
+     "1X2": {
+      "1": 2.09,
+      "X": 3.49,
+      "2": 3.47
+     },
+     "OU2.5": {
+      "under": 1.763,
+      "over": 2.06
      }
     }
    }
@@ -3608,6 +1855,77 @@
    }
   },
   {
+   "fixtureId": "id1000003872366514",
+   "start": "2026-12-18T19:45:00.000Z",
+   "tournamentId": 38,
+   "tournament": "Pro League",
+   "sport": "voetbal",
+   "home": "Royal Antwerp FC",
+   "away": "Oud-Heverlee Leuven",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.458,
+      "12": 1.278,
+      "X2": 1.591
+     },
+     "1X2": {
+      "1": 2.38,
+      "X": 3.77,
+      "2": 2.76
+     },
+     "OU2.5": {
+      "over": 1.645,
+      "under": 2.27
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340196",
+   "start": "2026-12-18T20:00:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "West Bromwich Albion",
+   "away": "Sheffield United",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 1.892,
+      "X": 3.51,
+      "2": 4.24
+     },
+     "OU2.5": {
+      "over": 2.07,
+      "under": 1.775
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000004472514064",
+   "start": "2026-12-19T12:00:00.000Z",
+   "tournamentId": 44,
+   "tournament": "2. Bundesliga",
+   "sport": "voetbal",
+   "home": "Karlsruher SC",
+   "away": "Dynamo Dresden",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 2.66,
+      "X": 3.58,
+      "2": 2.59
+     },
+     "OU2.5": {
+      "under": 2.34,
+      "over": 1.621
+     }
+    }
+   }
+  },
+  {
    "fixtureId": "id1000001772221500",
    "start": "2026-12-19T12:30:00.000Z",
    "tournamentId": 17,
@@ -3617,19 +1935,175 @@
    "away": "Newcastle United",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.434,
+      "2": 2.82
+     },
      "DC": {
-      "1X": 1.263,
-      "12": 1.245,
-      "X2": 2.02
+      "1X": 1.286,
+      "12": 1.257,
+      "X2": 1.925
      },
      "1X2": {
-      "1": 1.819,
-      "X": 4.09,
-      "2": 3.92
+      "1": 1.892,
+      "X": 3.98,
+      "2": 3.7
      },
      "OU2.5": {
-      "over": 1.512,
-      "under": 2.57
+      "under": 2.48,
+      "over": 1.546
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340176",
+   "start": "2026-12-19T12:30:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Birmingham City",
+   "away": "West Ham United",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.571,
+      "12": 1.299,
+      "X2": 1.446
+     },
+     "1X2": {
+      "1": 2.8,
+      "X": 3.59,
+      "2": 2.43
+     },
+     "OU2.5": {
+      "under": 2.16,
+      "over": 1.709
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340178",
+   "start": "2026-12-19T12:30:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Bristol City",
+   "away": "Cardiff City",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.456,
+      "12": 1.297,
+      "X2": 1.564
+     },
+     "1X2": {
+      "1": 2.45,
+      "X": 3.61,
+      "2": 2.77
+     },
+     "OU2.5": {
+      "under": 2.47,
+      "over": 1.552
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340186",
+   "start": "2026-12-19T12:30:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Millwall FC",
+   "away": "Charlton Athletic",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.234,
+      "12": 1.279,
+      "X2": 2.01
+     },
+     "1X2": {
+      "1": 1.813,
+      "X": 3.78,
+      "2": 4.29
+     },
+     "OU2.5": {
+      "over": 1.793,
+      "under": 2.04
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340192",
+   "start": "2026-12-19T12:30:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Swansea City",
+   "away": "Preston North End",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.165,
+      "12": 1.215,
+      "X2": 2.49
+     },
+     "1X2": {
+      "1": 1.54,
+      "X": 4.5,
+      "2": 5.51
+     },
+     "OU2.5": {
+      "over": 1.625,
+      "under": 2.3
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340194",
+   "start": "2026-12-19T12:30:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Watford FC",
+   "away": "Bolton Wanderers",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 2.68,
+      "X": 3.56,
+      "2": 2.55
+     },
+     "OU2.5": {
+      "over": 1.787,
+      "under": 2.05
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002472341494",
+   "start": "2026-12-19T12:30:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Sheffield Wednesday",
+   "away": "Luton Town",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 2.96,
+      "X": 3.64,
+      "2": 2.28
+     },
+     "OU2.5": {
+      "under": 2.38,
+      "over": 1.574
      }
     }
    }
@@ -3721,19 +2195,23 @@
    "away": "SC Paderborn 07",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.337,
+      "2": 3.28
+     },
      "DC": {
-      "1X": 1.251,
-      "12": 1.228,
-      "X2": 2.1
+      "1X": 1.237,
+      "12": 1.224,
+      "X2": 2.16
      },
      "1X2": {
-      "1": 1.751,
-      "X": 4.3,
-      "2": 4.03
+      "1": 1.714,
+      "X": 4.36,
+      "2": 4.19
      },
      "OU2.5": {
-      "over": 1.413,
-      "under": 2.88
+      "under": 2.9,
+      "over": 1.408
      }
     }
    }
@@ -3748,19 +2226,23 @@
    "away": "1. FC Cologne",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.377,
+      "2": 3.07
+     },
      "DC": {
-      "1X": 1.249,
-      "12": 1.257,
-      "X2": 2.02
+      "1X": 1.25,
+      "12": 1.25,
+      "X2": 2.04
      },
      "1X2": {
-      "1": 1.813,
-      "X": 3.97,
+      "1": 1.8,
+      "X": 4.05,
       "2": 4.05
      },
      "OU2.5": {
-      "under": 2.39,
-      "over": 1.584
+      "under": 2.5,
+      "over": 1.54
      }
     }
    }
@@ -3775,19 +2257,23 @@
    "away": "Hamburger SV",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.423,
+      "2": 2.86
+     },
      "DC": {
-      "1X": 1.283,
-      "12": 1.268,
-      "X2": 1.909
+      "1X": 1.28,
+      "12": 1.257,
+      "X2": 1.943
      },
      "1X2": {
-      "1": 1.909,
-      "X": 3.88,
-      "2": 3.73
+      "1": 1.884,
+      "X": 3.98,
+      "2": 3.75
      },
      "OU2.5": {
-      "over": 1.588,
-      "under": 2.38
+      "under": 2.5,
+      "over": 1.537
      }
     }
    }
@@ -3829,19 +2315,23 @@
    "away": "Fulham FC",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.348,
+      "2": 3.22
+     },
      "DC": {
-      "1X": 1.242,
-      "12": 1.285,
-      "X2": 1.97
+      "1X": 1.227,
+      "12": 1.281,
+      "X2": 2.02
      },
      "1X2": {
-      "1": 1.854,
-      "X": 3.71,
-      "2": 4.14
+      "1": 1.813,
+      "X": 3.74,
+      "2": 4.31
      },
      "OU2.5": {
-      "over": 1.99,
-      "under": 1.847
+      "over": 1.98,
+      "under": 1.854
      }
     }
    }
@@ -3856,19 +2346,251 @@
    "away": "Hull City",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.062,
+      "2": 9.89
+     },
      "DC": {
-      "1X": 1.052,
-      "12": 1.094,
-      "X2": 4.89
+      "1X": 1.057,
+      "12": 1.1,
+      "X2": 4.62
      },
      "1X2": {
-      "1": 1.168,
-      "X": 8.14,
-      "2": 12.73
+      "1": 1.19,
+      "X": 7.65,
+      "2": 11.47
      },
      "OU2.5": {
-      "under": 3.09,
-      "over": 1.359
+      "over": 1.38,
+      "under": 2.98
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340180",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Burnley FC",
+   "away": "Stoke City",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.442,
+      "12": 1.314,
+      "X2": 1.555
+     },
+     "1X2": {
+      "1": 2.47,
+      "X": 3.49,
+      "2": 2.82
+     },
+     "OU2.5": {
+      "over": 1.892,
+      "under": 1.943
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340184",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Middlesbrough FC",
+   "away": "Portsmouth FC",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.119,
+      "12": 1.199,
+      "X2": 2.84
+     },
+     "1X2": {
+      "1": 1.448,
+      "X": 4.69,
+      "2": 6.64
+     },
+     "OU2.5": {
+      "over": 1.694,
+      "under": 2.19
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340190",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Southampton FC",
+   "away": "Blackburn Rovers",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.16,
+      "12": 1.219,
+      "X2": 2.49
+     },
+     "1X2": {
+      "1": 1.552,
+      "X": 4.42,
+      "2": 5.49
+     },
+     "OU2.5": {
+      "over": 1.602,
+      "under": 2.35
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000001872340198",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 18,
+   "tournament": "Championship",
+   "sport": "voetbal",
+   "home": "Wrexham AFC",
+   "away": "Queens Park Rangers",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.406,
+      "12": 1.342,
+      "X2": 1.558
+     },
+     "1X2": {
+      "1": 2.45,
+      "X": 3.32,
+      "2": 2.97
+     },
+     "OU2.5": {
+      "under": 1.694,
+      "over": 2.19
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002472341482",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Blackpool FC",
+   "away": "Burton Albion",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 1.961,
+      "X": 3.75,
+      "2": 3.59
+     },
+     "OU2.5": {
+      "over": 1.653,
+      "under": 2.24
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002472341484",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Bromley FC",
+   "away": "Bradford City FC",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 5.17,
+      "X": 4.02,
+      "2": 1.621
+     },
+     "OU2.5": {
+      "under": 2.03,
+      "over": 1.787
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002472341490",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Plymouth Argyle",
+   "away": "Mansfield Town",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.367,
+      "12": 1.289,
+      "X2": 1.675
+     },
+     "1X2": {
+      "1": 2.2,
+      "X": 3.62,
+      "2": 3.11
+     },
+     "OU2.5": {
+      "over": 1.632,
+      "under": 2.26
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000002472341492",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 24,
+   "tournament": "League One",
+   "sport": "voetbal",
+   "home": "Reading FC",
+   "away": "Leicester City",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.526,
+      "12": 1.273,
+      "X2": 1.507
+     },
+     "1X2": {
+      "1": 2.57,
+      "X": 3.75,
+      "2": 2.52
+     },
+     "OU2.5": {
+      "over": 1.52,
+      "under": 2.52
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000003672201780",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 36,
+   "tournament": "Premiership",
+   "sport": "voetbal",
+   "home": "Dundee United",
+   "away": "Kilmarnock FC",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 1.84,
+      "X": 4.3,
+      "2": 3.64
+     },
+     "OU2.5": {
+      "over": 1.408,
+      "under": 2.9
      }
     }
    }
@@ -3890,12 +2612,39 @@
      },
      "1X2": {
       "1": 1.781,
-      "X": 3.83,
+      "X": 3.82,
       "2": 4.39
      },
      "OU2.5": {
-      "under": 2.2,
-      "over": 1.684
+      "over": 1.694,
+      "under": 2.18
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000003672201788",
+   "start": "2026-12-19T15:00:00.000Z",
+   "tournamentId": 36,
+   "tournament": "Premiership",
+   "sport": "voetbal",
+   "home": "St Mirren FC",
+   "away": "Falkirk FC",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.436,
+      "12": 1.328,
+      "X2": 1.543
+     },
+     "1X2": {
+      "1": 2.49,
+      "X": 3.41,
+      "2": 2.84
+     },
+     "OU2.5": {
+      "over": 1.757,
+      "under": 2.09
      }
     }
    }
@@ -3928,6 +2677,60 @@
    }
   },
   {
+   "fixtureId": "id1000013172044926",
+   "start": "2026-12-19T15:30:00.000Z",
+   "tournamentId": 131,
+   "tournament": "Eerste Divisie",
+   "sport": "voetbal",
+   "home": "VVV Venlo",
+   "away": "Jong FC Utrecht",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.225,
+      "12": 1.205,
+      "X2": 2.16
+     },
+     "1X2": {
+      "1": 1.662,
+      "X": 4.46,
+      "2": 4.17
+     },
+     "OU2.5": {
+      "over": 1.297,
+      "under": 3.36
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000005272723406",
+   "start": "2026-12-19T16:00:00.000Z",
+   "tournamentId": 52,
+   "tournament": "Super Lig",
+   "sport": "voetbal",
+   "home": "Galatasaray Istanbul",
+   "away": "Alanyaspor",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.063,
+      "12": 1.113,
+      "X2": 4.37
+     },
+     "1X2": {
+      "1": 1.227,
+      "X": 6.98,
+      "2": 10.51
+     },
+     "OU2.5": {
+      "under": 3.09,
+      "over": 1.367
+     }
+    }
+   }
+  },
+  {
    "fixtureId": "id1000002371945498",
    "start": "2026-12-19T17:00:00.000Z",
    "tournamentId": 23,
@@ -3937,19 +2740,50 @@
    "away": "Como 1907",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.833,
+      "2": 1.97
+     },
      "DC": {
-      "1X": 1.492,
-      "12": 1.306,
-      "X2": 1.512
+      "1X": 1.471,
+      "12": 1.305,
+      "X2": 1.534
      },
      "1X2": {
-      "1": 2.58,
-      "X": 3.54,
-      "2": 2.65
+      "1": 2.52,
+      "X": 3.55,
+      "2": 2.71
      },
      "OU2.5": {
-      "over": 1.769,
-      "under": 2.08
+      "under": 2.08,
+      "over": 1.769
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000003872366510",
+   "start": "2026-12-19T17:15:00.000Z",
+   "tournamentId": 38,
+   "tournament": "Pro League",
+   "sport": "voetbal",
+   "home": "Cercle Brugge",
+   "away": "SV Zulte Waregem",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.343,
+      "12": 1.298,
+      "X2": 1.724
+     },
+     "1X2": {
+      "1": 2.13,
+      "X": 3.63,
+      "2": 3.31
+     },
+     "OU2.5": {
+      "under": 2.19,
+      "over": 1.689
      }
     }
    }
@@ -3964,19 +2798,23 @@
    "away": "Villarreal CF",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 2.08,
+      "2": 1.751
+     },
      "DC": {
-      "1X": 1.571,
+      "1X": 1.584,
       "12": 1.297,
-      "X2": 1.452
+      "X2": 1.438
      },
      "1X2": {
-      "1": 2.78,
+      "1": 2.83,
       "X": 3.61,
-      "2": 2.43
+      "2": 2.4
      },
      "OU2.5": {
-      "under": 2.12,
-      "over": 1.74
+      "over": 1.74,
+      "under": 2.12
      }
     }
    }
@@ -3991,19 +2829,23 @@
    "away": "Tottenham Hotspur",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.396,
+      "2": 2.97
+     },
      "DC": {
-      "1X": 1.253,
-      "12": 1.239,
-      "X2": 2.06
+      "1X": 1.268,
+      "12": 1.244,
+      "X2": 2.01
      },
      "1X2": {
-      "1": 1.781,
-      "X": 4.17,
-      "2": 4.02
+      "1": 1.826,
+      "X": 4.11,
+      "2": 3.87
      },
      "OU2.5": {
-      "over": 1.613,
-      "under": 2.33
+      "under": 2.3,
+      "over": 1.625
      }
     }
    }
@@ -4018,19 +2860,77 @@
    "away": "Borussia Dortmund",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.74,
+      "2": 2.1
+     },
      "DC": {
-      "1X": 1.373,
-      "12": 1.253,
-      "X2": 1.763
+      "1X": 1.46,
+      "12": 1.251,
+      "X2": 1.636
      },
      "1X2": {
-      "1": 2.08,
-      "X": 4.02,
-      "2": 3.13
+      "1": 2.29,
+      "X": 4.04,
+      "2": 2.75
      },
      "OU2.5": {
-      "over": 1.377,
-      "under": 3.04
+      "under": 3.04,
+      "over": 1.378
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000003772041326",
+   "start": "2026-12-19T17:45:00.000Z",
+   "tournamentId": 37,
+   "tournament": "Eredivisie",
+   "sport": "voetbal",
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.465,
+      "12": 1.301,
+      "X2": 1.549
+     },
+     "1X2": {
+      "1": 2.47,
+      "X": 3.62,
+      "2": 2.73
+     },
+     "OU2.5": {
+      "over": 1.628,
+      "under": 2.29
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000013172044910",
+   "start": "2026-12-19T19:00:00.000Z",
+   "tournamentId": 131,
+   "tournament": "Eerste Divisie",
+   "sport": "voetbal",
+   "home": "Almere City FC",
+   "away": "Vitesse Arnhem",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.193,
+      "12": 1.212,
+      "X2": 2.25
+     },
+     "1X2": {
+      "1": 1.613,
+      "X": 4.32,
+      "2": 4.64
+     },
+     "OU2.5": {
+      "over": 1.434,
+      "under": 2.69
      }
     }
    }
@@ -4063,6 +2963,33 @@
    }
   },
   {
+   "fixtureId": "id1000003872366520",
+   "start": "2026-12-19T19:45:00.000Z",
+   "tournamentId": 38,
+   "tournament": "Pro League",
+   "sport": "voetbal",
+   "home": "Lommel SK",
+   "away": "RAAL La Louviere",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.416,
+      "12": 1.305,
+      "X2": 1.602
+     },
+     "1X2": {
+      "1": 2.35,
+      "X": 3.58,
+      "2": 2.92
+     },
+     "OU2.5": {
+      "over": 1.689,
+      "under": 2.2
+     }
+    }
+   }
+  },
+  {
    "fixtureId": "id1000000872478794",
    "start": "2026-12-19T20:00:00.000Z",
    "tournamentId": 8,
@@ -4072,15 +2999,46 @@
    "away": "Real Sociedad San Sebastian",
    "odds": {
     "pinnacle+30": {
+     "DNB": {
+      "1": 1.04,
+      "2": 13.05
+     },
      "DC": {
-      "1X": 1.039,
-      "12": 1.062,
-      "X2": 6.28
+      "1X": 1.036,
+      "12": 1.059,
+      "X2": 6.57
      },
      "1X2": {
-      "1": 1.129,
-      "X": 10.24,
-      "2": 14.0
+      "1": 1.121,
+      "X": 10.59,
+      "2": 14.81
+     }
+    }
+   }
+  },
+  {
+   "fixtureId": "id1000003772041322",
+   "start": "2026-12-19T20:00:00.000Z",
+   "tournamentId": 37,
+   "tournament": "Eredivisie",
+   "sport": "voetbal",
+   "home": "FC Utrecht",
+   "away": "SC Heerenveen",
+   "odds": {
+    "pinnacle+30": {
+     "DC": {
+      "1X": 1.704,
+      "12": 1.275,
+      "X2": 1.38
+     },
+     "1X2": {
+      "1": 3.09,
+      "X": 3.83,
+      "2": 2.16
+     },
+     "OU2.5": {
+      "under": 2.63,
+      "over": 1.483
      }
     }
    }
@@ -4113,6 +3071,28 @@
    }
   },
   {
+   "fixtureId": "id1000003672201778",
+   "start": "2026-12-20T12:00:00.000Z",
+   "tournamentId": 36,
+   "tournament": "Premiership",
+   "sport": "voetbal",
+   "home": "Aberdeen FC",
+   "away": "Celtic Glasgow",
+   "odds": {
+    "pinnacle+30": {
+     "1X2": {
+      "1": 6.06,
+      "X": 4.82,
+      "2": 1.467
+     },
+     "OU2.5": {
+      "over": 1.444,
+      "under": 2.76
+     }
+    }
+   }
+  },
+  {
    "fixtureId": "id1000000872478800",
    "start": "2026-12-20T13:00:00.000Z",
    "tournamentId": 8,
@@ -4123,18 +3103,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.18,
-      "12": 1.238,
-      "X2": 2.32
+      "1X": 1.186,
+      "12": 1.244,
+      "X2": 2.27
      },
      "1X2": {
-      "1": 1.613,
-      "X": 4.19,
-      "2": 5.15
+      "1": 1.649,
+      "X": 4.11,
+      "2": 4.94
      },
      "OU2.5": {
-      "under": 2.19,
-      "over": 1.694
+      "over": 1.709,
+      "under": 2.17
      }
     }
    }
@@ -4290,13 +3270,13 @@
       "X2": 1.74
      },
      "1X2": {
-      "1": 2.12,
+      "1": 2.11,
       "X": 3.72,
-      "2": 3.25
+      "2": 3.26
      },
      "OU2.5": {
-      "under": 2.59,
-      "over": 1.495
+      "over": 1.495,
+      "under": 2.59
      }
     }
    }
@@ -4322,8 +3302,8 @@
       "2": 1.9
      },
      "OU2.5": {
-      "under": 1.877,
-      "over": 1.961
+      "over": 1.961,
+      "under": 1.877
      }
     }
    }
@@ -4349,8 +3329,8 @@
       "2": 6.41
      },
      "OU2.5": {
-      "over": 1.571,
-      "under": 2.42
+      "under": 2.42,
+      "over": 1.571
      }
     }
    }
@@ -4366,18 +3346,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.909,
-      "12": 1.231,
-      "X2": 1.324
+      "1X": 1.97,
+      "12": 1.225,
+      "X2": 1.304
      },
      "1X2": {
-      "1": 3.38,
-      "X": 4.27,
-      "2": 1.925
+      "1": 3.55,
+      "X": 4.35,
+      "2": 1.854
      },
      "OU2.5": {
-      "under": 2.68,
-      "over": 1.467
+      "over": 1.458,
+      "under": 2.71
      }
     }
    }
@@ -4420,18 +3400,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.21,
-      "12": 1.301,
-      "X2": 2.02
+      "1X": 1.197,
+      "12": 1.294,
+      "X2": 2.08
      },
      "1X2": {
-      "1": 1.813,
-      "X": 3.58,
-      "2": 4.56
+      "1": 1.769,
+      "X": 3.63,
+      "2": 4.75
      },
      "OU2.5": {
-      "over": 1.9,
-      "under": 1.934
+      "under": 1.943,
+      "over": 1.892
      }
     }
    }
@@ -4501,17 +3481,17 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.704,
-      "12": 1.274,
-      "X2": 1.381
+      "1X": 1.671,
+      "12": 1.271,
+      "X2": 1.408
      },
      "1X2": {
-      "1": 3.09,
-      "X": 3.81,
-      "2": 2.17
+      "1": 2.96,
+      "X": 3.84,
+      "2": 2.22
      },
      "OU2.5": {
-      "over": 1.48,
+      "over": 1.478,
       "under": 2.64
      }
     }
@@ -4582,18 +3562,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.305,
-      "12": 1.271,
-      "X2": 1.854
+      "1X": 1.292,
+      "12": 1.264,
+      "X2": 1.892
      },
      "1X2": {
-      "1": 1.98,
-      "X": 3.86,
-      "2": 3.52
+      "1": 1.925,
+      "X": 3.9,
+      "2": 3.65
      },
      "OU2.5": {
-      "under": 2.46,
-      "over": 1.555
+      "under": 2.47,
+      "over": 1.552
      }
     }
    }
@@ -4793,18 +3773,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.093,
-      "12": 1.175,
-      "X2": 3.23
+      "1X": 1.085,
+      "12": 1.168,
+      "X2": 3.38
      },
      "1X2": {
-      "1": 1.357,
-      "X": 5.18,
-      "2": 8.06
+      "1": 1.334,
+      "X": 5.31,
+      "2": 8.57
      },
      "OU2.5": {
-      "over": 1.591,
-      "under": 2.37
+      "under": 2.4,
+      "over": 1.581
      }
     }
    }
@@ -4857,8 +3837,8 @@
       "2": 2.02
      },
      "OU2.5": {
-      "under": 2.51,
-      "over": 1.51
+      "over": 1.51,
+      "under": 2.51
      }
     }
    }
@@ -4884,8 +3864,8 @@
       "2": 4.75
      },
      "OU2.5": {
-      "over": 1.377,
-      "under": 2.9
+      "under": 2.9,
+      "over": 1.377
      }
     }
    }
@@ -4911,8 +3891,8 @@
       "2": 1.769
      },
      "OU2.5": {
-      "over": 1.469,
-      "under": 2.59
+      "under": 2.59,
+      "over": 1.469
      }
     }
    }
@@ -4938,8 +3918,8 @@
       "2": 3.6
      },
      "OU2.5": {
-      "over": 1.564,
-      "under": 2.37
+      "over": 1.568,
+      "under": 2.36
      }
     }
    }
@@ -5019,8 +3999,8 @@
       "2": 22.33
      },
      "OU2.5": {
-      "under": 2.9,
-      "over": 1.37
+      "over": 1.37,
+      "under": 2.9
      }
     }
    }
@@ -5123,8 +4103,8 @@
       "2": 1.39
      },
      "OU2.5": {
-      "over": 1.369,
-      "under": 2.98
+      "under": 2.98,
+      "over": 1.369
      }
     }
    }
@@ -5140,18 +4120,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.714,
-      "12": 1.274,
-      "X2": 1.348
+      "1X": 1.781,
+      "12": 1.268,
+      "X2": 1.315
      },
      "1X2": {
-      "1": 3.28,
-      "X": 3.83,
-      "2": 2.18
+      "1": 3.49,
+      "X": 3.88,
+      "2": 2.08
      },
      "OU2.5": {
-      "under": 2.51,
-      "over": 1.51
+      "under": 2.62,
+      "over": 1.462
      }
     }
    }
@@ -5177,8 +4157,8 @@
       "2": 2.05
      },
      "OU2.5": {
-      "over": 1.306,
-      "under": 3.32
+      "under": 3.32,
+      "over": 1.306
      }
     }
    }
@@ -5194,18 +4174,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 1.162,
-      "12": 1.188,
-      "X2": 2.53
+      "1X": 1.154,
+      "12": 1.183,
+      "X2": 2.6
      },
      "1X2": {
-      "1": 1.552,
-      "X": 4.95,
-      "2": 5.48
+      "1": 1.531,
+      "X": 5.03,
+      "2": 5.68
      },
      "OU2.5": {
-      "under": 2.95,
-      "over": 1.374
+      "over": 1.37,
+      "under": 2.97
      }
     }
    }
@@ -5248,18 +4228,18 @@
    "odds": {
     "pinnacle+30": {
      "DC": {
-      "1X": 2.04,
-      "12": 1.261,
-      "X2": 1.217
+      "1X": 2.0,
+      "12": 1.265,
+      "X2": 1.227
      },
      "1X2": {
-      "1": 4.48,
-      "X": 3.95,
-      "2": 1.819
+      "1": 4.33,
+      "X": 3.91,
+      "2": 1.854
      },
      "OU2.5": {
-      "over": 1.684,
-      "under": 2.14
+      "under": 2.13,
+      "over": 1.689
      }
     }
    }
@@ -5285,8 +4265,8 @@
       "2": 1.568
      },
      "OU2.5": {
-      "under": 3.34,
-      "over": 1.296
+      "over": 1.296,
+      "under": 3.34
      }
     }
    }
