@@ -2,9 +2,9 @@
 
 | Competitie | Wedstrijden | Brier bot | Brier markt | Voorsprong bot |
 |---|---|---|---|---|
-| Alle competities | 114 | 0.6157 | 0.5991 | -0.0166 |
+| Alle competities | 117 | 0.6199 | 0.6033 | -0.0166 |
 | Championship | 15 | 0.6258 | 0.5909 | -0.0349 |
-| League One | 12 | 0.6059 | 0.5613 | -0.0446 |
+| League One | 15 | 0.6407 | 0.6019 | -0.0388 |
 | Serie A | 10 | 0.7259 | 0.7674 | +0.0415 |
 | Premier League | 10 | 0.6361 | 0.6137 | -0.0223 |
 | 2. Bundesliga | 9 | 0.6457 | 0.6601 | +0.0144 |

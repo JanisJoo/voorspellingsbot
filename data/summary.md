@@ -1,4 +1,4 @@
-# Odds-momentopname 2026-12-16T0728Z
+# Odds-momentopname 2026-12-16T2246Z
 
 - Wedstrijden: 190, markten met eerlijke kans: 0
 - Kandidaten A: 0, B: 0, F: 0, I: 0, controle nodig (odd >15% boven eerlijk): 0
