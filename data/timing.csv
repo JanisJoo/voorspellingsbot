@@ -7,10 +7,10 @@ competitie,soort,waarde,punten,gem_clv,aandeel_positief
 2. Bundesliga,weekdag,vr,27,-0.0472,0.185
 Alle competities,moment,1 tot 2 dagen vooraf,189,-0.0301,0.275
 Alle competities,moment,2 tot 4 dagen vooraf,393,-0.0331,0.341
-Alle competities,moment,4 dagen of meer vooraf,147,-0.0332,0.347
-Alle competities,moment,6 tot 24 uur vooraf,99,-0.0293,0.354
-Alle competities,weekdag,di,435,-0.0323,0.345
-Alle competities,weekdag,vr,393,-0.0316,0.31
+Alle competities,moment,4 dagen of meer vooraf,156,-0.0342,0.353
+Alle competities,moment,6 tot 24 uur vooraf,108,-0.0297,0.361
+Alle competities,weekdag,di,444,-0.0324,0.347
+Alle competities,weekdag,vr,402,-0.0321,0.313
 Bundesliga,moment,1 tot 2 dagen vooraf,15,-0.0029,0.4
 Bundesliga,moment,2 tot 4 dagen vooraf,27,0.0135,0.556
 Bundesliga,moment,4 dagen of meer vooraf,9,0.007,0.444
@@ -41,8 +41,10 @@ LaLiga,weekdag,di,30,-0.0402,0.3
 LaLiga,weekdag,vr,30,-0.0137,0.367
 League One,moment,1 tot 2 dagen vooraf,36,-0.0605,0.167
 League One,moment,2 tot 4 dagen vooraf,33,-0.0611,0.152
-League One,weekdag,di,36,-0.065,0.167
-League One,weekdag,vr,33,-0.0562,0.152
+League One,moment,4 dagen of meer vooraf,9,-0.0514,0.444
+League One,moment,6 tot 24 uur vooraf,9,-0.0346,0.444
+League One,weekdag,di,45,-0.0589,0.222
+League One,weekdag,vr,42,-0.0552,0.214
 Liga Portugal,moment,1 tot 2 dagen vooraf,9,-0.0457,0.111
 Liga Portugal,moment,2 tot 4 dagen vooraf,27,-0.0599,0.296
 Liga Portugal,moment,4 dagen of meer vooraf,15,-0.0792,0.4
