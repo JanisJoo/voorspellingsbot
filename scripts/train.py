@@ -17,7 +17,8 @@ Slotkoers: idem met de slotkolommen (PSC, BFEC, AvgC).
 Odds om op in te zetten: bet365 (heeft een Nederlandse vergunning).
 
 Gebruik: python scripts/train.py --train 2223 2324 --test 2425 2526
-Schrijft data/training/aanbevolen.json en data/training/rapport.md.
+Schrijft data/training/aanbevolen.json en data/training/rapport.md, en voegt een regel toe aan
+data/training/geschiedenis.csv (het overzicht van alle trainingen, ook op het dashboard).
 """
 
 import argparse
@@ -25,7 +26,7 @@ import csv
 import json
 import math
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timezone
 
 import numpy as np
 
@@ -391,8 +392,9 @@ def main():
 
     test_b = summ(simulate_b(test_rows, weights, *b_choice)) if b_choice else {"bets": 0, "clv": None}
     test_a = summ(simulate_a(test_rows, *a_choice)) if a_choice else {"bets": 0, "clv": None}
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     advice = {
-        "getraind_op": args.train, "getest_op": args.test,
+        "datum": stamp, "getraind_op": args.train, "getest_op": args.test,
         "model": {"halfwaardetijd_dagen": None if hl >= 100_000 else hl, "krimp": k, "aandeel_doelpunten": alpha},
         "B": {"gewicht_per_divisie": weights,
               "ev_min": b_choice[0] if b_choice else config.EV_B,
@@ -410,6 +412,31 @@ def main():
               f"A {test_a['bets']} bets, gem. CLV {pct(test_a['clv'])}.",
               "- De bot gebruikt deze instellingen pas als ze in de repo staan (data/training/aanbevolen.json)."]
     (OUT / "rapport.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    # Overzicht van alle trainingen: één regel per run.
+    ll_model = sum(ce([1.0 if i == r["res"] else 0.0 for i in range(3)], r["model"]) for r in test_rows) / len(test_rows)
+    ll_markt = sum(ce([1.0 if i == r["res"] else 0.0 for i in range(3)], r["pre"]) for r in test_rows) / len(test_rows)
+    hist = OUT / "geschiedenis.csv"
+    fields = ["datum", "getraind_op", "getest_op", "wedstrijden_test", "model", "logloss_model_test",
+              "logloss_markt_test", "b_actief_in", "b_test_bets", "b_test_clv", "a_ev_min", "a_test_bets",
+              "a_test_clv", "a_test_clv_marge", "a_goed_in"]
+    new = not hist.exists()
+    with open(hist, "a", newline="", encoding="utf-8") as fh:
+        wr = csv.DictWriter(fh, fieldnames=fields)
+        if new:
+            wr.writeheader()
+        wr.writerow({
+            "datum": stamp, "getraind_op": " ".join(args.train), "getest_op": " ".join(args.test),
+            "wedstrijden_test": len(test_rows),
+            "model": f"{alpha:.0%} doelpunten, {1 - alpha:.0%} schoten op doel, halfwaardetijd {hl_txt}, krimp {k}",
+            "logloss_model_test": round(ll_model, 4), "logloss_markt_test": round(ll_markt, 4),
+            "b_actief_in": " ".join(actief) or "geen",
+            "b_test_bets": test_b["bets"], "b_test_clv": "" if test_b["clv"] is None else round(test_b["clv"], 4),
+            "a_ev_min": a_choice[0] if a_choice else "", "a_test_bets": test_a["bets"],
+            "a_test_clv": "" if test_a["clv"] is None else round(test_a["clv"], 4),
+            "a_test_clv_marge": "" if test_a.get("clv_marge") is None else round(test_a["clv_marge"], 4),
+            "a_goed_in": " ".join(a_good) or "geen",
+        })
     print("\n".join(lines))
 
 
