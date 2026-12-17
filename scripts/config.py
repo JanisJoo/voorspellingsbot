@@ -64,8 +64,9 @@ FD_PREV_SEASON = "2526"
 FD_DIVISIONS = ["E0", "E1", "E2", "E3", "EC", "SC0", "SC1", "D1", "D2", "I1", "I2",
                 "SP1", "SP2", "F1", "F2", "N1", "B1", "P1", "T1", "G1"]
 
-# Drempels per strategie (zie het plan, v1.5).
-EV_A = 0.03
+# Drempels per strategie (zie het plan). Sinds v2.0 (winstplan) rekent A met de gecorrigeerde kans
+# (FLB_CORRECTIE hieronder) en alleen onder A_MAX_ODDS; de oude regel op hogere odds heet nu L.
+EV_A = 0.02
 EV_B = 0.04
 B_MODEL_WEIGHT = 0.15
 B_MAX_GAP = 0.10
@@ -95,3 +96,13 @@ KUNSTGRAS = {
     ("2324", "N1"): ["Heracles", "Volendam", "Excelsior"],
     ("2425", "N1"): ["Heracles"],
 }
+
+# ---------- v2.0: winstplan ----------
+# Favoriet-longshot-correctie: werkelijke kans min eerlijke slotkans, per klasse van de eerlijke kans
+# (ondergrens van de klasse, correctie). Gemeten op 50.034 wedstrijden in 20 competities,
+# 2019-20 t/m 2025-26 (scripts/lab.py, data/lab/kalibratie.csv). Alleen voor 1X2-uitkomsten.
+FLB_CORRECTIE = [(0.0, -0.0180), (0.1, -0.0065), (0.2, -0.0046), (0.3, 0.0007), (0.4, 0.0067),
+                 (0.5, 0.0020), (0.6, 0.0281), (0.7, 0.0312), (0.8, 0.0207)]
+A_MAX_ODDS = 3.0        # A alleen op odds onder deze grens
+MAX_ODDS_OVERIG = 5.0   # F en I (en in de Claude-run ook C en E): geen bets op of boven deze odd
+EV_L = 0.03             # L (schaduw, nooit in de tips): de oude A-regel op odds vanaf A_MAX_ODDS

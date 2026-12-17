@@ -47,28 +47,30 @@ Beste instelling op de trainingsseizoenen: 50% doelpunten en 50% schoten op doel
 
 Algemeen beste gewicht op de trainingsseizoenen: 0.05. Per competitie gekozen op de trainingsseizoenen (naar het algemene gewicht getrokken) en daarna getoetst op de testseizoenen. Verbetering = hoeveel dichter de mengkans bij de eerlijke slotkoers (en bij de uitslag) ligt dan de marktkans vooraf, in duizendsten log-loss. Positief = het model voegt iets toe.
 
-| Divisie | Train | Test | Gewicht | Test: dichter bij slotkoers | Test: dichter bij uitslag | B actief |
-|---|---|---|---|---|---|---|
-| B1 | 1093 | 926 | 0.05 | +0.02 | -0.13 | ja |
-| D1 | 1170 | 903 | 0.00 | +0.00 | +0.00 | nee |
-| D2 | 1154 | 903 | 0.00 | +0.00 | +0.00 | nee |
-| E0 | 1466 | 1131 | 0.00 | +0.00 | +0.00 | nee |
-| E1 | 2136 | 1636 | 0.00 | +0.00 | +0.00 | nee |
-| E2 | 1969 | 1618 | 0.00 | +0.00 | +0.00 | nee |
-| E3 | 2007 | 1630 | 0.00 | +0.00 | +0.00 | nee |
-| EC | 1905 | 1613 | 0.05 | -0.01 | +0.15 | nee |
-| F1 | 1363 | 912 | 0.00 | +0.00 | +0.00 | nee |
-| F2 | 1345 | 969 | 0.00 | +0.00 | +0.00 | nee |
-| G1 | 906 | 700 | 0.05 | +0.02 | -0.06 | ja |
-| I1 | 1456 | 1131 | 0.00 | +0.00 | +0.00 | nee |
-| I2 | 1424 | 1112 | 0.05 | -0.06 | -0.90 | nee |
-| N1 | 1093 | 909 | 0.05 | -0.03 | -0.37 | nee |
-| P1 | 1165 | 909 | 0.00 | +0.00 | +0.00 | nee |
-| SC0 | 815 | 681 | 0.00 | +0.00 | +0.00 | nee |
-| SC1 | 575 | 526 | 0.00 | +0.00 | +0.00 | nee |
-| SP1 | 1463 | 1134 | 0.00 | +0.00 | +0.00 | nee |
-| SP2 | 1756 | 1371 | 0.10 | -0.04 | -0.93 | nee |
-| T1 | 1355 | 1014 | 0.05 | -0.03 | -1.03 | nee |
+B gaat alleen aan als het op de testseizoenen ook dichter bij de slotkoers komt én de B-bets daar een positieve CLV halen (minstens 30 bets).
+
+| Divisie | Train | Test | Gewicht | Test: dichter bij slotkoers | Test: dichter bij uitslag | B-bets test | B-CLV test | B actief |
+|---|---|---|---|---|---|---|---|---|
+| B1 | 1093 | 926 | 0.05 | +0.02 | -0.13 | 31 | -2.2% | nee |
+| D1 | 1170 | 903 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| D2 | 1154 | 903 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| E0 | 1466 | 1131 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| E1 | 2136 | 1636 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| E2 | 1969 | 1618 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| E3 | 2007 | 1630 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| EC | 1905 | 1613 | 0.05 | -0.01 | +0.15 | 137 | -0.6% | nee |
+| F1 | 1363 | 912 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| F2 | 1345 | 969 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| G1 | 906 | 700 | 0.05 | +0.02 | -0.06 | 141 | -0.1% | nee |
+| I1 | 1456 | 1131 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| I2 | 1424 | 1112 | 0.05 | -0.06 | -0.90 | 54 | +2.8% | nee |
+| N1 | 1093 | 909 | 0.05 | -0.03 | -0.37 | 126 | -2.2% | nee |
+| P1 | 1165 | 909 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| SC0 | 815 | 681 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| SC1 | 575 | 526 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| SP1 | 1463 | 1134 | 0.00 | +0.00 | +0.00 | 0 |  | nee |
+| SP2 | 1756 | 1371 | 0.10 | -0.04 | -0.93 | 99 | +1.4% | nee |
+| T1 | 1355 | 1014 | 0.05 | -0.03 | -1.03 | 57 | -4.0% | nee |
 
 ## 3. Drempels
 
@@ -76,8 +78,8 @@ Gekozen op de trainingsseizoenen (meeste CLV in totaal, minstens 60 bets), daarn
 
 | Strategie | Instelling | Set | Bets | Gem. CLV | 95%-marge CLV | ROI | 95%-marge ROI |
 |---|---|---|---|---|---|---|---|
-| B (geleerd) | EV ≥ 2%, afwijking ≤ 15% | train | 355 | +1.9% | ±1.6% | -12.6% | ±20.9% |
-| B (geleerd) | EV ≥ 2%, afwijking ≤ 15% | TEST | 172 | -0.5% | ±2.5% | +4.5% | ±36.6% |
+| B (gewichten uit train) | EV ≥ 2%, afwijking ≤ 15% | train | 1118 | +1.8% | ±0.8% | -1.9% | ±12.1% |
+| B (gewichten uit train) | EV ≥ 2%, afwijking ≤ 15% | TEST | 645 | -0.6% | ±1.1% | +7.0% | ±17.8% |
 | B (huidig: 15% overal) | EV ≥ 4%, afwijking ≤ 10% | train | 1850 | -0.1% | ±0.6% | -5.1% | ±10.5% |
 | B (huidig: 15% overal) | EV ≥ 4%, afwijking ≤ 10% | TEST | 1191 | -1.8% | ±0.8% | -8.5% | ±13.6% |
 | A (geleerd) | EV ≥ 2% | train | 2194 | +2.1% | ±0.5% | +0.7% | ±9.0% |
@@ -112,6 +114,27 @@ Waar haalt A (tegen bet365) op beide sets een positieve CLV (minstens 15 bets pe
 | SP2 | 157 | +1.4% | 87 | +1.3% | ja |
 | T1 | 100 | +4.9% | 48 | -3.5% |  |
 
+Per niveau:
+
+| Set | Niveau | Bets | Gem. CLV | 95%-marge |
+|---|---|---|---|---|
+| train | hoogste divisies | 1056 | +2.0% | ±0.8% |
+| train | lagere divisies | 1138 | +2.1% | ±0.6% |
+| TEST | hoogste divisies | 621 | -1.1% | ±1.2% |
+| TEST | lagere divisies | 567 | +0.8% | ±0.8% |
+
+Per seizoen (trend):
+
+| Seizoen | Bets | Gem. CLV |
+|---|---|---|
+| 2019-20 | 634 | +3.3% |
+| 2020-21 | 573 | +2.0% |
+| 2021-22 | 545 | +1.0% |
+| 2022-23 | 442 | +1.7% |
+| 2023-24 | 503 | +0.9% |
+| 2024-25 | 452 | -0.6% |
+| 2025-26 | 233 | -1.6% |
+
 Per bron van de eerlijke kans:
 
 - Test, eerlijke kans uit PS: 1072 bets, gem. CLV +0.1%
@@ -121,6 +144,6 @@ Per bron van de eerlijke kans:
 ## Conclusie
 
 - Model: 50% doelpunten / 50% schoten op doel, halfwaardetijd 240 dagen, krimp 6.
-- B actief in 2 van 20 divisies: B1, G1.
-- Op de testseizoenen: B 172 bets, gem. CLV -0.5%; A 1188 bets, gem. CLV -0.2%.
+- B actief in 0 van 20 divisies: geen.
+- Op de testseizoenen: B 0 bets, gem. CLV ; A 1188 bets, gem. CLV -0.2%.
 - De bot gebruikt deze instellingen pas als ze in de repo staan (data/training/aanbevolen.json).

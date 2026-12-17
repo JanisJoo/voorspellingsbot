@@ -20,7 +20,14 @@ dagelijkse Claude-run leest de bestanden in `data/` en doet de rest (C, E, M, co
 
 ## Strategieën in de code
 
-- **A · Prijsjager:** beste Nederlandse odd tegen de eerlijke Pinnacle-kans, EV ≥ 3%.
+- **A · Prijsjager (v2.0):** beste Nederlandse odd tegen de eerlijke Pinnacle-kans, maar alleen op
+  odds onder 3,00 en met de favoriet-longshot-correctie (`config.FLB_CORRECTIE`, uit `scripts/lab.py`):
+  favorieten krijgen er tot 3 procentpunt kans bij, longshots gaan omlaag. Inzet bij EV ≥ 2% na correctie.
+- **L · Longshot-schaduw (v2.0):** de oude A-regel (EV ≥ 3% zonder correctie) op odds vanaf 3,00.
+  Alleen om te meten wat we laten liggen; komt nooit in de tips.
+- **S · Surebets (v2.0):** de beste odds van verschillende Nederlandse sites samen onder 100%
+  (`data/surebets.csv`, met inzetverdeling en hoe ver de hoogste odd boven eerlijk ligt: een grote
+  afwijking wijst op een prijsfout die de site waarschijnlijk schrapt).
 - **B · Model:** Poisson op doelpunten (dit + vorig seizoen), 15% model / 85% markt, geen bet bij
   meer dan 10 procentpunt afwijking, EV ≥ 4%.
 - **F · Odds-beweging:** Pinnacle-kans minstens 2 procentpunt gestegen sinds de vorige
@@ -34,6 +41,21 @@ dagelijkse Claude-run leest de bestanden in `data/` en doet de rest (C, E, M, co
 Elke keuze krijgt een **ondergrens**: de laagste odd waarbij hij nog 2% EV heeft. En een kolom
 **signalen** (MOV = odds-beweging, INC = inconsistentie), zodat het dashboard per idee kan meten
 of het werkt.
+
+## Schaduwmeting
+
+`python scripts/schaduw.py` (draait elke dag in de Action) telt elke kandidaat van A, L, F en I als
+papieren bet: één keer per wedstrijd en strategie, tegen de beste Nederlandse odd op dat moment.
+Na de wedstrijd komt de eerlijke Pinnacle-slotkoers erbij. `data/schaduw.md` geeft per strategie
+het aantal metingen, de (gecorrigeerde) CLV, de 95%-marge en het oordeel volgens de stop- en
+doorregels van het winstplan. Zo is er na een paar weken genoeg meting, ook als de dagelijkse run
+maar weinig bets in het logboek zet.
+
+## Marktfouten-lab
+
+`python scripts/lab.py` toetst 18 vooraf vastgelegde hypotheses over fouten in de markt (train
+2019-23, test 2023-26) en meet hoe goed de slotkoers klopt per kansklasse. Uitkomst in
+`data/lab/rapport.md`. De kalibratie daaruit is de correctietabel van strategie A.
 
 ## Backtest
 
@@ -50,6 +72,8 @@ de kunstgras-test: blind op de thuisploeg op kunstgras tegenover gras (seizoenen
 | `candidates.csv` | Keuzes die A of B volgens de regels spelen, plus odds die eerst gecontroleerd moeten worden |
 | `markets.csv` | Alle wedstrijden en markten met eerlijke kans, beste NL-odd en EV |
 | `closing.csv` | Slotkoersen voor de CLV |
+| `surebets.csv` | Surebets tussen Nederlandse sites (strategie S) |
+| `schaduw.md`, `schaduw.csv`, `schaduw_open.csv` | Schaduwmeting van alle kandidaten tegen de slotkoers |
 | `predictions.csv` | Eigen modelkans en eerlijke marktkans voor elke komende wedstrijd |
 | `predictions_log.csv`, `brier.md` | Alle voorspellingen met uitslag en Brier-score, per competitie |
 | `odds_history.csv`, `timing_points.csv`, `timing.csv`, `timing.md` | Timing-analyse |

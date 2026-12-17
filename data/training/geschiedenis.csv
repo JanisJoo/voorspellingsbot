@@ -1,0 +1,2 @@
+datum,getraind_op,getest_op,wedstrijden_test,model,logloss_model_test,logloss_markt_test,b_actief_in,b_test_bets,b_test_clv,a_ev_min,a_test_bets,a_test_clv,a_test_clv_marge,a_goed_in
+2026-12-08 22:48 UTC,1920 2021 2122 2223,2324 2425 2526,21728,"50% doelpunten, 50% schoten op doel, halfwaardetijd 240 dagen, krimp 6",1.0148,0.9977,geen,0,,0.02,1188,-0.0018,0.0074,D1 D2 E1 E2 E3 F1 G1 I1 I2 SC1 SP2

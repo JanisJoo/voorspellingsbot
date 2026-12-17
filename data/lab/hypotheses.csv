@@ -1,0 +1,19 @@
+code,hypothese,oordeel,test_clv_b365,test_n,test_resid,test_roi_b365,test_roi_max,test_se_b365,test_se_max,test_z,train_clv_b365,train_n,train_resid,train_roi_b365,train_roi_max,train_se_b365,train_se_max,train_z
+H01,"Zware thuisfavoriet (bet365 thuis < 1,40): op thuis",nee,-0.0465,1558,0.0344,-0.0035,0.0191,0.0129,0.0133,3.2256,-0.0492,1801,0.0144,-0.0323,0.0012,0.0122,0.0127,1.4556
+H02,"Uitfavoriet (bet365 uit < 1,80): op uit",veelbelovend,-0.0557,1783,0.0326,-0.0049,0.0283,0.0174,0.0181,2.8805,-0.0522,2205,0.0168,-0.029,0.0149,0.0155,0.0162,1.6594
+H03,Evenwichtige wedstrijd (kans thuis en uit < 8 procentpunt uit elkaar): op gelijk,nee,-0.043,4257,0.0057,-0.0233,0.0179,0.0231,0.0241,0.82,-0.0337,5979,0.0077,-0.0116,0.0313,0.0193,0.0202,1.2998
+H04,"Weinig doelpunten verwacht (kans onder 2,5 >= 55%): op gelijk","train ja, test nee",-0.0321,5340,0.0063,-0.0116,0.0245,0.0203,0.0211,0.9981,-0.0274,9450,0.0101,0.004,0.0431,0.0154,0.0159,2.1323
+H05,"Grote underdog (bet365 >= 6,0): op de underdog",nee,-0.093,3420,-0.0207,-0.2942,-0.2237,0.0404,0.0456,-3.8723,-0.0726,4793,-0.013,-0.1688,-0.0725,0.0381,0.0437,-2.8483
+H06,Promovendus in zijn eerste 6 wedstrijden: op de promovendus,nee,-0.0493,983,-0.0226,-0.1786,-0.1387,0.0509,0.0547,-1.6214,-0.0437,915,-0.0257,-0.1256,-0.0701,0.057,0.0611,-1.7721
+H07,Degradant (uit de hogere divisie) in zijn eerste 6 wedstrijden: op de degradant,nee,-0.072,441,-0.0357,-0.1358,-0.1029,0.0569,0.0591,-1.5696,-0.0839,407,0.0045,-0.1,-0.0581,0.0577,0.0601,0.1888
+H08,"Tegen een top-4-ploeg van vorig seizoen, als underdog (odd >= 3,0): op de underdog",nee,-0.0841,4242,-0.0174,-0.2208,-0.1561,0.0323,0.0363,-3.0974,-0.0785,4446,-0.0084,-0.1442,-0.0606,0.0334,0.0379,-1.532
+H09,"Top-4-ploeg van vorig seizoen als favoriet (odd < 2,0): op de topper",veelbelovend,-0.0531,3875,0.0191,-0.0268,0.0014,0.0115,0.0119,2.5664,-0.0531,3856,0.0203,-0.0257,0.0163,0.0116,0.0121,2.7072
+H10,Laatste 5 wedstrijden: degradatiekandidaat (onderste 4) tegen een middenmoter: op de degradatiekandidaat,nee,-0.0561,441,0.0115,-0.0742,-0.0314,0.0698,0.0733,0.5432,-0.0667,634,0.0268,0.0427,0.1014,0.0695,0.0736,1.5373
+H11,"Eerste 6 speelrondes van het seizoen: op onder 2,5",nee,-0.0473,3338,-0.0013,-0.0481,-0.0217,0.0173,0.0178,-0.1515,-0.0548,4508,0.004,-0.0499,-0.0098,0.0143,0.0149,0.5435
+H12,"Laatste 5 speelrondes: op over 2,5","train ja, test nee",-0.0386,2878,0.0127,-0.0162,0.0042,0.0168,0.0172,1.3977,-0.0415,3899,0.0159,-0.0165,0.0232,0.0152,0.0158,2.0273
+H13,Na een nederlaag met 3 of meer doelpunten verschil: op die ploeg,nee,-0.0812,3108,-0.01,-0.1286,-0.0847,0.028,0.0306,-1.2533,-0.0736,3940,-0.0071,-0.1006,-0.0522,0.0252,0.0268,-0.9929
+H14,Na 3 nederlagen op rij: op die ploeg,nee,-0.0827,2457,-0.0181,-0.1588,-0.113,0.0325,0.0356,-2.0672,-0.0756,3268,0.0066,-0.0828,-0.027,0.0286,0.0308,0.8688
+H15,Tegen een ploeg met 3 zeges op rij: op de tegenstander,nee,-0.0835,2643,0.0047,-0.0946,-0.0379,0.0359,0.0401,0.5758,-0.079,3433,-0.0088,-0.1132,-0.0449,0.0335,0.0375,-1.2447
+H16,Midweek (dinsdag t/m donderdag) in de lagere divisies: op uit,nee,-0.0748,2007,0.0042,-0.0762,-0.0287,0.0339,0.0358,0.4265,-0.0655,3130,0.006,-0.0749,-0.0248,0.0269,0.0284,0.758
+H17,"Hoge kans op over 2,5 (>= 60%): op over",nee,-0.0484,3179,0.0192,-0.0204,-0.0024,0.0123,0.0125,2.2833,-0.0426,3083,0.0005,-0.0416,-0.0113,0.0127,0.0131,0.0605
+H18,"Hoge kans op onder 2,5 (>= 55%): op onder","train ja, test nee",-0.0472,5341,-0.0081,-0.0594,-0.0354,0.0108,0.0111,-1.2064,-0.045,9443,0.0097,-0.0292,0.0087,0.008,0.0084,1.9361

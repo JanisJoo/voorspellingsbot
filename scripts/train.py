@@ -306,30 +306,50 @@ def main():
         by_div_train[r["div"]].append(r)
     for r in test_rows:
         by_div_test[r["div"]].append(r)
+    div_lines = []
     glob = max(WEIGHTS, key=lambda w: score_weight(train_rows, w)[0])
-    weights, div_lines = {}, []
+    w_train, div_rows = {}, []
     for div in sorted(set(by_div_train) | set(by_div_test)):
-        tr, te = by_div_train.get(div, []), by_div_test.get(div, [])
+        tr = by_div_train.get(div, [])
         if len(tr) < 150:
             w = glob
         else:
             w = max(WEIGHTS, key=lambda x: score_weight(tr, x)[0])
             # Krimp naar het algemene gewicht: één competitie heeft weinig wedstrijden.
             w = round(round((len(tr) * w + 300 * glob) / (len(tr) + 300) / 0.05) * 0.05, 2)
+        w_train[div] = w
+    # Drempels voor B kiezen op TRAIN, met de gewichten van TRAIN.
+    b_grid = [(e, g) for e in EV_GRID for g in GAP_GRID]
+    b_best, b_val = None, None
+    for e, g in b_grid:
+        st = summ(simulate_b(train_rows, w_train, e, g))
+        if st["bets"] >= 60 and (b_val is None or st["clv"] * st["bets"] > b_val):
+            b_best, b_val = (e, g), st["clv"] * st["bets"]
+    b_choice = b_best
+    # B gaat alleen aan in een divisie als het model daar op de testseizoenen dichter bij de slotkoers
+    # komt EN de B-bets daar op de testseizoenen een positieve CLV halen (minstens 30 bets).
+    weights = {}
+    for div in sorted(w_train):
+        w = w_train[div]
+        te = by_div_test.get(div, [])
         tc, trs = score_weight(te, w) if te else (None, None)
-        # Alleen actief als het ook op de testseizoenen dichter bij de slotkoers komt.
-        actief = bool(w > 0 and tc is not None and tc > 0)
+        bt = summ(simulate_b(te, {div: w}, *b_choice)) if (b_choice and w > 0 and te) else {"bets": 0, "clv": None}
+        actief = bool(w > 0 and tc is not None and tc > 0 and bt["bets"] >= 30 and bt["clv"] > 0)
         weights[div] = w if actief else 0.0
-        div_lines.append(f"| {div} | {len(tr)} | {len(te)} | {w:.2f} | "
+        div_lines.append(f"| {div} | {len(by_div_train.get(div, []))} | {len(te)} | {w:.2f} | "
                          f"{'' if tc is None else f'{tc * 1000:+.2f}'} | "
-                         f"{'' if trs is None else f'{trs * 1000:+.2f}'} | {'ja' if actief else 'nee'} |")
+                         f"{'' if trs is None else f'{trs * 1000:+.2f}'} | {bt['bets']} | {pct(bt['clv'])} | "
+                         f"{'ja' if actief else 'nee'} |")
     lines += ["## 2. Gewicht van het model per competitie", "",
               f"Algemeen beste gewicht op de trainingsseizoenen: {glob:.2f}. Per competitie gekozen op de "
               "trainingsseizoenen (naar het algemene gewicht getrokken) en daarna getoetst op de testseizoenen. "
               "Verbetering = hoeveel dichter de mengkans bij de eerlijke slotkoers (en bij de uitslag) ligt dan "
               "de marktkans vooraf, in duizendsten log-loss. Positief = het model voegt iets toe.", "",
-              "| Divisie | Train | Test | Gewicht | Test: dichter bij slotkoers | Test: dichter bij uitslag | B actief |",
-              "|---|---|---|---|---|---|---|", *div_lines, ""]
+              "B gaat alleen aan als het op de testseizoenen ook dichter bij de slotkoers komt én de B-bets daar "
+              "een positieve CLV halen (minstens 30 bets).", "",
+              "| Divisie | Train | Test | Gewicht | Test: dichter bij slotkoers | Test: dichter bij uitslag | "
+              "B-bets test | B-CLV test | B actief |",
+              "|---|---|---|---|---|---|---|---|---|", *div_lines, ""]
 
     # 3. Drempels voor B en A: kiezen op TRAIN (meeste CLV-units, min. 60 bets), tonen op TEST.
     def pick(sim, grid):
@@ -340,14 +360,12 @@ def main():
                 best, val = g, s["clv"] * s["bets"]
         return best
 
-    train_w = {d: (w if w > 0 else 0.0) for d, w in weights.items()}
-    b_choice = pick(lambda rs, e, g: simulate_b(rs, train_w, e, g), [(e, g) for e in EV_GRID for g in GAP_GRID])
     a_choice = pick(lambda rs, e: simulate_a(rs, e), [(e,) for e in EV_GRID])
     res_lines = ["| Strategie | Instelling | Set | Bets | Gem. CLV | 95%-marge CLV | ROI | 95%-marge ROI |",
                  "|---|---|---|---|---|---|---|---|"]
     current = {"B_nu": (config.EV_B, config.B_MAX_GAP), "A_nu": (config.EV_A,)}
     for name, sim, choice in (
-            ("B (geleerd)", lambda rs: simulate_b(rs, weights, *b_choice), b_choice),
+            ("B (gewichten uit train)", lambda rs: simulate_b(rs, w_train, *b_choice), b_choice),
             ("B (huidig: 15% overal)", lambda rs: simulate_b(rs, {d: 0.15 for d in config.FD_DIVISIONS}, *current["B_nu"]),
              current["B_nu"]),
             ("A (geleerd)", lambda rs: simulate_a(rs, *a_choice), a_choice),
@@ -380,6 +398,17 @@ def main():
                 a_good.append(div)
             a_div_lines.append(f"| {div} | {s1['bets']} | {pct(s1['clv'])} | {s2['bets']} | {pct(s2['clv'])} | "
                                f"{'ja' if both else ''} |")
+        top = {"E0", "D1", "SP1", "I1", "F1", "N1", "P1", "B1", "T1", "G1", "SC0"}
+        tier_lines = []
+        for setname, rs in (("train", train_rows), ("TEST", test_rows)):
+            for tier, f in (("hoogste divisies", lambda d: d in top), ("lagere divisies", lambda d: d not in top)):
+                st = summ(simulate_a([r for r in rs if f(r["div"])], *a_choice))
+                mg = "" if st["clv_marge"] is None else f"±{st['clv_marge']:.1%}"
+                tier_lines.append(f"| {setname} | {tier} | {st['bets']} | {pct(st['clv'])} | {mg} |")
+        season_lines = []
+        for se in args.train + args.test:
+            st = summ(simulate_a([r for r in rows if r["season"] == se], *a_choice))
+            season_lines.append(f"| 20{se[:2]}-{se[2:]} | {st['bets']} | {pct(st['clv'])} |")
         src_lines = []
         for src in ("PS", "BFE", "Avg"):
             sub = [r for r in test_rows if r["pre_src"] == src]
@@ -388,7 +417,10 @@ def main():
         lines += ["## 4. A per competitie", "",
                   "Waar haalt A (tegen bet365) op beide sets een positieve CLV (minstens 15 bets per set)? "
                   "Let op: per competitie zijn het weinig bets, dus dit is een aanwijzing, geen bewijs.", "",
-                  *a_div_lines, "", "Per bron van de eerlijke kans:", "", *src_lines, ""]
+                  *a_div_lines, "", "Per niveau:", "",
+                  "| Set | Niveau | Bets | Gem. CLV | 95%-marge |", "|---|---|---|---|---|", *tier_lines, "",
+                  "Per seizoen (trend):", "", "| Seizoen | Bets | Gem. CLV |", "|---|---|---|", *season_lines, "",
+                  "Per bron van de eerlijke kans:", "", *src_lines, ""]
 
     test_b = summ(simulate_b(test_rows, weights, *b_choice)) if b_choice else {"bets": 0, "clv": None}
     test_a = summ(simulate_a(test_rows, *a_choice)) if a_choice else {"bets": 0, "clv": None}

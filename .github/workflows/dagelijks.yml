@@ -37,7 +37,7 @@ jobs:
       - name: Odds-momentopname (Pinnacle elke dag, NL-sites op di en vr)
         run: python scripts/fetch_odds.py
 
-      - name: Strategieen A, B, F en I uitrekenen, voorspellingen voor alle wedstrijden
+      - name: Strategieen A, F, I, L en surebets (S) uitrekenen, voorspellingen voor alle wedstrijden
         run: python scripts/compute.py
 
       - name: Bot tegen markt (Brier-score van afgelopen wedstrijden)
@@ -50,6 +50,10 @@ jobs:
 
       - name: Timing (wanneer staan de NL-odds het hoogst)
         run: python scripts/timing.py
+        continue-on-error: true
+
+      - name: Schaduwmeting (elke kandidaat van A, L, F en I tegen de slotkoers)
+        run: python scripts/schaduw.py
         continue-on-error: true
 
       - name: Opslaan in de repo

@@ -2,8 +2,9 @@
 
 Schrijft:
 - data/markets.csv      alle wedstrijden/markten: eerlijke kans, beste NL-odd, EV (voor C, E, M en Controle)
-- data/candidates.csv   alleen de keuzes die A, B, F of I volgens de regels zouden spelen,
+- data/candidates.csv   alleen de keuzes die A, B, F, I of L volgens de regels zouden spelen,
                         met per keuze een ondergrens (laagste odd met nog 2% EV) en signalen
+- data/surebets.csv     surebets tussen Nederlandse sites (S), met de inzetverdeling per uitkomst
 - data/predictions.csv  voor elke voetbalwedstrijd de eigen modelkans en de eerlijke marktkans
                         (voor de Brier-vergelijking "bot tegen markt")
 - data/summary.md       kort overzicht voor mensen
@@ -56,7 +57,8 @@ def no_vig(prices):
 
 
 ROW_FIELDS = ["fixtureId", "start_utc", "sport", "competitie", "thuis", "uit", "markt", "keuze",
-              "eerlijke_kans", "bron_eerlijk", "beste_nl_odds", "beste_nl_site", "ev_A", "model_kans",
+              "eerlijke_kans", "kans_gecorrigeerd", "bron_eerlijk", "beste_nl_odds", "beste_nl_site",
+              "ev_A", "ev_gecorrigeerd", "model_kans",
               "mix_kans_B", "ev_B", "controle_nodig", "beweging_pinnacle", "strategieen", "ondergrens",
               "signalen", "eigen_1x2_eerlijke_odd"]
 
@@ -81,6 +83,15 @@ def fair_probs(fx, market):
     if len(fs) >= 2:
         return {s: sum(f[s] for f in fs) / len(fs) for s in sel}, f"consensus van {len(fs)} sites"
     return None, None
+
+
+def flb(p):
+    """Gecorrigeerde kans: eerlijke kans plus de favoriet-longshot-correctie van zijn klasse."""
+    c = 0.0
+    for lo, corr in config.FLB_CORRECTIE:
+        if p >= lo:
+            c = corr
+    return min(max(p + c, 0.001), 0.999)
 
 
 def ondergrens(p, extra=0.0):
@@ -111,6 +122,38 @@ def implied_from_own_1x2(fx, book, market, sel):
         return round(tot / (q[a] + q[b]), 3)
     other = "2" if sel == "1" else "1"
     return round((q[sel] + q[other]) / q[sel], 3)
+
+
+SURE_MARKETS = {"1X2": ["1", "X", "2"], "OU2.5": ["over", "under"], "DNB": ["1", "2"], "12": ["1", "2"]}
+
+
+def find_surebets(fx):
+    """S: de beste Nederlandse odds per uitkomst (van minstens twee verschillende sites) samen
+    onder 100% = winst op elke uitslag. Bij draw no bet geeft een gelijkspel de inzet terug."""
+    out = []
+    for market, sels in SURE_MARKETS.items():
+        best = {}
+        for sel in sels:
+            odds, book = best_nl(fx, market, sel)
+            if not odds:
+                break
+            best[sel] = (odds, book)
+        if len(best) != len(sels) or len({b for _, b in best.values()}) < 2:
+            continue
+        total = sum(1 / o for o, _ in best.values())
+        if total >= 1:
+            continue
+        fair, _ = fair_probs(fx, market) if market in SELECTIONS else (None, None)
+        dev = (max(o * fair[sel] - 1 for sel, (o, _) in best.items()) if fair else None)
+        out.append({
+            "fixtureId": fx["fixtureId"], "start_utc": fx["start"], "competitie": fx["tournament"],
+            "thuis": fx["home"], "uit": fx["away"], "markt": market,
+            "winst_pct": round((1 / total - 1) * 100, 2),
+            "benen": " | ".join(f"{sel} @ {o} {b}" for sel, (o, b) in best.items()),
+            "inzetverdeling": " | ".join(f"{sel} {(1 / o) / total:.1%}" for sel, (o, _) in best.items()),
+            "max_afwijking_eerlijk": "" if dev is None else round(dev * 100, 1),
+        })
+    return out
 
 
 def best_nl(fx, market, sel):
@@ -270,8 +313,9 @@ def main():
     fd_of = {t["id"]: t.get("fd") for t in tinfo["voetbal"]}
     models = {}
 
-    rows, cands, preds = [], [], []
+    rows, cands, preds, sures = [], [], [], []
     for fx in snap["fixtures"]:
+        sures.extend(find_surebets(fx))
         div = fd_of.get(fx["tournamentId"])
         if div and div not in models:
             models[div] = Model(load_division(div))
@@ -288,27 +332,37 @@ def main():
                 if not odds:
                     continue
                 fp = fair[sel]
+                # Correctie alleen waar hij gemeten is: 1X2-uitkomsten in het voetbal.
+                pc = flb(fp) if market == "1X2" else fp
                 ev_a = fp * odds - 1
-                check = (odds * fp - 1) > config.ODDS_SANITY_MAX_DEV
+                ev_c = pc * odds - 1
+                check = ev_a > config.ODDS_SANITY_MAX_DEV
                 row = {
                     "fixtureId": fx["fixtureId"], "start_utc": fx["start"], "sport": fx["sport"],
                     "competitie": fx["tournament"], "thuis": fx["home"], "uit": fx["away"],
                     "markt": market, "keuze": sel, "eerlijke_kans": round(fp, 4),
-                    "bron_eerlijk": fair_src, "beste_nl_odds": odds, "beste_nl_site": book,
-                    "ev_A": round(ev_a, 4), "model_kans": "", "mix_kans_B": "", "ev_B": "",
+                    "kans_gecorrigeerd": round(pc, 4), "bron_eerlijk": fair_src,
+                    "beste_nl_odds": odds, "beste_nl_site": book,
+                    "ev_A": round(ev_a, 4), "ev_gecorrigeerd": round(ev_c, 4),
+                    "model_kans": "", "mix_kans_B": "", "ev_B": "",
                     "controle_nodig": "ja" if check else "", "beweging_pinnacle": "",
-                    "strategieen": "", "ondergrens": ondergrens(fp), "signalen": "",
+                    "strategieen": "", "ondergrens": ondergrens(pc), "signalen": "",
                     "eigen_1x2_eerlijke_odd": "",
                 }
                 strat = []
-                if ev_a >= config.EV_A and not check:
+                # A (v2.0): alleen onder A_MAX_ODDS, met de gecorrigeerde kans.
+                if odds < config.A_MAX_ODDS and ev_c >= config.EV_A and not check:
                     strat.append("A")
+                # L (schaduw): de oude A-regel op hogere odds, om te blijven meten wat we laten liggen.
+                if odds >= config.A_MAX_ODDS and ev_a >= config.EV_L and not check:
+                    strat.append("L")
                 # F: Pinnacle beweegt richting deze uitkomst, de NL-site loopt nog achter.
                 before = prev.get((fx["fixtureId"], market, sel))
                 if before is not None and fair_src == "Pinnacle":
                     move = fp - before
                     row["beweging_pinnacle"] = round(move, 4)
-                    if move >= config.F_MIN_MOVE and ev_a >= config.EV_F and not check:
+                    if (move >= config.F_MIN_MOVE and ev_c >= config.EV_F and not check
+                            and odds < config.MAX_ODDS_OVERIG):
                         strat.append("F")
                         row["signalen"] = "MOV"
                 if mp and market in mp:
@@ -359,9 +413,10 @@ def main():
                     "markt": market, "keuze": sel, "eerlijke_kans": round(fp, 4),
                     "bron_eerlijk": fair_src, "beste_nl_odds": odds, "beste_nl_site": book,
                     "ev_A": round(ev, 4), "controle_nodig": "ja" if check else "",
-                    "strategieen": "I" if ev >= config.EV_I and not check else "",
+                    "kans_gecorrigeerd": round(fp, 4), "ev_gecorrigeerd": round(ev, 4),
+                    "strategieen": "I" if (ev >= config.EV_I and not check and odds < config.MAX_ODDS_OVERIG) else "",
                     "ondergrens": ondergrens(fp, draw_back),
-                    "signalen": "INC" if ev >= config.EV_I and not check else "",
+                    "signalen": "INC" if (ev >= config.EV_I and not check and odds < config.MAX_ODDS_OVERIG) else "",
                     "eigen_1x2_eerlijke_odd": implied_from_own_1x2(fx, book, market, sel) or "",
                 })
                 rows.append(row)
@@ -374,6 +429,12 @@ def main():
             w = csv.DictWriter(fh, fieldnames=fields)
             w.writeheader()
             w.writerows(data)
+    sfields = ["fixtureId", "start_utc", "competitie", "thuis", "uit", "markt", "winst_pct", "benen",
+               "inzetverdeling", "max_afwijking_eerlijk"]
+    with open(config.DATA / "surebets.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=sfields)
+        w.writeheader()
+        w.writerows(sures)
     pfields = ["fixtureId", "start_utc", "competitie", "thuis", "uit", "bot_1", "bot_X", "bot_2",
                "markt_1", "markt_X", "markt_2", "bron_markt", "bron_bot"]
     with open(config.DATA / "predictions.csv", "w", newline="", encoding="utf-8") as fh:
@@ -385,19 +446,23 @@ def main():
     n_b = sum("B" in c["strategieen"] for c in cands)
     n_f = sum("F" in c["strategieen"] for c in cands)
     n_i = sum("I" in c["strategieen"] for c in cands)
+    n_l = sum("L" in c["strategieen"] for c in cands)
     n_check = sum(c["controle_nodig"] == "ja" for c in cands)
     lines = [f"# Odds-momentopname {snap['taken']}", "",
              f"- Wedstrijden: {len(snap['fixtures'])}, markten met eerlijke kans: {len(rows)}",
-             f"- Kandidaten A: {n_a}, B: {n_b}, F: {n_f}, I: {n_i}, controle nodig (odd >15% boven eerlijk): {n_check}",
+             f"- Kandidaten A (odd < {config.A_MAX_ODDS:.2f}, EV na correctie): {n_a}, B: {n_b}, F: {n_f}, I: {n_i}, "
+             f"L (schaduw, longshots): {n_l}, controle nodig (odd >15% boven eerlijk): {n_check}",
+             f"- Surebets tussen Nederlandse sites: {len(sures)}"
+             + ("".join(f"\n  - {x['thuis']} - {x['uit']} ({x['markt']}): +{x['winst_pct']}% via {x['benen']}" for x in sures)),
              f"- Voorspellingen (bot tegen markt): {len(preds)}",
              f"- Sites: {', '.join(snap['books'])}", ""]
     if snap.get("errors"):
         lines += ["Fouten bij ophalen:", *[f"- {e}" for e in snap["errors"]], ""]
-    lines += ["| Aanvang (UTC) | Wedstrijd | Markt | Keuze | Odd | Neem vanaf | Site | EV A/I | EV B | Strat. |",
+    lines += ["| Aanvang (UTC) | Wedstrijd | Markt | Keuze | Odd | Neem vanaf | Site | EV gecorr. | EV B | Strat. |",
               "|---|---|---|---|---|---|---|---|---|---|"]
-    for c in sorted(cands, key=lambda c: -(c["ev_A"]))[:40]:
+    for c in sorted(cands, key=lambda c: ("L" in c["strategieen"], -(c["ev_gecorrigeerd"] or 0)))[:40]:
         lines.append(f"| {c['start_utc']} | {c['thuis']} - {c['uit']} | {c['markt']} | {c['keuze']} | "
-                     f"{c['beste_nl_odds']} | {c['ondergrens']} | {c['beste_nl_site']} | {c['ev_A']:.1%} | "
+                     f"{c['beste_nl_odds']} | {c['ondergrens']} | {c['beste_nl_site']} | {c['ev_gecorrigeerd']:.1%} | "
                      f"{c['ev_B'] if c['ev_B'] == '' else format(c['ev_B'], '.1%')} | "
                      f"{c['strategieen'] or 'check'} |")
     (config.DATA / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
