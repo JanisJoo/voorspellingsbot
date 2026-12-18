@@ -6,11 +6,11 @@ competitie,soort,waarde,punten,gem_clv,aandeel_positief
 2. Bundesliga,weekdag,di,27,-0.0507,0.222
 2. Bundesliga,weekdag,vr,27,-0.0472,0.185
 Alle competities,moment,1 tot 2 dagen vooraf,189,-0.0301,0.275
-Alle competities,moment,2 tot 4 dagen vooraf,393,-0.0331,0.341
-Alle competities,moment,4 dagen of meer vooraf,156,-0.0342,0.353
+Alle competities,moment,2 tot 4 dagen vooraf,399,-0.0337,0.338
+Alle competities,moment,4 dagen of meer vooraf,168,-0.0402,0.339
 Alle competities,moment,6 tot 24 uur vooraf,108,-0.0297,0.361
-Alle competities,weekdag,di,444,-0.0324,0.347
-Alle competities,weekdag,vr,402,-0.0321,0.313
+Alle competities,weekdag,di,456,-0.0341,0.342
+Alle competities,weekdag,vr,408,-0.0332,0.311
 Bundesliga,moment,1 tot 2 dagen vooraf,15,-0.0029,0.4
 Bundesliga,moment,2 tot 4 dagen vooraf,27,0.0135,0.556
 Bundesliga,moment,4 dagen of meer vooraf,9,0.007,0.444
@@ -80,10 +80,10 @@ Serie A,moment,6 tot 24 uur vooraf,3,-0.0197,0.333
 Serie A,weekdag,di,30,-0.0121,0.467
 Serie A,weekdag,vr,30,-0.004,0.433
 Super Lig,moment,1 tot 2 dagen vooraf,9,-0.0944,0.111
-Super Lig,moment,2 tot 4 dagen vooraf,27,-0.0733,0.185
-Super Lig,moment,4 dagen of meer vooraf,15,-0.0684,0.133
+Super Lig,moment,2 tot 4 dagen vooraf,33,-0.0727,0.182
+Super Lig,moment,4 dagen of meer vooraf,27,-0.0901,0.148
 Super Lig,moment,6 tot 24 uur vooraf,3,-0.0434,0.0
-Super Lig,weekdag,di,27,-0.0732,0.148
-Super Lig,weekdag,vr,27,-0.0743,0.148
+Super Lig,weekdag,di,39,-0.0813,0.154
+Super Lig,weekdag,vr,33,-0.0801,0.152
 UEFA Champions League,moment,6 tot 24 uur vooraf,27,-0.0045,0.519
 UEFA Champions League,weekdag,di,27,-0.0045,0.519
