@@ -863,3 +863,468 @@ id1000005272723396,Super Lig,2,2026-12-15T1213Z,76.8,2 tot 4 dagen vooraf,di,1.4
 id1000005272723400,Super Lig,1,2026-12-15T1213Z,76.8,2 tot 4 dagen vooraf,di,2.16,toto.nl,2.277,-0.0514
 id1000005272723400,Super Lig,X,2026-12-15T1213Z,76.8,2 tot 4 dagen vooraf,di,3.55,betcity.nl,3.689,-0.0377
 id1000005272723400,Super Lig,2,2026-12-15T1213Z,76.8,2 tot 4 dagen vooraf,di,3.3,betcity.nl,3.452,-0.044
+id1000002371945492,Serie A,1,2026-12-08T2223Z,235.1,4 dagen of meer vooraf,di,2.9,betcity.nl,3.066,-0.0541
+id1000002371945492,Serie A,X,2026-12-08T2223Z,235.1,4 dagen of meer vooraf,di,4.0,betcity.nl,4.135,-0.0326
+id1000002371945492,Serie A,2,2026-12-08T2223Z,235.1,4 dagen of meer vooraf,di,2.33,toto.nl,2.315,0.0065
+id1000003772041336,Eredivisie,1,2026-12-08T2223Z,236.6,4 dagen of meer vooraf,di,1.74,toto.nl,1.858,-0.0635
+id1000003772041336,Eredivisie,X,2026-12-08T2223Z,236.6,4 dagen of meer vooraf,di,4.25,betcity.nl,3.974,0.0695
+id1000003772041336,Eredivisie,2,2026-12-08T2223Z,236.6,4 dagen of meer vooraf,di,4.75,betcity.nl,4.759,-0.0019
+id1000003572513382,Bundesliga,1,2026-12-08T2223Z,237.1,4 dagen of meer vooraf,di,1.25,bet365.nl,1.307,-0.0436
+id1000003572513382,Bundesliga,X,2026-12-08T2223Z,237.1,4 dagen of meer vooraf,di,8.5,betcity.nl,7.229,0.1758
+id1000003572513382,Bundesliga,2,2026-12-08T2223Z,237.1,4 dagen of meer vooraf,di,14.0,betcity.nl,10.327,0.3557
+id1000002371945496,Serie A,1,2026-12-08T2223Z,237.4,4 dagen of meer vooraf,di,9.5,betcity.nl,10.851,-0.1245
+id1000002371945496,Serie A,X,2026-12-08T2223Z,237.4,4 dagen of meer vooraf,di,6.0,betcity.nl,6.459,-0.0711
+id1000002371945496,Serie A,2,2026-12-08T2223Z,237.4,4 dagen of meer vooraf,di,1.33,toto.nl,1.328,0.0015
+id1000005272723404,Super Lig,1,2026-12-08T2223Z,252.1,4 dagen of meer vooraf,di,1.43,toto.nl,1.374,0.0408
+id1000005272723404,Super Lig,X,2026-12-08T2223Z,252.1,4 dagen of meer vooraf,di,4.5,toto.nl,5.372,-0.1623
+id1000005272723404,Super Lig,2,2026-12-08T2223Z,252.1,4 dagen of meer vooraf,di,6.25,toto.nl,11.645,-0.4633
+id1000001772221500,Premier League,1,2026-12-08T2223Z,254.1,4 dagen of meer vooraf,di,1.83,betcity.nl,2.068,-0.1151
+id1000001772221500,Premier League,X,2026-12-08T2223Z,254.1,4 dagen of meer vooraf,di,4.25,betcity.nl,3.952,0.0754
+id1000001772221500,Premier League,2,2026-12-08T2223Z,254.1,4 dagen of meer vooraf,di,4.0,betcity.nl,3.798,0.0532
+id1000000872478802,LaLiga,1,2026-12-08T2223Z,254.6,4 dagen of meer vooraf,di,1.57,betcity.nl,1.526,0.0288
+id1000000872478802,LaLiga,X,2026-12-08T2223Z,254.6,4 dagen of meer vooraf,di,4.55,toto.nl,5.132,-0.1134
+id1000000872478802,LaLiga,2,2026-12-08T2223Z,254.6,4 dagen of meer vooraf,di,5.75,betcity.nl,6.671,-0.1381
+id1000005272723398,Super Lig,1,2026-12-08T2223Z,254.6,4 dagen of meer vooraf,di,1.71,toto.nl,1.687,0.0136
+id1000005272723398,Super Lig,X,2026-12-08T2223Z,254.6,4 dagen of meer vooraf,di,3.85,toto.nl,4.394,-0.1238
+id1000005272723398,Super Lig,2,2026-12-08T2223Z,254.6,4 dagen of meer vooraf,di,4.25,toto.nl,5.562,-0.2359
+id1000002371945502,Serie A,1,2026-12-08T2223Z,255.6,4 dagen of meer vooraf,di,1.83,betcity.nl,1.86,-0.0161
+id1000002371945502,Serie A,X,2026-12-08T2223Z,255.6,4 dagen of meer vooraf,di,3.85,betcity.nl,3.81,0.0105
+id1000002371945502,Serie A,2,2026-12-08T2223Z,255.6,4 dagen of meer vooraf,di,4.5,bet365.nl,5.005,-0.1009
+id1000003572513386,Bundesliga,1,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,1.5,toto.nl,1.472,0.019
+id1000003572513386,Bundesliga,X,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,5.0,toto.nl,5.922,-0.1557
+id1000003572513386,Bundesliga,2,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,5.25,bet365.nl,6.582,-0.2024
+id1000003572513390,Bundesliga,1,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,1.85,toto.nl,1.574,0.1753
+id1000003572513390,Bundesliga,X,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,4.2,bet365.nl,4.971,-0.1551
+id1000003572513390,Bundesliga,2,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,3.75,bet365.nl,6.116,-0.3869
+id1000003572513392,Bundesliga,1,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,1.79,toto.nl,2.33,-0.2318
+id1000003572513392,Bundesliga,X,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,3.95,toto.nl,3.797,0.0403
+id1000003572513392,Bundesliga,2,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,4.0,toto.nl,3.253,0.2296
+id1000003572513398,Bundesliga,1,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,2.0,toto.nl,1.727,0.1581
+id1000003572513398,Bundesliga,X,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,3.9,bet365.nl,4.432,-0.12
+id1000003572513398,Bundesliga,2,2026-12-08T2223Z,256.1,4 dagen of meer vooraf,di,3.4,toto.nl,5.123,-0.3363
+id1000001772221498,Premier League,1,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,1.45,betcity.nl,1.46,-0.0068
+id1000001772221498,Premier League,X,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,4.9,betcity.nl,5.206,-0.0588
+id1000001772221498,Premier League,2,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,7.0,betcity.nl,8.143,-0.1404
+id1000001772221506,Premier League,1,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,1.94,toto.nl,1.975,-0.0177
+id1000001772221506,Premier League,X,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,3.75,betcity.nl,3.447,0.0879
+id1000001772221506,Premier League,2,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,4.2,betcity.nl,4.914,-0.1453
+id1000001772221510,Premier League,1,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,1.2,betcity.nl,1.246,-0.0369
+id1000001772221510,Premier League,X,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,8.0,betcity.nl,8.239,-0.029
+id1000001772221510,Premier League,2,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,14.0,betcity.nl,13.131,0.0662
+id1000003672201780,Premiership,1,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,1.68,toto.nl,2.082,-0.1931
+id1000003672201780,Premiership,X,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,4.25,toto.nl,4.195,0.0131
+id1000003672201780,Premiership,2,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,4.0,toto.nl,3.556,0.1249
+id1000003672201782,Premiership,1,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,1.71,toto.nl,1.8,-0.05
+id1000003672201782,Premiership,X,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,3.9,toto.nl,4.107,-0.0504
+id1000003672201782,Premiership,2,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,4.25,toto.nl,4.976,-0.1459
+id1000003672201784,Premiership,1,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,1.64,toto.nl,1.948,-0.1581
+id1000003672201784,Premiership,X,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,4.0,toto.nl,3.928,0.0183
+id1000003672201784,Premiership,2,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,4.5,toto.nl,4.311,0.0438
+id1000003672201788,Premiership,1,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,2.6,toto.nl,2.308,0.1265
+id1000003672201788,Premiership,X,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,3.7,toto.nl,3.719,-0.0051
+id1000003672201788,Premiership,2,2026-12-08T2223Z,256.6,4 dagen of meer vooraf,di,2.36,toto.nl,3.358,-0.2972
+id1000000872478804,LaLiga,1,2026-12-08T2223Z,256.9,4 dagen of meer vooraf,di,2.2,toto.nl,2.367,-0.0706
+id1000000872478804,LaLiga,X,2026-12-08T2223Z,256.9,4 dagen of meer vooraf,di,3.4,betcity.nl,3.289,0.0337
+id1000000872478804,LaLiga,2,2026-12-08T2223Z,256.9,4 dagen of meer vooraf,di,3.5,betcity.nl,3.658,-0.0432
+id1000003772041320,Eredivisie,1,2026-12-08T2223Z,257.1,4 dagen of meer vooraf,di,4.75,bet365.nl,4.068,0.1676
+id1000003772041320,Eredivisie,X,2026-12-08T2223Z,257.1,4 dagen of meer vooraf,di,4.2,bet365.nl,3.81,0.1024
+id1000003772041320,Eredivisie,2,2026-12-08T2223Z,257.1,4 dagen of meer vooraf,di,1.6,bet365.nl,2.034,-0.2134
+id1000005272723406,Super Lig,1,2026-12-08T2223Z,257.6,4 dagen of meer vooraf,di,1.24,toto.nl,1.263,-0.0182
+id1000005272723406,Super Lig,X,2026-12-08T2223Z,257.6,4 dagen of meer vooraf,di,5.75,toto.nl,7.636,-0.247
+id1000005272723406,Super Lig,2,2026-12-08T2223Z,257.6,4 dagen of meer vooraf,di,10.0,toto.nl,12.942,-0.2273
+id1000002371945492,Serie A,1,2026-12-11T0749Z,177.7,4 dagen of meer vooraf,vr,2.9,betcity.nl,3.066,-0.0541
+id1000002371945492,Serie A,X,2026-12-11T0749Z,177.7,4 dagen of meer vooraf,vr,4.0,betcity.nl,4.135,-0.0326
+id1000002371945492,Serie A,2,2026-12-11T0749Z,177.7,4 dagen of meer vooraf,vr,2.33,toto.nl,2.315,0.0065
+id1000003772041336,Eredivisie,1,2026-12-11T0749Z,179.2,4 dagen of meer vooraf,vr,1.74,toto.nl,1.858,-0.0635
+id1000003772041336,Eredivisie,X,2026-12-11T0749Z,179.2,4 dagen of meer vooraf,vr,4.25,betcity.nl,3.974,0.0695
+id1000003772041336,Eredivisie,2,2026-12-11T0749Z,179.2,4 dagen of meer vooraf,vr,4.75,betcity.nl,4.759,-0.0019
+id1000003572513382,Bundesliga,1,2026-12-11T0749Z,179.7,4 dagen of meer vooraf,vr,1.25,betcity.nl,1.307,-0.0436
+id1000003572513382,Bundesliga,X,2026-12-11T0749Z,179.7,4 dagen of meer vooraf,vr,7.5,betcity.nl,7.229,0.0375
+id1000003572513382,Bundesliga,2,2026-12-11T0749Z,179.7,4 dagen of meer vooraf,vr,11.0,betcity.nl,10.327,0.0652
+id1000002371945496,Serie A,1,2026-12-11T0749Z,179.9,4 dagen of meer vooraf,vr,9.5,betcity.nl,10.851,-0.1245
+id1000002371945496,Serie A,X,2026-12-11T0749Z,179.9,4 dagen of meer vooraf,vr,6.0,betcity.nl,6.459,-0.0711
+id1000002371945496,Serie A,2,2026-12-11T0749Z,179.9,4 dagen of meer vooraf,vr,1.31,toto.nl,1.328,-0.0136
+id1000005272723404,Super Lig,1,2026-12-11T0749Z,194.7,4 dagen of meer vooraf,vr,1.51,toto.nl,1.374,0.099
+id1000005272723404,Super Lig,X,2026-12-11T0749Z,194.7,4 dagen of meer vooraf,vr,4.0,toto.nl,5.372,-0.2554
+id1000005272723404,Super Lig,2,2026-12-11T0749Z,194.7,4 dagen of meer vooraf,vr,5.75,toto.nl,11.645,-0.5062
+id1000001772221500,Premier League,1,2026-12-11T0749Z,196.7,4 dagen of meer vooraf,vr,1.84,toto.nl,2.068,-0.1103
+id1000001772221500,Premier League,X,2026-12-11T0749Z,196.7,4 dagen of meer vooraf,vr,4.25,betcity.nl,3.952,0.0754
+id1000001772221500,Premier League,2,2026-12-11T0749Z,196.7,4 dagen of meer vooraf,vr,4.0,betcity.nl,3.798,0.0532
+id1000000872478802,LaLiga,1,2026-12-11T0749Z,197.2,4 dagen of meer vooraf,vr,1.57,betcity.nl,1.526,0.0288
+id1000000872478802,LaLiga,X,2026-12-11T0749Z,197.2,4 dagen of meer vooraf,vr,4.55,toto.nl,5.132,-0.1134
+id1000000872478802,LaLiga,2,2026-12-11T0749Z,197.2,4 dagen of meer vooraf,vr,5.75,betcity.nl,6.671,-0.1381
+id1000005272723398,Super Lig,1,2026-12-11T0749Z,197.2,4 dagen of meer vooraf,vr,1.71,toto.nl,1.687,0.0136
+id1000005272723398,Super Lig,X,2026-12-11T0749Z,197.2,4 dagen of meer vooraf,vr,3.85,toto.nl,4.394,-0.1238
+id1000005272723398,Super Lig,2,2026-12-11T0749Z,197.2,4 dagen of meer vooraf,vr,4.25,toto.nl,5.562,-0.2359
+id1000002371945502,Serie A,1,2026-12-11T0749Z,198.2,4 dagen of meer vooraf,vr,1.84,betcity.nl,1.86,-0.0108
+id1000002371945502,Serie A,X,2026-12-11T0749Z,198.2,4 dagen of meer vooraf,vr,3.8,betcity.nl,3.81,-0.0026
+id1000002371945502,Serie A,2,2026-12-11T0749Z,198.2,4 dagen of meer vooraf,vr,4.5,bet365.nl,5.005,-0.1009
+id1000003572513386,Bundesliga,1,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,1.5,toto.nl,1.472,0.019
+id1000003572513386,Bundesliga,X,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,5.2,betcity.nl,5.922,-0.1219
+id1000003572513386,Bundesliga,2,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,6.1,betcity.nl,6.582,-0.0732
+id1000003572513390,Bundesliga,1,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,1.89,betcity.nl,1.574,0.2008
+id1000003572513390,Bundesliga,X,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,4.25,betcity.nl,4.971,-0.145
+id1000003572513390,Bundesliga,2,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,3.85,toto.nl,6.116,-0.3705
+id1000003572513392,Bundesliga,1,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,1.79,toto.nl,2.33,-0.2318
+id1000003572513392,Bundesliga,X,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,4.35,betcity.nl,3.797,0.1456
+id1000003572513392,Bundesliga,2,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,4.6,betcity.nl,3.253,0.4141
+id1000003572513398,Bundesliga,1,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,2.1,betcity.nl,1.727,0.216
+id1000003572513398,Bundesliga,X,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,3.9,bet365.nl,4.432,-0.12
+id1000003572513398,Bundesliga,2,2026-12-11T0749Z,198.7,4 dagen of meer vooraf,vr,3.5,betcity.nl,5.123,-0.3168
+id1000001772221498,Premier League,1,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,1.45,betcity.nl,1.46,-0.0068
+id1000001772221498,Premier League,X,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,5.0,betcity.nl,5.206,-0.0396
+id1000001772221498,Premier League,2,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,7.0,betcity.nl,8.143,-0.1404
+id1000001772221506,Premier League,1,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,1.94,toto.nl,1.975,-0.0177
+id1000001772221506,Premier League,X,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,3.75,betcity.nl,3.447,0.0879
+id1000001772221506,Premier League,2,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,4.2,betcity.nl,4.914,-0.1453
+id1000001772221510,Premier League,1,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,1.2,betcity.nl,1.246,-0.0369
+id1000001772221510,Premier League,X,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,8.0,betcity.nl,8.239,-0.029
+id1000001772221510,Premier League,2,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,14.0,betcity.nl,13.131,0.0662
+id1000003672201780,Premiership,1,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,1.68,toto.nl,2.082,-0.1931
+id1000003672201780,Premiership,X,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,4.25,toto.nl,4.195,0.0131
+id1000003672201780,Premiership,2,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,4.0,toto.nl,3.556,0.1249
+id1000003672201782,Premiership,1,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,1.71,toto.nl,1.8,-0.05
+id1000003672201782,Premiership,X,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,3.9,toto.nl,4.107,-0.0504
+id1000003672201782,Premiership,2,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,4.25,toto.nl,4.976,-0.1459
+id1000003672201784,Premiership,1,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,1.64,toto.nl,1.948,-0.1581
+id1000003672201784,Premiership,X,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,4.0,toto.nl,3.928,0.0183
+id1000003672201784,Premiership,2,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,4.5,toto.nl,4.311,0.0438
+id1000003672201788,Premiership,1,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,2.6,toto.nl,2.308,0.1265
+id1000003672201788,Premiership,X,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,3.7,toto.nl,3.719,-0.0051
+id1000003672201788,Premiership,2,2026-12-11T0749Z,199.2,4 dagen of meer vooraf,vr,2.36,toto.nl,3.358,-0.2972
+id1000000872478804,LaLiga,1,2026-12-11T0749Z,199.4,4 dagen of meer vooraf,vr,2.23,betcity.nl,2.367,-0.0579
+id1000000872478804,LaLiga,X,2026-12-11T0749Z,199.4,4 dagen of meer vooraf,vr,3.4,betcity.nl,3.289,0.0337
+id1000000872478804,LaLiga,2,2026-12-11T0749Z,199.4,4 dagen of meer vooraf,vr,3.45,betcity.nl,3.658,-0.0569
+id1000003772041320,Eredivisie,1,2026-12-11T0749Z,199.7,4 dagen of meer vooraf,vr,5.1,betcity.nl,4.068,0.2537
+id1000003772041320,Eredivisie,X,2026-12-11T0749Z,199.7,4 dagen of meer vooraf,vr,4.5,betcity.nl,3.81,0.1811
+id1000003772041320,Eredivisie,2,2026-12-11T0749Z,199.7,4 dagen of meer vooraf,vr,1.66,betcity.nl,2.034,-0.1839
+id1000005272723406,Super Lig,1,2026-12-11T0749Z,200.2,4 dagen of meer vooraf,vr,1.18,toto.nl,1.263,-0.0657
+id1000005272723406,Super Lig,X,2026-12-11T0749Z,200.2,4 dagen of meer vooraf,vr,6.75,toto.nl,7.636,-0.116
+id1000005272723406,Super Lig,2,2026-12-11T0749Z,200.2,4 dagen of meer vooraf,vr,12.0,toto.nl,12.942,-0.0728
+id1000002371945492,Serie A,1,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,2.9,bet365.nl,3.066,-0.0541
+id1000002371945492,Serie A,X,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,4.1,betcity.nl,4.135,-0.0085
+id1000002371945492,Serie A,2,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,2.28,betcity.nl,2.315,-0.0151
+id1000004472514060,2. Bundesliga,1,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,1.79,toto.nl,2.001,-0.1054
+id1000004472514060,2. Bundesliga,X,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,4.0,betcity.nl,3.967,0.0083
+id1000004472514060,2. Bundesliga,2,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,4.25,betcity.nl,4.029,0.0549
+id1000004472514066,2. Bundesliga,1,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,3.55,betcity.nl,4.27,-0.1686
+id1000004472514066,2. Bundesliga,X,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,3.8,betcity.nl,4.342,-0.1248
+id1000004472514066,2. Bundesliga,2,2026-12-15T1213Z,77.3,2 tot 4 dagen vooraf,di,1.97,toto.nl,1.867,0.0552
+id1000003772041336,Eredivisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,1.73,toto.nl,1.858,-0.0689
+id1000003772041336,Eredivisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.2,unibet.nl,3.974,0.0569
+id1000003772041336,Eredivisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.75,unibet.nl,4.759,-0.0019
+id1000013172044912,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,5.0,betcity.nl,4.472,0.1181
+id1000013172044912,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.6,betcity.nl,5.427,-0.1524
+id1000013172044912,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,1.68,toto.nl,1.689,-0.0053
+id1000013172044914,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,2.75,betcity.nl,2.63,0.0456
+id1000013172044914,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,3.85,betcity.nl,3.831,0.005
+id1000013172044914,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,2.48,toto.nl,2.787,-0.1102
+id1000013172044916,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,2.03,toto.nl,1.743,0.1647
+id1000013172044916,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.1,betcity.nl,4.584,-0.1056
+id1000013172044916,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,3.35,betcity.nl,4.804,-0.3027
+id1000013172044918,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,2.65,betcity.nl,2.353,0.1262
+id1000013172044918,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.0,betcity.nl,4.476,-0.1063
+id1000013172044918,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,2.45,betcity.nl,2.844,-0.1385
+id1000013172044920,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,2.1,betcity.nl,2.548,-0.1758
+id1000013172044920,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,3.75,betcity.nl,3.875,-0.0323
+id1000013172044920,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,3.45,betcity.nl,2.861,0.2059
+id1000013172044922,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,1.63,betcity.nl,1.522,0.071
+id1000013172044922,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.5,bet365.nl,4.824,-0.0672
+id1000013172044922,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,5.5,bet365.nl,7.377,-0.2544
+id1000013172044924,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,1.58,betcity.nl,1.623,-0.0265
+id1000013172044924,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.9,betcity.nl,5.028,-0.0255
+id1000013172044924,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,5.1,toto.nl,5.406,-0.0566
+id1000013172044928,Eerste Divisie,1,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,2.02,betcity.nl,2.363,-0.1452
+id1000013172044928,Eerste Divisie,X,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,4.1,betcity.nl,4.34,-0.0553
+id1000013172044928,Eerste Divisie,2,2026-12-15T1213Z,78.8,2 tot 4 dagen vooraf,di,3.5,toto.nl,2.886,0.2128
+id1000003572513382,Bundesliga,1,2026-12-15T1213Z,79.3,2 tot 4 dagen vooraf,di,1.38,betcity.nl,1.307,0.0559
+id1000003572513382,Bundesliga,X,2026-12-15T1213Z,79.3,2 tot 4 dagen vooraf,di,6.0,betcity.nl,7.229,-0.17
+id1000003572513382,Bundesliga,2,2026-12-15T1213Z,79.3,2 tot 4 dagen vooraf,di,7.5,betcity.nl,10.327,-0.2737
+id1000002472341486,League One,1,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,2.08,betcity.nl,2.281,-0.0881
+id1000002472341486,League One,X,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,3.25,toto.nl,3.37,-0.0356
+id1000002472341486,League One,2,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,3.6,betcity.nl,3.775,-0.0464
+id1000002371945496,Serie A,1,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,9.5,betcity.nl,10.851,-0.1245
+id1000002371945496,Serie A,X,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,6.0,toto.nl,6.459,-0.0711
+id1000002371945496,Serie A,2,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,1.33,betcity.nl,1.328,0.0015
+id1000003872366514,Pro League,1,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,2.37,toto.nl,2.759,-0.141
+id1000003872366514,Pro League,X,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,3.6,toto.nl,3.768,-0.0446
+id1000003872366514,Pro League,2,2026-12-15T1213Z,79.5,2 tot 4 dagen vooraf,di,2.88,betcity.nl,2.687,0.0718
+id1000001872340196,Championship,1,2026-12-15T1213Z,79.8,2 tot 4 dagen vooraf,di,1.94,betcity.nl,2.166,-0.1043
+id1000001872340196,Championship,X,2026-12-15T1213Z,79.8,2 tot 4 dagen vooraf,di,3.75,betcity.nl,3.414,0.0984
+id1000001872340196,Championship,2,2026-12-15T1213Z,79.8,2 tot 4 dagen vooraf,di,4.1,toto.nl,4.074,0.0064
+id1000005272723404,Super Lig,1,2026-12-15T1213Z,94.3,2 tot 4 dagen vooraf,di,1.34,betcity.nl,1.374,-0.0247
+id1000005272723404,Super Lig,X,2026-12-15T1213Z,94.3,2 tot 4 dagen vooraf,di,5.0,toto.nl,5.372,-0.0692
+id1000005272723404,Super Lig,2,2026-12-15T1213Z,94.3,2 tot 4 dagen vooraf,di,9.5,bet365.nl,11.645,-0.1842
+id1000004472514050,2. Bundesliga,1,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,1.93,toto.nl,2.111,-0.0857
+id1000004472514050,2. Bundesliga,X,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,3.8,betcity.nl,3.74,0.016
+id1000004472514050,2. Bundesliga,2,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,3.95,betcity.nl,3.863,0.0225
+id1000004472514052,2. Bundesliga,1,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,2.75,toto.nl,2.901,-0.0521
+id1000004472514052,2. Bundesliga,X,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,3.6,betcity.nl,3.793,-0.0509
+id1000004472514052,2. Bundesliga,2,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,2.45,betcity.nl,2.553,-0.0403
+id1000004472514064,2. Bundesliga,1,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,2.5,toto.nl,2.816,-0.1122
+id1000004472514064,2. Bundesliga,X,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,3.65,betcity.nl,3.932,-0.0717
+id1000004472514064,2. Bundesliga,2,2026-12-15T1213Z,95.8,2 tot 4 dagen vooraf,di,2.6,betcity.nl,2.56,0.0156
+id1000001772221500,Premier League,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,1.96,toto.nl,2.068,-0.0522
+id1000001772221500,Premier League,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,4.0,betcity.nl,3.952,0.0121
+id1000001772221500,Premier League,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,4.0,betcity.nl,3.798,0.0532
+id1000001872340176,Championship,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.85,betcity.nl,2.76,0.0326
+id1000001872340176,Championship,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,3.55,toto.nl,3.512,0.0108
+id1000001872340176,Championship,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.48,betcity.nl,2.833,-0.1246
+id1000001872340178,Championship,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.44,toto.nl,2.958,-0.1751
+id1000001872340178,Championship,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,3.8,betcity.nl,4.133,-0.0806
+id1000001872340178,Championship,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.88,betcity.nl,2.381,0.2096
+id1000001872340186,Championship,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,1.83,toto.nl,2.073,-0.1172
+id1000001872340186,Championship,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,3.75,betcity.nl,3.664,0.0235
+id1000001872340186,Championship,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,4.6,betcity.nl,4.087,0.1255
+id1000001872340192,Championship,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,1.6,betcity.nl,1.555,0.0289
+id1000001872340192,Championship,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,4.35,toto.nl,4.887,-0.1099
+id1000001872340192,Championship,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,5.8,betcity.nl,6.564,-0.1164
+id1000001872340194,Championship,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.5,betcity.nl,2.595,-0.0366
+id1000001872340194,Championship,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,3.6,betcity.nl,3.635,-0.0096
+id1000001872340194,Championship,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.8,toto.nl,2.945,-0.0492
+id1000002472341494,League One,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.9,toto.nl,3.319,-0.1262
+id1000002472341494,League One,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,3.7,betcity.nl,3.962,-0.0661
+id1000002472341494,League One,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,2.32,betcity.nl,2.24,0.0357
+id1000002472341480,League One,1,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,4.3,betcity.nl,4.213,0.0207
+id1000002472341480,League One,X,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,4.0,toto.nl,4.474,-0.1059
+id1000002472341480,League One,2,2026-12-15T1213Z,96.3,4 dagen of meer vooraf,di,1.71,betcity.nl,1.855,-0.0782
+id1000000872478802,LaLiga,1,2026-12-15T1213Z,96.8,4 dagen of meer vooraf,di,1.53,betcity.nl,1.526,0.0026
+id1000000872478802,LaLiga,X,2026-12-15T1213Z,96.8,4 dagen of meer vooraf,di,4.7,betcity.nl,5.132,-0.0842
+id1000000872478802,LaLiga,2,2026-12-15T1213Z,96.8,4 dagen of meer vooraf,di,6.1,betcity.nl,6.671,-0.0856
+id1000005272723398,Super Lig,1,2026-12-15T1213Z,96.8,4 dagen of meer vooraf,di,1.58,betcity.nl,1.687,-0.0634
+id1000005272723398,Super Lig,X,2026-12-15T1213Z,96.8,4 dagen of meer vooraf,di,4.1,betcity.nl,4.394,-0.0669
+id1000005272723398,Super Lig,2,2026-12-15T1213Z,96.8,4 dagen of meer vooraf,di,5.75,bet365.nl,5.562,0.0338
+id1000002371945502,Serie A,1,2026-12-15T1213Z,97.8,4 dagen of meer vooraf,di,1.84,toto.nl,1.86,-0.0108
+id1000002371945502,Serie A,X,2026-12-15T1213Z,97.8,4 dagen of meer vooraf,di,3.8,betcity.nl,3.81,-0.0026
+id1000002371945502,Serie A,2,2026-12-15T1213Z,97.8,4 dagen of meer vooraf,di,4.4,betcity.nl,5.005,-0.1209
+id1000003572513386,Bundesliga,1,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,1.53,betcity.nl,1.472,0.0394
+id1000003572513386,Bundesliga,X,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,5.3,toto.nl,5.922,-0.105
+id1000003572513386,Bundesliga,2,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,5.6,betcity.nl,6.582,-0.1492
+id1000003572513390,Bundesliga,1,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,1.7,betcity.nl,1.574,0.0801
+id1000003572513390,Bundesliga,X,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,4.5,toto.nl,4.971,-0.0947
+id1000003572513390,Bundesliga,2,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,4.5,toto.nl,6.116,-0.2642
+id1000003572513392,Bundesliga,1,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,1.95,toto.nl,2.33,-0.1631
+id1000003572513392,Bundesliga,X,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,3.9,betcity.nl,3.797,0.0271
+id1000003572513392,Bundesliga,2,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,3.8,betcity.nl,3.253,0.1682
+id1000003572513398,Bundesliga,1,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,1.89,betcity.nl,1.727,0.0944
+id1000003572513398,Bundesliga,X,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,4.1,betcity.nl,4.432,-0.0749
+id1000003572513398,Bundesliga,2,2026-12-15T1213Z,98.3,4 dagen of meer vooraf,di,4.0,betcity.nl,5.123,-0.2192
+id1000001772221498,Premier League,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.41,betcity.nl,1.46,-0.0342
+id1000001772221498,Premier League,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,5.25,betcity.nl,5.206,0.0085
+id1000001772221498,Premier League,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,8.0,betcity.nl,8.143,-0.0176
+id1000001772221506,Premier League,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.83,betcity.nl,1.975,-0.0734
+id1000001772221506,Premier League,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.85,betcity.nl,3.447,0.1169
+id1000001772221506,Premier League,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.6,betcity.nl,4.914,-0.0639
+id1000001772221510,Premier League,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.26,betcity.nl,1.246,0.0112
+id1000001772221510,Premier League,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,7.0,betcity.nl,8.239,-0.1504
+id1000001772221510,Premier League,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,11.5,betcity.nl,13.131,-0.1242
+id1000001872340180,Championship,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.43,betcity.nl,2.854,-0.1486
+id1000001872340180,Championship,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.55,betcity.nl,3.565,-0.0042
+id1000001872340180,Championship,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.95,betcity.nl,2.71,0.0886
+id1000001872340182,Championship,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.38,betcity.nl,2.453,-0.0298
+id1000001872340182,Championship,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.35,toto.nl,3.381,-0.0092
+id1000001872340182,Championship,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.15,betcity.nl,3.371,-0.0656
+id1000001872340184,Championship,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.44,toto.nl,1.537,-0.0631
+id1000001872340184,Championship,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.9,betcity.nl,4.741,0.0335
+id1000001872340184,Championship,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,7.5,betcity.nl,7.215,0.0395
+id1000001872340188,Championship,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.25,bet365.nl,3.506,-0.073
+id1000001872340188,Championship,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.65,betcity.nl,3.763,-0.03
+id1000001872340188,Championship,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.33,betcity.nl,2.227,0.0463
+id1000001872340190,Championship,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.59,toto.nl,1.548,0.0271
+id1000001872340190,Championship,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.6,betcity.nl,5.062,-0.0913
+id1000001872340190,Championship,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,5.75,betcity.nl,6.398,-0.1013
+id1000001872340198,Championship,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.6,betcity.nl,2.474,0.0509
+id1000001872340198,Championship,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.35,betcity.nl,3.453,-0.0298
+id1000001872340198,Championship,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.9,toto.nl,3.267,-0.1123
+id1000002472341482,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.95,toto.nl,2.096,-0.0697
+id1000002472341482,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.7,toto.nl,4.026,-0.081
+id1000002472341482,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.7,betcity.nl,3.642,0.0159
+id1000002472341484,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,5.25,bet365.nl,4.562,0.1508
+id1000002472341484,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.9,toto.nl,4.126,-0.0548
+id1000002472341484,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.66,betcity.nl,1.857,-0.1061
+id1000002472341490,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.08,toto.nl,2.375,-0.1242
+id1000002472341490,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.65,betcity.nl,3.899,-0.0639
+id1000002472341490,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.3,betcity.nl,3.101,0.0642
+id1000002472341492,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.43,betcity.nl,2.558,-0.05
+id1000002472341492,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.7,toto.nl,3.895,-0.0501
+id1000002472341492,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.63,betcity.nl,2.838,-0.0733
+id1000003672201780,Premiership,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.84,toto.nl,2.082,-0.1162
+id1000003672201780,Premiership,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.1,bet365.nl,4.195,-0.0226
+id1000003672201780,Premiership,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.9,betcity.nl,3.556,0.0967
+id1000003672201782,Premiership,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.71,toto.nl,1.8,-0.05
+id1000003672201782,Premiership,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.9,betcity.nl,4.107,-0.0504
+id1000003672201782,Premiership,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.6,betcity.nl,4.976,-0.0756
+id1000003672201784,Premiership,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.74,toto.nl,1.948,-0.1068
+id1000003672201784,Premiership,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.85,toto.nl,3.928,-0.0199
+id1000003672201784,Premiership,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.2,betcity.nl,4.311,-0.0257
+id1000003672201788,Premiership,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.33,betcity.nl,2.308,0.0095
+id1000003672201788,Premiership,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.6,bet365.nl,3.719,-0.032
+id1000003672201788,Premiership,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.9,toto.nl,3.358,-0.1364
+id1000003872366506,Pro League,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.95,betcity.nl,1.853,0.0523
+id1000003872366506,Pro League,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.8,toto.nl,4.009,-0.0521
+id1000003872366506,Pro League,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.55,toto.nl,4.743,-0.2515
+id1000002472341478,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.1,betcity.nl,4.305,-0.0476
+id1000002472341478,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.75,betcity.nl,3.776,-0.0069
+id1000002472341478,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.81,toto.nl,1.989,-0.09
+id1000002472341488,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.25,betcity.nl,2.702,-0.1673
+id1000002472341488,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.45,toto.nl,3.623,-0.0478
+id1000002472341488,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.35,toto.nl,2.826,0.1854
+id1000002472341496,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.51,toto.nl,1.747,-0.1357
+id1000002472341496,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.5,toto.nl,4.325,0.0405
+id1000002472341496,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,5.8,betcity.nl,5.095,0.1384
+id1000002472341498,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.25,toto.nl,2.301,-0.0222
+id1000002472341498,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.7,betcity.nl,3.751,-0.0136
+id1000002472341498,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,2.95,betcity.nl,3.347,-0.1186
+id1000002472341500,League One,1,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,1.79,betcity.nl,2.065,-0.1332
+id1000002472341500,League One,X,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,3.85,toto.nl,4.12,-0.0655
+id1000002472341500,League One,2,2026-12-15T1213Z,98.8,4 dagen of meer vooraf,di,4.1,betcity.nl,3.663,0.1193
+id1000000872478804,LaLiga,1,2026-12-15T1213Z,99.0,4 dagen of meer vooraf,di,2.25,betcity.nl,2.367,-0.0494
+id1000000872478804,LaLiga,X,2026-12-15T1213Z,99.0,4 dagen of meer vooraf,di,3.4,bet365.nl,3.289,0.0337
+id1000000872478804,LaLiga,2,2026-12-15T1213Z,99.0,4 dagen of meer vooraf,di,3.45,betcity.nl,3.658,-0.0569
+id1000003772041320,Eredivisie,1,2026-12-15T1213Z,99.3,4 dagen of meer vooraf,di,4.6,unibet.nl,4.068,0.1308
+id1000003772041320,Eredivisie,X,2026-12-15T1213Z,99.3,4 dagen of meer vooraf,di,4.2,unibet.nl,3.81,0.1024
+id1000003772041320,Eredivisie,2,2026-12-15T1213Z,99.3,4 dagen of meer vooraf,di,1.86,toto.nl,2.034,-0.0855
+id1000013172044926,Eerste Divisie,1,2026-12-15T1213Z,99.3,4 dagen of meer vooraf,di,1.66,toto.nl,1.735,-0.0432
+id1000013172044926,Eerste Divisie,X,2026-12-15T1213Z,99.3,4 dagen of meer vooraf,di,4.8,betcity.nl,4.786,0.0029
+id1000013172044926,Eerste Divisie,2,2026-12-15T1213Z,99.3,4 dagen of meer vooraf,di,4.75,betcity.nl,4.66,0.0193
+id1000005272723406,Super Lig,1,2026-12-15T1213Z,99.8,4 dagen of meer vooraf,di,1.2,toto.nl,1.263,-0.0499
+id1000005272723406,Super Lig,X,2026-12-15T1213Z,99.8,4 dagen of meer vooraf,di,6.75,toto.nl,7.636,-0.116
+id1000005272723406,Super Lig,2,2026-12-15T1213Z,99.8,4 dagen of meer vooraf,di,12.0,betcity.nl,12.942,-0.0728
+id1000005272723404,Super Lig,1,2026-12-18T2002Z,14.5,6 tot 24 uur vooraf,vr,1.34,betcity.nl,1.374,-0.0247
+id1000005272723404,Super Lig,X,2026-12-18T2002Z,14.5,6 tot 24 uur vooraf,vr,5.0,toto.nl,5.372,-0.0692
+id1000005272723404,Super Lig,2,2026-12-18T2002Z,14.5,6 tot 24 uur vooraf,vr,10.0,bet365.nl,11.645,-0.1413
+id1000004472514050,2. Bundesliga,1,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,1.84,betcity.nl,2.111,-0.1284
+id1000004472514050,2. Bundesliga,X,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,3.85,betcity.nl,3.74,0.0294
+id1000004472514050,2. Bundesliga,2,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,3.9,bet365.nl,3.863,0.0096
+id1000004472514052,2. Bundesliga,1,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,2.75,betcity.nl,2.901,-0.0521
+id1000004472514052,2. Bundesliga,X,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,3.65,betcity.nl,3.793,-0.0377
+id1000004472514052,2. Bundesliga,2,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,2.37,bet365.nl,2.553,-0.0717
+id1000004472514064,2. Bundesliga,1,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,2.6,toto.nl,2.816,-0.0767
+id1000004472514064,2. Bundesliga,X,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,3.7,bet365.nl,3.932,-0.059
+id1000004472514064,2. Bundesliga,2,2026-12-18T2002Z,16.0,6 tot 24 uur vooraf,vr,2.48,betcity.nl,2.56,-0.0312
+id1000001772221500,Premier League,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,1.97,toto.nl,2.068,-0.0474
+id1000001772221500,Premier League,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,4.1,betcity.nl,3.952,0.0374
+id1000001772221500,Premier League,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,3.8,betcity.nl,3.798,0.0005
+id1000001872340176,Championship,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,2.8,betcity.nl,2.76,0.0145
+id1000001872340176,Championship,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,3.65,betcity.nl,3.512,0.0393
+id1000001872340176,Championship,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,2.53,toto.nl,2.833,-0.107
+id1000001872340178,Championship,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,2.7,toto.nl,2.958,-0.0872
+id1000001872340178,Championship,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,3.8,betcity.nl,4.133,-0.0806
+id1000001872340178,Championship,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,2.55,betcity.nl,2.381,0.071
+id1000001872340186,Championship,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,1.86,toto.nl,2.073,-0.1027
+id1000001872340186,Championship,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,3.85,betcity.nl,3.664,0.0508
+id1000001872340186,Championship,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,4.6,betcity.nl,4.087,0.1255
+id1000001872340192,Championship,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,1.6,betcity.nl,1.555,0.0289
+id1000001872340192,Championship,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,4.33,bet365.nl,4.887,-0.114
+id1000001872340192,Championship,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,5.8,betcity.nl,6.564,-0.1164
+id1000001872340194,Championship,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,2.5,betcity.nl,2.595,-0.0366
+id1000001872340194,Championship,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,3.6,betcity.nl,3.635,-0.0096
+id1000001872340194,Championship,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,2.85,toto.nl,2.945,-0.0323
+id1000002472341480,League One,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,4.6,betcity.nl,4.213,0.0919
+id1000002472341480,League One,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,4.1,betcity.nl,4.474,-0.0836
+id1000002472341480,League One,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,1.67,toto.nl,1.855,-0.0997
+id1000002472341494,League One,1,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,3.0,bet365.nl,3.319,-0.0961
+id1000002472341494,League One,X,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,3.65,betcity.nl,3.962,-0.0787
+id1000002472341494,League One,2,2026-12-18T2002Z,16.5,6 tot 24 uur vooraf,vr,2.25,betcity.nl,2.24,0.0045
+id1000000872478802,LaLiga,1,2026-12-18T2002Z,17.0,6 tot 24 uur vooraf,vr,1.54,betcity.nl,1.526,0.0092
+id1000000872478802,LaLiga,X,2026-12-18T2002Z,17.0,6 tot 24 uur vooraf,vr,4.75,unibet.nl,5.132,-0.0744
+id1000000872478802,LaLiga,2,2026-12-18T2002Z,17.0,6 tot 24 uur vooraf,vr,6.0,unibet.nl,6.671,-0.1006
+id1000005272723398,Super Lig,1,2026-12-18T2002Z,17.0,6 tot 24 uur vooraf,vr,1.57,toto.nl,1.687,-0.0694
+id1000005272723398,Super Lig,X,2026-12-18T2002Z,17.0,6 tot 24 uur vooraf,vr,4.2,betcity.nl,4.394,-0.0442
+id1000005272723398,Super Lig,2,2026-12-18T2002Z,17.0,6 tot 24 uur vooraf,vr,5.75,bet365.nl,5.562,0.0338
+id1000002371945502,Serie A,1,2026-12-18T2002Z,18.0,6 tot 24 uur vooraf,vr,1.87,toto.nl,1.86,0.0054
+id1000002371945502,Serie A,X,2026-12-18T2002Z,18.0,6 tot 24 uur vooraf,vr,3.85,betcity.nl,3.81,0.0105
+id1000002371945502,Serie A,2,2026-12-18T2002Z,18.0,6 tot 24 uur vooraf,vr,4.4,betcity.nl,5.005,-0.1209
+id1000003572513386,Bundesliga,1,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,1.48,betcity.nl,1.472,0.0054
+id1000003572513386,Bundesliga,X,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,5.75,bet365.nl,5.922,-0.029
+id1000003572513386,Bundesliga,2,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,6.0,betcity.nl,6.582,-0.0884
+id1000003572513390,Bundesliga,1,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,1.65,betcity.nl,1.574,0.0483
+id1000003572513390,Bundesliga,X,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,4.6,betcity.nl,4.971,-0.0746
+id1000003572513390,Bundesliga,2,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,5.0,bet365.nl,6.116,-0.1825
+id1000003572513392,Bundesliga,1,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,2.07,toto.nl,2.33,-0.1116
+id1000003572513392,Bundesliga,X,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,3.9,betcity.nl,3.797,0.0271
+id1000003572513392,Bundesliga,2,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,3.65,betcity.nl,3.253,0.122
+id1000003572513398,Bundesliga,1,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,1.78,betcity.nl,1.727,0.0307
+id1000003572513398,Bundesliga,X,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,4.3,betcity.nl,4.432,-0.0298
+id1000003572513398,Bundesliga,2,2026-12-18T2002Z,18.5,6 tot 24 uur vooraf,vr,4.4,betcity.nl,5.123,-0.1411
+id1000001772221498,Premier League,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.4,betcity.nl,1.46,-0.0411
+id1000001772221498,Premier League,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,5.2,betcity.nl,5.206,-0.0012
+id1000001772221498,Premier League,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,8.5,betcity.nl,8.143,0.0438
+id1000001772221506,Premier League,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.82,toto.nl,1.975,-0.0785
+id1000001772221506,Premier League,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.9,betcity.nl,3.447,0.1314
+id1000001772221506,Premier League,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.8,betcity.nl,4.914,-0.0232
+id1000001772221510,Premier League,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.25,toto.nl,1.246,0.0032
+id1000001772221510,Premier League,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,7.0,betcity.nl,8.239,-0.1504
+id1000001772221510,Premier League,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,12.0,betcity.nl,13.131,-0.0861
+id1000001872340180,Championship,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.63,betcity.nl,2.854,-0.0785
+id1000001872340180,Championship,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.45,betcity.nl,3.565,-0.0323
+id1000001872340180,Championship,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.8,betcity.nl,2.71,0.0332
+id1000001872340182,Championship,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.42,toto.nl,2.453,-0.0135
+id1000001872340182,Championship,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.45,betcity.nl,3.381,0.0204
+id1000001872340182,Championship,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.15,betcity.nl,3.371,-0.0656
+id1000001872340184,Championship,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.44,toto.nl,1.537,-0.0631
+id1000001872340184,Championship,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.8,betcity.nl,4.741,0.0124
+id1000001872340184,Championship,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,7.5,betcity.nl,7.215,0.0395
+id1000001872340188,Championship,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.1,toto.nl,3.506,-0.1158
+id1000001872340188,Championship,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.7,betcity.nl,3.763,-0.0167
+id1000001872340188,Championship,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.33,betcity.nl,2.227,0.0463
+id1000001872340190,Championship,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.63,toto.nl,1.548,0.053
+id1000001872340190,Championship,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.4,betcity.nl,5.062,-0.1308
+id1000001872340190,Championship,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,5.6,betcity.nl,6.398,-0.1247
+id1000001872340198,Championship,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.38,betcity.nl,2.474,-0.038
+id1000001872340198,Championship,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.35,betcity.nl,3.453,-0.0298
+id1000001872340198,Championship,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.2,toto.nl,3.267,-0.0205
+id1000002472341478,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.1,betcity.nl,4.305,-0.0476
+id1000002472341478,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.75,betcity.nl,3.776,-0.0069
+id1000002472341478,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.91,toto.nl,1.989,-0.0397
+id1000002472341482,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.98,toto.nl,2.096,-0.0553
+id1000002472341482,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.65,betcity.nl,4.026,-0.0934
+id1000002472341482,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.7,betcity.nl,3.642,0.0159
+id1000002472341484,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,5.0,toto.nl,4.562,0.096
+id1000002472341484,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.8,toto.nl,4.126,-0.079
+id1000002472341484,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.67,betcity.nl,1.857,-0.1007
+id1000002472341488,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.45,betcity.nl,2.702,-0.0933
+id1000002472341488,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.35,toto.nl,3.623,-0.0754
+id1000002472341488,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.8,betcity.nl,2.826,-0.0092
+id1000002472341490,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.12,toto.nl,2.375,-0.1074
+id1000002472341490,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.6,betcity.nl,3.899,-0.0767
+id1000002472341490,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.2,bet365.nl,3.101,0.0319
+id1000002472341492,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.5,bet365.nl,2.558,-0.0227
+id1000002472341492,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.65,betcity.nl,3.895,-0.0629
+id1000002472341492,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.63,betcity.nl,2.838,-0.0733
+id1000002472341496,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.63,toto.nl,1.747,-0.067
+id1000002472341496,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.1,betcity.nl,4.325,-0.052
+id1000002472341496,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,5.0,betcity.nl,5.095,-0.0186
+id1000002472341498,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.23,betcity.nl,2.301,-0.0309
+id1000002472341498,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.65,betcity.nl,3.751,-0.0269
+id1000002472341498,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.1,toto.nl,3.347,-0.0738
+id1000002472341500,League One,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.81,toto.nl,2.065,-0.1235
+id1000002472341500,League One,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.9,bet365.nl,4.12,-0.0534
+id1000002472341500,League One,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.1,betcity.nl,3.663,0.1193
+id1000003672201780,Premiership,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.95,toto.nl,2.082,-0.0634
+id1000003672201780,Premiership,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.1,bet365.nl,4.195,-0.0226
+id1000003672201780,Premiership,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.4,betcity.nl,3.556,-0.0439
+id1000003672201782,Premiership,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.73,toto.nl,1.8,-0.0389
+id1000003672201782,Premiership,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.95,betcity.nl,4.107,-0.0382
+id1000003672201782,Premiership,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.5,betcity.nl,4.976,-0.0957
+id1000003672201784,Premiership,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.81,toto.nl,1.948,-0.0708
+id1000003672201784,Premiership,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.8,bet365.nl,3.928,-0.0326
+id1000003672201784,Premiership,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,4.2,betcity.nl,4.311,-0.0257
+id1000003672201788,Premiership,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,2.28,betcity.nl,2.308,-0.0121
+id1000003672201788,Premiership,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.6,bet365.nl,3.719,-0.032
+id1000003672201788,Premiership,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.0,toto.nl,3.358,-0.1066
+id1000003872366506,Pro League,1,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,1.96,toto.nl,1.853,0.0577
+id1000003872366506,Pro League,X,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.65,toto.nl,4.009,-0.0895
+id1000003872366506,Pro League,2,2026-12-18T2002Z,19.0,6 tot 24 uur vooraf,vr,3.6,toto.nl,4.743,-0.241
+id1000000872478804,LaLiga,1,2026-12-18T2002Z,19.2,6 tot 24 uur vooraf,vr,2.22,toto.nl,2.367,-0.0621
+id1000000872478804,LaLiga,X,2026-12-18T2002Z,19.2,6 tot 24 uur vooraf,vr,3.4,betcity.nl,3.289,0.0337
+id1000000872478804,LaLiga,2,2026-12-18T2002Z,19.2,6 tot 24 uur vooraf,vr,3.6,betcity.nl,3.658,-0.0159
+id1000003772041320,Eredivisie,1,2026-12-18T2002Z,19.5,6 tot 24 uur vooraf,vr,4.35,unibet.nl,4.068,0.0693
+id1000003772041320,Eredivisie,X,2026-12-18T2002Z,19.5,6 tot 24 uur vooraf,vr,4.1,unibet.nl,3.81,0.0761
+id1000003772041320,Eredivisie,2,2026-12-18T2002Z,19.5,6 tot 24 uur vooraf,vr,1.86,toto.nl,2.034,-0.0855
+id1000013172044926,Eerste Divisie,1,2026-12-18T2002Z,19.5,6 tot 24 uur vooraf,vr,1.69,toto.nl,1.735,-0.0259
+id1000013172044926,Eerste Divisie,X,2026-12-18T2002Z,19.5,6 tot 24 uur vooraf,vr,4.7,betcity.nl,4.786,-0.018
+id1000013172044926,Eerste Divisie,2,2026-12-18T2002Z,19.5,6 tot 24 uur vooraf,vr,4.6,betcity.nl,4.66,-0.0129
+id1000005272723406,Super Lig,1,2026-12-18T2002Z,20.0,6 tot 24 uur vooraf,vr,1.19,toto.nl,1.263,-0.0578
+id1000005272723406,Super Lig,X,2026-12-18T2002Z,20.0,6 tot 24 uur vooraf,vr,7.0,betcity.nl,7.636,-0.0833
+id1000005272723406,Super Lig,2,2026-12-18T2002Z,20.0,6 tot 24 uur vooraf,vr,15.0,betcity.nl,12.942,0.159
