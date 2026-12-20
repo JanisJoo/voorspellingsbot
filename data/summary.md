@@ -1,9 +1,9 @@
-# Odds-momentopname 2026-12-19T1916Z
+# Odds-momentopname 2026-12-20T1935Z
 
-- Wedstrijden: 142, markten met eerlijke kans: 0
+- Wedstrijden: 123, markten met eerlijke kans: 0
 - Kandidaten A (odd < 3.00, EV na correctie): 0, B: 0, F: 0, I: 0, L (schaduw, longshots): 0, controle nodig (odd >15% boven eerlijk): 0
 - Surebets tussen Nederlandse sites: 0
-- Voorspellingen (bot tegen markt): 116
+- Voorspellingen (bot tegen markt): 97
 - Sites: pinnacle+30
 
 Fouten bij ophalen:
