@@ -6,11 +6,11 @@ competitie,soort,waarde,punten,gem_clv,aandeel_positief
 2. Bundesliga,weekdag,di,54,-0.0485,0.296
 2. Bundesliga,weekdag,vr,48,-0.047,0.25
 Alle competities,moment,1 tot 2 dagen vooraf,300,-0.0325,0.323
-Alle competities,moment,2 tot 4 dagen vooraf,480,-0.0356,0.335
-Alle competities,moment,4 dagen of meer vooraf,819,-0.0422,0.338
+Alle competities,moment,2 tot 4 dagen vooraf,486,-0.0355,0.333
+Alle competities,moment,4 dagen of meer vooraf,828,-0.0425,0.336
 Alle competities,moment,6 tot 24 uur vooraf,288,-0.0304,0.333
-Alle competities,weekdag,di,993,-0.0396,0.337
-Alle competities,weekdag,vr,894,-0.0345,0.331
+Alle competities,weekdag,di,999,-0.0398,0.336
+Alle competities,weekdag,vr,903,-0.0345,0.329
 Bundesliga,moment,1 tot 2 dagen vooraf,24,-0.007,0.458
 Bundesliga,moment,2 tot 4 dagen vooraf,30,-0.0008,0.533
 Bundesliga,moment,4 dagen of meer vooraf,87,-0.0344,0.414
@@ -41,17 +41,17 @@ LaLiga,moment,6 tot 24 uur vooraf,15,0.0029,0.4
 LaLiga,weekdag,di,90,-0.0493,0.311
 LaLiga,weekdag,vr,90,-0.0302,0.367
 League One,moment,1 tot 2 dagen vooraf,36,-0.0605,0.167
-League One,moment,2 tot 4 dagen vooraf,36,-0.0607,0.139
+League One,moment,2 tot 4 dagen vooraf,39,-0.0603,0.128
 League One,moment,4 dagen of meer vooraf,42,-0.0379,0.31
 League One,moment,6 tot 24 uur vooraf,42,-0.0405,0.238
 League One,weekdag,di,81,-0.0487,0.235
-League One,weekdag,vr,75,-0.0494,0.2
+League One,weekdag,vr,78,-0.0496,0.192
 Liga Portugal,moment,1 tot 2 dagen vooraf,18,-0.0286,0.389
-Liga Portugal,moment,2 tot 4 dagen vooraf,36,-0.0702,0.278
-Liga Portugal,moment,4 dagen of meer vooraf,36,-0.0684,0.361
+Liga Portugal,moment,2 tot 4 dagen vooraf,39,-0.0651,0.282
+Liga Portugal,moment,4 dagen of meer vooraf,45,-0.0689,0.311
 Liga Portugal,moment,6 tot 24 uur vooraf,6,-0.0513,0.333
-Liga Portugal,weekdag,di,48,-0.0618,0.333
-Liga Portugal,weekdag,vr,48,-0.0594,0.333
+Liga Portugal,weekdag,di,54,-0.0637,0.315
+Liga Portugal,weekdag,vr,54,-0.0559,0.315
 Ligue 1,moment,1 tot 2 dagen vooraf,15,0.0214,0.333
 Ligue 1,moment,2 tot 4 dagen vooraf,27,0.0014,0.444
 Ligue 1,moment,4 dagen of meer vooraf,9,-0.0155,0.444
