@@ -6,11 +6,11 @@ favoriet-longshot-correctie. Oordeel: na 100 metingen stop als de gecorrigeerde 
 onder nul blijft; na 200 bewezen als hij met marge boven nul ligt; na 400 zonder besluit: stop.
 L is schaduw (speelt nooit mee).
 
-Bijgewerkt: 2026-12-25 20:57 UTC. Open: 92, afgerekend: 28.
+Bijgewerkt: 2026-12-26 19:51 UTC. Open: 80, afgerekend: 40.
 
 | Strategie | Metingen | Gem. CLV | Gecorr. CLV | Marge (95%) | Oordeel |
 |---|---|---|---|---|---|
-| A | 12 | +2.0% | +5.7% |  | meten (12/100) |
-| L | 14 | +1.8% | -10.6% |  | schaduw · meten (14/100) |
-| F | 2 | +3.1% | +7.6% |  | meten (2/100) |
-| I | 0 |  |  |  | meten (0/100) |
+| A | 16 | +2.1% | +5.3% |  | meten (16/100) |
+| L | 19 | +1.6% | -9.3% |  | schaduw · meten (19/100) |
+| F | 4 | -1.4% | +1.9% |  | meten (4/100) |
+| I | 1 | +10.7% | +10.7% |  | meten (1/100) |
