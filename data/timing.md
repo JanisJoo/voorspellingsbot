@@ -13,9 +13,9 @@ Alleen momenten met minstens 30 punten tellen mee.
 | Eredivisie | 4 dagen of meer vooraf | -1.5% | vr | -0.2% |
 | LaLiga | 2 tot 4 dagen vooraf | -3.3% | vr | -3.0% |
 | League One | 4 dagen of meer vooraf | -3.8% | di | -5.1% |
-| Liga Portugal | 2 tot 4 dagen vooraf | -6.5% | vr | -5.6% |
+| Liga Portugal | 2 tot 4 dagen vooraf | -6.1% | vr | -5.4% |
 | Ligue 1 | te weinig data |  | te weinig data |  |
-| Premier League | 1 tot 2 dagen vooraf | -0.8% | vr | -2.3% |
+| Premier League | 1 tot 2 dagen vooraf | -0.5% | vr | -2.2% |
 | Premiership | 4 dagen of meer vooraf | -7.6% | vr | -7.4% |
 | Pro League | 6 tot 24 uur vooraf | -5.2% | di | -5.7% |
 | Serie A | 2 tot 4 dagen vooraf | -1.1% | vr | -1.6% |
