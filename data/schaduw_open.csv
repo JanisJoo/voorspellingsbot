@@ -48,7 +48,6 @@ gezien,fixtureId,start_utc,competitie,thuis,uit,strategie,markt,keuze,odds,site,
 2026-12-22T2102Z,id1000003472036386,2027-01-17T19:45:00.000Z,Ligue 1,Olympique Lyon,FC Lorient,L,1X2,2,5.0,bet365.nl,0.2193,0.0736
 2026-12-22T2102Z,id1000003472036386,2027-01-17T19:45:00.000Z,Ligue 1,Olympique Lyon,FC Lorient,I,DC,X2,2.2,bet365.nl,0.4787,0.0531
 2026-12-22T2102Z,id1000000774166118,2027-01-20T20:00:00.000Z,UEFA Champions League,Sporting CP,FC Barcelona,L,1X2,1,5.4,betcity.nl,0.191,-0.0034
-2026-12-25T2051Z,id1000001772221544,2026-12-30T19:30:00.000Z,Premier League,Fulham FC,Arsenal FC,A,1X2,2,1.64,betcity.nl,0.6034,0.0356
 2026-12-25T2051Z,id1000002371945522,2027-01-02T17:00:00.000Z,Serie A,AS Roma,Frosinone Calcio,L,1X2,2,6.5,betcity.nl,0.1675,0.0463
 2026-12-25T2051Z,id1000003472036378,2027-01-02T20:00:00.000Z,Ligue 1,Toulouse FC,Angers SCO,A,1X2,1,1.55,betcity.nl,0.6327,0.0243
 2026-12-25T2051Z,id1000000872478820,2027-01-03T15:15:00.000Z,LaLiga,Real Madrid,Getafe CF,L,1X2,2,26.0,betcity.nl,0.0427,-0.3578
@@ -71,7 +70,6 @@ gezien,fixtureId,start_utc,competitie,thuis,uit,strategie,markt,keuze,odds,site,
 2026-12-25T2051Z,id1000005272723414,2027-01-18T17:00:00.000Z,Super Lig,Eyupspor,Samsunspor,I,DC,1X,2.62,bet365.nl,0.4054,0.0621
 2026-12-25T2051Z,id1000000774166094,2027-01-19T20:00:00.000Z,UEFA Champions League,Inter Milano,Liverpool FC,A,1X2,1,2.55,betcity.nl,0.4082,0.0581
 2026-12-25T2051Z,id1000000774166104,2027-01-20T17:45:00.000Z,UEFA Champions League,Fenerbahce Istanbul,Villarreal CF,A,1X2,1,2.45,betcity.nl,0.4099,0.0206
-2026-12-29T0018Z,id1000001772221548,2026-12-30T20:15:00.000Z,Premier League,Ipswich Town,Chelsea FC,L,1X2,1,5.5,betcity.nl,0.1905,0.0119
 2026-12-29T0018Z,id1000001872340254,2027-01-01T15:00:00.000Z,Championship,Derby County,Blackburn Rovers,L,1X2,2,3.4,toto.nl,0.3032,0.0331
 2026-12-29T0018Z,id1000001872340256,2027-01-01T15:00:00.000Z,Championship,Middlesbrough FC,Preston North End,L,1X2,2,13.0,betcity.nl,0.0811,-0.1791
 2026-12-29T0018Z,id1000001772221560,2027-01-02T15:00:00.000Z,Premier League,Brentford FC,Crystal Palace,L,1X2,2,5.3,betcity.nl,0.2001,0.0362
@@ -80,9 +78,6 @@ gezien,fixtureId,start_utc,competitie,thuis,uit,strategie,markt,keuze,odds,site,
 2026-12-29T0018Z,id1000013172044930,2027-01-08T19:00:00.000Z,Eerste Divisie,FC Den Bosch,De Graafschap,A,1X2,1,2.48,toto.nl,0.4052,0.0215
 2026-12-29T0018Z,id1000003772041346,2027-01-09T20:00:00.000Z,Eredivisie,AZ Alkmaar,SC Heerenveen,L,1X2,2,4.1,betcity.nl,0.2563,0.0318
 2026-12-29T0018Z,id1000003572513422,2027-01-13T19:30:00.000Z,Bundesliga,SC Freiburg,Hamburger SV,A,1X2,1,1.48,betcity.nl,0.6631,0.023
-2026-12-29T2156Z,id1000001772221544,2026-12-30T19:30:00.000Z,Premier League,Fulham FC,Arsenal FC,L,1X2,1,7.0,betcity.nl,0.1489,-0.0032
-2026-12-29T2156Z,id1000001772221550,2026-12-30T19:30:00.000Z,Premier League,Manchester United,Sunderland AFC,L,1X2,2,5.75,betcity.nl,0.1801,-0.002
-2026-12-29T2156Z,id1000003672201806,2026-12-30T19:45:00.000Z,Premiership,Hibernian FC,St Mirren FC,L,1X2,2,4.8,betcity.nl,0.2161,0.0154
 2026-12-29T2156Z,id1000001872340260,2027-01-01T15:00:00.000Z,Championship,Norwich City,Lincoln City,L,1X2,2,5.25,betcity.nl,0.2076,0.0657
 2026-12-29T2156Z,id1000001872340262,2027-01-01T15:00:00.000Z,Championship,Southampton FC,Cardiff City,L,1X2,2,3.7,betcity.nl,0.2925,0.0653
 2026-12-29T2156Z,id1000001872340264,2027-01-01T15:00:00.000Z,Championship,Swansea City,Charlton Athletic,A,1X2,1,1.64,betcity.nl,0.6092,0.0452
